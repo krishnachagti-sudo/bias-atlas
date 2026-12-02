@@ -62,6 +62,7 @@ import { unnoted } from './unnoted-sources.mjs';
 import { slugify } from './slugify.mjs';
 import { buildLlms, buildLlmsFull } from './llms.mjs';
 import { buildSitemap } from './sitemap.mjs';
+import { makeIndexPolicy, applyNoindex } from './index-policy.mjs';
 import { buildSearchIndex } from './search-index.mjs';
 import { LASTMOD_TOKEN, manifestFile, resolve as resolveLastmod, stamp } from './lastmod.mjs';
 import { renderPng, renderPngCached, cardStats, siteCardSvg, entryCardSvg, scoreCardSvg, hubCardSvg, VERDICT_HUES } from './cards.mjs';
@@ -297,6 +298,13 @@ const write = async (path, body) => {
     }
   }
 };
+// Search index policy: noindex,follow the templated sections (build/index-policy.mjs).
+// The sitemap filter below drops them because it reads the robots directive.
+{
+  const policy = existsSync('src/data/index-policy.json') ? JSON.parse(readFileSync('src/data/index-policy.json', 'utf8')) : null;
+  const noindexed = makeIndexPolicy(policy);
+  for (const k of Object.keys(pages)) if (noindexed(k)) pages[k] = applyNoindex(pages[k]);
+}
 for (const [path, html] of Object.entries(pages)) {
   writes.push(write(join(out, path, 'index.html'), stamp(html, dates[path])));
 }
