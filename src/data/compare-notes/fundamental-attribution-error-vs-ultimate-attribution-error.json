@@ -1,0 +1,64 @@
+{
+  "answer": "The fundamental attribution error is reading any person's behaviour as a sign of their character and discounting the situation. The ultimate attribution error is a group-level pattern among prejudiced observers: an outgroup member's bad act is put down to their nature, while a good act is explained away. The first has replicated well; the second has mixed support.",
+  "difference": [
+    "The fundamental attribution error is about the person in front of you. It predicts the same direction whatever the act is: observers lean towards a trait and give too little weight to circumstances. Gilbert and Malone describe the narrow, testable form as inferring lasting dispositions from behaviour that the situation could fully explain. Group membership plays no part, and neither does whether the act was good or bad.",
+    "Pettigrew built the ultimate attribution error on top of that idea and changed three things. The unit becomes a group, with the comparison always between the same act by an ingroup and an outgroup member. The direction depends on valence: a negative outgroup act gets a dispositional reading, often as something inborn, while a positive one gets routed elsewhere. And the claim is conditional, since prejudiced people are predicted to do this more than others. The escape routes he listed are the exceptional case, luck or special advantage, high motivation and effort, and a manipulable situation. Effort is an internal cause, so the second half is not a plain switch from person to situation. It is a way of crediting the act to something temporary rather than to the group.",
+    "The evidence favours the narrower and older claim. The fundamental attribution error, in its attitude-attribution design, is marked replicated in this atlas. The ultimate attribution error is marked mixed. Hewstone's review found ingroup-favouring attributions in most of the 19 studies he covered, yet only limited support for Pettigrew's error as stated, with the bias confined to particular dimensions in each study. A reader should treat the fundamental attribution error as a dependable laboratory effect and the ultimate attribution error as a hypothesis that holds in parts."
+  ],
+  "case": "A hypothetical example. After a merger, a manager watches a newcomer from the acquired firm miss a deadline, then land a large client a month later. The deadline slipped during a system outage, and the client was an account handed over from a departing colleague. The fundamental attribution error predicts that any observer reads both events as character: disorganised, then talented. The ultimate attribution error predicts something different, and only for a manager who resents the acquired firm. The missed deadline becomes how people from that firm work, and the new client becomes luck or an easy handover, while the same pair of events by a colleague from the manager's own firm would be read the other way round.",
+  "study": {
+    "text": "Hewstone (1990) reviewed 19 studies of causal attributions for ingroup and outgroup acts. One of the three findings he rated strongest was valence dependent: outgroup failure was put down to lack of ability more than ingroup failure, while outgroup success was explained away as good luck, high effort or an easy task. The fundamental attribution error cannot produce that flip, because it predicts one direction for every act.",
+    "source": "hewstone-1990"
+  },
+  "confusion": "The names do most of the damage. Both end in attribution error, and the word ultimate sounds like a stronger version of fundamental, as if one sat on a scale with the other. Pettigrew did present his idea as an extension of attribution theory, which encourages the reading that it is the same error applied to groups. Everyday examples blur them further, because a hostile remark about an outgroup member's bad act fits both: it is dispositional, and it is about a disliked group. The two only come apart when the act is good, and that is the half people tend to forget.",
+  "test": {
+    "q": "A fan says a rival club's striker dived because that club is full of cheats, and that his brilliant goal last week was a fluke. Which error fits?",
+    "a": "The ultimate attribution error. The bad act goes to the group's nature and the good act to luck; the fundamental attribution error would have given the goal a trait too."
+  },
+  "faqs": [
+    {
+      "q": "Does the fundamental attribution error happen in every culture?",
+      "a": "It is widely found, but its size varies. Introductory textbooks report that people from collectivistic cultures, which focus on relationships with family and community, are less likely to commit it than people from individualistic ones."
+    },
+    {
+      "q": "Is the ultimate attribution error a measure of prejudice?",
+      "a": "No. Pettigrew treated prejudice as the condition that strengthens the pattern, not as something the pattern measures. His prediction is that prejudiced observers show it more than others, so it describes how prejudice might shape explanations rather than diagnosing it."
+    },
+    {
+      "q": "Why does explaining success by effort count as a bias against the outgroup?",
+      "a": "Because the point is the comparison. If an ingroup member's success is put down to ability and the same success by an outgroup member to unusual effort, the outgroup member gets credit only for a passing push, not for a lasting quality."
+    }
+  ],
+  "sources": [
+    {
+      "id": "pettigrew-1979",
+      "text": "Pettigrew, T. F. (1979). The ultimate attribution error: Extending Allport's cognitive analysis of prejudice. Personality and Social Psychology Bulletin, 5(4), 461-476",
+      "url": "https://doi.org/10.1177/014616727900500407",
+      "supports": "The two predictions (negative outgroup acts attributed dispositionally, often as genetically determined; positive outgroup acts attributed to the exceptional case, luck or special advantage, high motivation and effort, or manipulable situational context), restricted to prejudiced people more than others, as an application of attribution theory.",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "hewstone-1990",
+      "text": "Hewstone, M. (1990). The 'ultimate attribution error'? A review of the literature on intergroup causal attribution. European Journal of Social Psychology, 20(4), 311-335",
+      "url": "https://doi.org/10.1002/ejsp.2420200404",
+      "supports": "19 studies reviewed; ingroup-favouring attribution in most, but only limited support for the ultimate attribution error; strongest findings include outgroup failure attributed to lack of ability and outgroup success explained away by luck, high effort or an easy task.",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "gilbert-malone-1995",
+      "text": "Gilbert, D. T., & Malone, P. S. (1995). The correspondence bias. Psychological Bulletin, 117(1), 21-38",
+      "url": "https://doi.org/10.1037/0033-2909.117.1.21",
+      "supports": "Correspondence bias defined as inferring a person's enduring dispositions from behaviour that the situation can entirely explain.",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "openstax-psych-2e",
+      "text": "Spielman, R. M., Jenkins, W. J., & Lovett, M. D. (2020). Psychology 2e, section 12.1 What Is Social Psychology? OpenStax",
+      "url": "https://openstax.org/books/psychology-2e/pages/12-1-what-is-social-psychology",
+      "supports": "Fundamental attribution error defined after Ross (1977); people from collectivistic cultures are less likely to commit it.",
+      "checked": "2026-12-02"
+    }
+  ],
+  "writtenAt": "2026-12-02",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

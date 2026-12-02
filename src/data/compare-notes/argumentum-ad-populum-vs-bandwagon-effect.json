@@ -1,0 +1,71 @@
+{
+  "answer": "Argumentum ad populum is a kind of argument: it offers a claim's popularity as the reason to accept it, and logicians ask whether that reasoning holds. The bandwagon effect is a behaviour: people choose, buy or rate something more once they can see others doing so. One is judged for validity; the other is measured by experiment.",
+  "difference": [
+    "Ad populum needs a premise and a conclusion. Someone says that many people believe or do a thing, and offers that as grounds for believing or doing it too. The Internet Encyclopedia of Philosophy defines the fallacy as suggesting too strongly that a claim is correct because most people believe it. The qualifier matters. The same entry says that what most people believe is, for that reason, somewhat likely to be true, and that the fault lies in overestimating that support. So the question for ad populum is evidential: how much does this headcount tell us?",
+    "The bandwagon effect needs no argument at all. Leibenstein (1950) defined it in the theory of consumer demand as the extent to which demand for a commodity rises because others are consuming it, driven by the wish to get into the swim of things. That is a claim about wanting, not about believing anything is true. Its best modern evidence comes from experiments that randomise a visible popularity signal. Salganik, Dodds and Watts (2006) showed 14,341 participants either the download counts of unknown songs or nothing, and found that social influence made success more unequal and harder to predict.",
+    "The line, then, is between reasons and responses. A sentence can commit ad populum without moving anyone, and a download counter can move people without stating any reasoning. Both are rated mixed in our entries, for different reasons. Ad populum is mixed because popularity is sometimes good evidence and sometimes almost none, depending on how the majority formed. The bandwagon effect is mixed because the randomised platform studies hold up while the poll-and-voter version does not repeat reliably. Neither verdict says the other phenomenon is real or unreal."
+  ],
+  "case": "A hypothetical budgeting app shows \"10 million downloads\" at the top of its store page. If a reviewer writes that so many users cannot be wrong, so the app must be the best, that sentence is an ad populum argument, and you can assess it: did people pick the app for its quality, or because it was featured first and others followed? The bandwagon effect predicts something else. The counter alone, with no argument beside it, will raise installs, including among people who never ask whether the app is good. Spotting the weak argument answers the first question. It does not tell you whether the number moved you.",
+  "study": {
+    "text": "Salganik, Dodds and Watts (2006) built an artificial music market in which participants downloaded songs they had never heard, with or without seeing earlier participants' choices. Showing the counts made outcomes more unequal and less predictable, and success was only partly set by quality: the best songs rarely did poorly and the worst rarely did well, but any other result was possible. No one offered an argument, so this is bandwagon behaviour. It also shows why popularity can be weak evidence of quality, which is the point an ad populum appraisal turns on.",
+    "source": "salganik-2006"
+  },
+  "confusion": "The two share a vocabulary. Fallacy lists include a Bandwagon Fallacy beside the appeal to the people. The Internet Encyclopedia of Philosophy defines it as treating a claim as correct because most people are coming to believe it, and calls it a close cousin of the appeal to the people. Economists and psychologists use the same word for a measured shift in choices. The textbook examples are adverts and fads, which invite both readings at once. The name ad populum has also drifted: the Stanford Encyclopedia of Philosophy notes that Isaac Watts in 1724 used it for a public appeal to passions and did not treat it as a fallacy at all.",
+  "test": {
+    "q": "You see a long queue outside a new bakery and join it, though no one has said a word to you. Ad populum or bandwagon effect?",
+    "a": "Bandwagon effect: you followed a visible popularity signal and no argument was made. If a friend said the bread must be good because of the queue, that sentence would be an ad populum argument."
+  },
+  "faqs": [
+    {
+      "q": "Is it always a fallacy to point out that most people agree?",
+      "a": "No. The Internet Encyclopedia of Philosophy treats the fallacy as overstating the support that popularity gives, not as using popularity at all. A consensus of people who studied a question and reached their views separately can be good evidence."
+    },
+    {
+      "q": "Do opinion polls create a bandwagon in elections?",
+      "a": "The evidence is weaker than the phrase suggests. Barnfield (2020) argues there is confusion over exactly what the bandwagon effect is in political research, and proposes a narrower definition: an individual voter moving towards a more popular party, at first because of that popularity."
+    },
+    {
+      "q": "Where does the term bandwagon effect come from?",
+      "a": "It entered economics with Harvey Leibenstein's 1950 paper on consumer demand, which paired it with the snob effect, where demand falls because others are buying, and the Veblen effect."
+    }
+  ],
+  "sources": [
+    {
+      "id": "iep-fallacy",
+      "text": "Dowden, B. Fallacies. Internet Encyclopedia of Philosophy (entries 'Appeal to the People' and 'Bandwagon').",
+      "url": "https://iep.utm.edu/fallacy/",
+      "supports": "Appeal to the People is suggesting too strongly that a claim is correct because most believe it; what most believe is somewhat likely to be true and the fallacy is overestimating that support; the Bandwagon Fallacy is treating a claim as correct because most are coming to believe it, a close cousin of the appeal to the people.",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "sep-fallacies",
+      "text": "Hansen, H. (2024). Fallacies. Stanford Encyclopedia of Philosophy, substantive revision 30 August 2024.",
+      "url": "https://plato.stanford.edu/entries/fallacies/",
+      "supports": "Watts (1724) added argumentum ad populum, 'a public appeal to passions', and did not consider these arguments fallacies but kinds of arguments.",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "leibenstein-1950",
+      "text": "Leibenstein, H. (1950). Bandwagon, snob, and Veblen effects in the theory of consumers' demand. The Quarterly Journal of Economics, 64(2), 183-207.",
+      "url": "https://doi.org/10.2307/1882692",
+      "supports": "Definition of the bandwagon effect as the extent to which demand for a commodity is increased because others are consuming it, reflecting the desire to get into 'the swim of things'; snob effect as the reverse (full text read from a scanned copy; the DOI resolves to the publisher page).",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "salganik-2006",
+      "text": "Salganik, M. J., Dodds, P. S., & Watts, D. J. (2006). Experimental study of inequality and unpredictability in an artificial cultural market. Science, 311(5762), 854-856.",
+      "url": "https://doi.org/10.1126/science.1121066",
+      "supports": "14,341 participants downloaded unknown songs with or without knowledge of previous choices; stronger social influence increased inequality and unpredictability; success only partly determined by quality (abstract, read via PubMed record 16469928).",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "barnfield-2020",
+      "text": "Barnfield, M. (2020). Think twice before jumping on the bandwagon: Clarifying concepts in research on the bandwagon effect. Political Studies Review, 18(4), 553-574.",
+      "url": "https://doi.org/10.1177/1478929919870691",
+      "supports": "There is confusion over exactly what the bandwagon effect is; proposed definition as an individual-level change in vote choice or turnout towards a more popular party, motivated initially by this popularity (abstract, read via Crossref).",
+      "checked": "2026-12-02"
+    }
+  ],
+  "writtenAt": "2026-12-02",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

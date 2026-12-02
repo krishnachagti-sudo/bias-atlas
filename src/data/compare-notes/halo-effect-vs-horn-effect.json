@@ -1,0 +1,57 @@
+{
+  "answer": "The halo effect is when one good impression of a person lifts ratings of qualities it has nothing to do with. The horn effect is the same spillover starting from a bad impression and pulling other ratings down. Halo is the older and better tested label. Whether the negative direction is equal, stronger or weaker has not been settled.",
+  "difference": [
+    "Both names describe one process. A rater forms a general feeling about someone and lets it leak into judgements that should stand on their own. Thorndike described this in 1920 from officers' ratings of cadets, and he wrote of raters thinking of the person \"as rather good or rather inferior\" and colouring every quality with that feeling. His account covers both directions, even though the only name he gave it was halo.",
+    "So the line between the two is the sign of the starting impression, not the mechanism. That turns the useful question into an empirical one: does a bad impression spread further than a good one? Popular writing often says yes. Many experiments cannot answer it, because they compare a liked target with a disliked one and include no neutral version. They show a gap between conditions without showing which side moved.",
+    "The evidence is lopsided in a different way from the one people expect. Halo as a rating error has been found again and again, which is why its entry is marked replicated. Horn as a separate, named effect rests on far less, and its entry is marked mixed. Where a study has added a middle condition, as in some work on faces, the drop for the unattractive end has been larger than the lift for the attractive end. That is a result about judging faces. It should not be stretched into a rule that bad first impressions always count double."
+  ],
+  "case": "Hypothetical: two candidates give word for word the same answers in a structured interview. One arrives early, smartly dressed and relaxed. The other arrives late after a train delay, flustered and apologising. A halo account predicts the first candidate's technical answers will be scored above their content. A horn account predicts the second candidate's answers will be scored below their content. Both can happen at once, and a panel that sees only these two candidates sees a single gap. To tell the effects apart you would need a third candidate with an uneventful arrival, to check whether the first was pushed up, the second pushed down, or both.",
+  "study": {
+    "text": "Griffin and Langlois (2006) added a medium attractiveness condition so they could see which end of the scale did the work. Adults and children rated unattractive faces as less sociable, less altruistic and less intelligent than medium faces, while attractive faces beat medium ones only on sociability. The authors concluded that unattractiveness is more often a disadvantage than beauty is an advantage. That is a horn-like pattern for faces, from one paper, not a general law of impressions.",
+    "source": "griffin-langlois-2006"
+  },
+  "confusion": "They get mixed up because they are one idea with the sign flipped, and many writers use halo for both. Thorndike's own wording covers good and bad general impressions, so either label fits his data. The best known experiment adds to the muddle. Nisbett and Wilson (1977) showed students the same instructor behaving warmly or coldly, and the gap between the two groups is quoted as proof of halo and of horn alike. With no neutral group in the design, it cannot say which direction produced the gap.",
+  "test": {
+    "q": "A manager marks down an employee's teamwork and communication after one missed deadline, though colleagues praise both. Halo or horn?",
+    "a": "Horn. A single bad impression is lowering ratings of qualities it says nothing about."
+  },
+  "faqs": [
+    {
+      "q": "Is the horn effect stronger than the halo effect?",
+      "a": "Not as a general rule. A few studies, such as work on facial attractiveness, find the negative end doing more of the work, but the two directions have rarely been compared head to head with a neutral baseline. Treat claims that a bad impression always outweighs a good one with caution."
+    },
+    {
+      "q": "Do people notice when it is happening to them?",
+      "a": "Usually not. In Nisbett and Wilson's study, students who saw the cold version of the instructor rated his appearance, mannerisms and accent as irritating, then denied that disliking him had affected those ratings. They said the reverse: that disliking his traits had lowered their overall opinion."
+    },
+    {
+      "q": "Does telling raters to judge each quality separately stop it?",
+      "a": "Not reliably. Thorndike's officers were given instructions that emphatically required each quality to be rated independently, and their ratings still moved together far more than the qualities plausibly do."
+    }
+  ],
+  "sources": [
+    {
+      "id": "thorndike-1920",
+      "text": "Thorndike, E. L. (1920). A constant error in psychological ratings. Journal of Applied Psychology, 4(1), 25-29.",
+      "url": "https://web.mit.edu/curhan/www/docs/Articles/biases/4_J_Applied_Psychology_25_(Thorndike).pdf",
+      "supports": "Raters tended to see a person in general as rather good or rather inferior and coloured judgements of separate qualities with that feeling, despite instructions to rate each quality independently.",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "nisbett-wilson-1977",
+      "text": "Nisbett, R. E., & Wilson, T. D. (1977). The halo effect: Evidence for unconscious alteration of judgments. Journal of Personality and Social Psychology, 35(4), 250-256.",
+      "url": "https://doi.org/10.1037/0022-3514.35.4.250",
+      "supports": "Students who saw a warm instructor rated his appearance, mannerisms and accent as appealing, those who saw him cold rated them irritating; cold condition subjects believed the influence ran the opposite way. The design compares warm with cold and has no neutral condition.",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "griffin-langlois-2006",
+      "text": "Griffin, A. M., & Langlois, J. H. (2006). Stereotype directionality and attractiveness stereotyping: Is beauty good or is ugly bad? Social Cognition, 24(2), 187-206.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1447532/",
+      "supports": "Comparing low, medium and high attractiveness faces, unattractive faces were rated less sociable, altruistic and intelligent than medium faces, while medium faces fell below attractive faces only on sociability; unattractiveness is more often bad than beauty is good.",
+      "checked": "2026-12-02"
+    }
+  ],
+  "writtenAt": "2026-12-02",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

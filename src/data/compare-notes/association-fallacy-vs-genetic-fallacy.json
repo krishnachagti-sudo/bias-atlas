@@ -1,0 +1,58 @@
+{
+  "answer": "The genetic fallacy judges a claim by where it came from: its author, motive or history. The association fallacy judges a claim or person by the company it keeps: who else holds it or stands beside it. One looks back to a source, the other sideways to associates. Both are sometimes reasonable, and the evidence for each is mixed.",
+  "difference": [
+    "A genetic argument says a claim is wrong, or right, because of its origin. The Internet Encyclopedia of Philosophy defines it as discrediting or supporting a claim or argument because of its origin when that origin is irrelevant. Its own example rejects a gift idea because it came from a fortune cookie. The information doing the work is a fact about how the idea was produced.",
+    "An association argument says a claim or person is wrong because of who else is linked to it. The same encyclopedia files guilt by association under ad hominem, as holding a person guilty of error because of the group they associate with. Harris, Hsu and Madsen quote Copi and Cohen extending the label to cases where a view is condemned because people of bad character also defend it. Here the damaging fact is about neighbours, not about where the idea started. A policy can be invented by a careful committee and still be attacked because a hated leader later backed it.",
+    "The encyclopedia draws the line inside its ad hominem entry: an attack via the arguer's associates is guilt by association, while a complaint about the origin of the arguer's views is a kind of genetic fallacy. Both are moves away from the argument itself, which is why they sit together. They differ in what fact is offered as a reason.",
+    "Neither is always an error. Klement shows that a belief formed by a reliable process is probably true, so some genetic reasoning is sound, though rejecting a claim needs a process that tends to produce falsehoods. Harris and colleagues found that people weigh an association by how informative it is. Both entries carry a mixed verdict, and neither label should be read as a settled finding about how people think."
+  ],
+  "case": "The Internet Encyclopedia of Philosophy gives a planning case: a proposal to build a shopping centre turns out to have come from a landowner who stands to profit. Asking for independent checks on that ground is not the genetic fallacy, because the source has a motive that bears on trust. Now take a hypothetical variant. The plan was drafted by neutral engineers, but a councillor notes that a disgraced developer has since spoken in favour of it. That is an association argument. The genetic test asks whether the origin bears on the claim. The association test asks how much the new supporter's backing tells you about the plan's quality, which may be little.",
+  "study": {
+    "text": "Harris, Hsu and Madsen (2012) gave participants dialogues in which one speaker opposed a proposal because Hitler had done or liked it. The structure of the argument was identical across five topics, yet ratings of its convincingness differed by topic, F(3.43, 240) = 16.74, p < .001. The authors argue that argument form cannot explain this, while the informativeness of the association can. The study tests association, not origin, which is what separates it from the genetic fallacy.",
+    "source": "harris-2012"
+  },
+  "confusion": "Both are taught as offshoots of ad hominem, and real arguments often mix them. A claim's source is usually also one of its associates, so 'that idea came from a lobby group' and 'that idea is backed by a lobby group' sound alike. The encyclopedia's own cross-references show the overlap: its ad hominem entry sends origin complaints to the genetic fallacy and associate complaints to guilt by association. The reductio ad Hitlerum can be read either way, as if Hitler were the source of a view. Strauss's wording, quoted by Harris and colleagues, puts it on the association side: a view is not refuted because it 'happens to have been shared by Hitler'. A rule of thumb helps: ask whether the speaker is talking about how the idea came about, or about who is standing next to it.",
+  "test": {
+    "q": "Someone says: 'This diet plan must be nonsense; a celebrity I can't stand swears by it.' The plan was written by dietitians. Which fallacy fits best?",
+    "a": "Association. The objection rests on who endorses the plan, not on where it came from."
+  },
+  "faqs": [
+    {
+      "q": "Is guilt by association a type of ad hominem?",
+      "a": "The Internet Encyclopedia of Philosophy treats it that way, and also calls it 'ad hominem, circumstantial'. Harris and colleagues follow Copi and Cohen in the same classification, while noting that an attack via a third party could also be read as an appeal to negative authority."
+    },
+    {
+      "q": "Is pointing out a conflict of interest the genetic fallacy?",
+      "a": "Not when the source's motive bears on whether you can trust an unchecked claim. The encyclopedia's shopping centre example makes this point: asking for independent verification is fine. Rejecting the claim outright, without looking at its reasons, is where the fallacy starts."
+    },
+    {
+      "q": "Can honour by association be a fallacy too?",
+      "a": "Yes. The encyclopedia's definition of the genetic fallacy covers supporting a claim by its origin as well as discrediting it, and the same logic applies to praising an idea for its admirers."
+    }
+  ],
+  "sources": [
+    {
+      "id": "iep-fallacies",
+      "text": "Dowden, B. Fallacies. Internet Encyclopedia of Philosophy.",
+      "url": "https://iep.utm.edu/fallacy/",
+      "supports": "Definitions of the genetic fallacy (discrediting or supporting a claim because of an irrelevant origin) and of guilt by association (a version of ad hominem judging a person by their group); the ad hominem entry's split between attacks on associates and complaints about origins; the fortune cookie and shopping centre examples.",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "harris-2012",
+      "text": "Harris, A. J. L., Hsu, A. S., & Madsen, J. K. (2012). Because Hitler did it! Quantitative tests of Bayesian argumentation using ad hominem. Thinking & Reasoning, 18(3), 311-343. Author manuscript.",
+      "url": "https://cocosci.princeton.edu/annehsu/papers/Hitler.pdf",
+      "supports": "Experiment 1: the same ad Hitlerum argument was rated differently convincing across topics, F(3.43, 240) = 16.74, p < .001, which argument structure cannot explain; the Copi and Cohen classification as ad hominem; the alternative reading as appeal to negative authority.",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "klement-2002",
+      "text": "Klement, K. C. (2002). When Is Genetic Reasoning Not Fallacious? Argumentation, 16(4), 383-400.",
+      "url": "https://people.umass.edu/klement/GeneticReasoningNotFallacious.pdf",
+      "supports": "Genetic arguments from a reliable belief-forming process are not fallacious; rejecting a belief by its origin needs an anti-reliable process.",
+      "checked": "2026-12-02"
+    }
+  ],
+  "writtenAt": "2026-12-02",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

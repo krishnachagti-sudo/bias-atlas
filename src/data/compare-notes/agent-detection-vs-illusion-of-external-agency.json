@@ -1,0 +1,50 @@
+{
+  "answer": "Agent detection is the proposed habit of sensing a purposeful being behind ambiguous sights and sounds, such as a snap in dark woods. The illusion of external agency is a later inference about outcomes: people who quietly make peace with a result forget doing so, then credit a wise, caring outside agent with arranging it.",
+  "difference": [
+    "The two work on different inputs. Agent detection takes thin sensory evidence and returns a verdict that something is there. Its rationale comes from error management: missing a predator costs more than a false alarm, so the threshold should sit low. The illusion of external agency takes an outcome that already happened and feels good, and returns a judgement about what an agent wanted and was able to do. The agent is often known in advance. Agent detection asks whether anyone is there; the illusion asks what someone intended.",
+    "The error sits in a different place too. In agent detection the fault, if there is one, lies in reading the signal: a false positive. In Gilbert and colleagues' account perception is fine. The fault lies in the person's own unnoticed work. They reframed a mediocre outcome until it felt right, did not see themselves doing it, and then treated the good feeling as evidence that someone who knew their tastes and wished them well had steered events.",
+    "Neither claim is in strong shape, and for different reasons. The general tendency to see intent in moving shapes is secure, but the specific prediction that threat should raise false detection failed in six experiments by Maij, van Schie and van Elk, whose participants leaned towards saying no agent was present. The illusion of external agency rests on three demonstrations in one 2000 paper, and no replication has been located. So neither should be offered as a settled explanation of religious belief, and support for one is not support for the other."
+  ],
+  "case": "A hypothetical walker at dusk hears a branch crack behind her and is briefly sure someone is following. Agent detection predicts that reaction, and predicts it should grow when she is frightened. The illusion of external agency predicts nothing about the branch. Now suppose she misses the last bus, walks home the long way and passes a view she loves. By bedtime she has decided the missed bus was meant to happen. Gilbert's account predicts this, because she has made the best of an outcome she could not change and then read her contentment as a sign of guidance. Agent detection has nothing to say here, since nothing ambiguous was perceived.",
+  "study": {
+    "text": "Gilbert, Brown, Pinel and Wilson (2000) told participants that a message flashed below awareness was designed to help them pick a likeable teammate. Those who came to like their teammate were more likely to believe the message had worked, although no message existed and their liking was their own doing. The agent here was announced, not detected, which is why this result says nothing about a jumpy perceptual detector.",
+    "source": "gilbert-2000"
+  },
+  "confusion": "Both terms contain the word agency, both appeared in 2000, and both were aimed at the same target: why people believe in gods. Popular writing tends to fold them into one slogan, that humans see agents everywhere. That slogan fits agent detection loosely and does not fit the illusion of external agency at all, because the illusion needs no sighting of anyone. It works on agents a person already believes in, and on outcomes rather than on noises or shapes. The two also share a structure of false positives about an agent, which makes them sound like one effect described twice.",
+  "test": {
+    "q": "Ana loses out on a flat she wanted, takes a plainer one, and six months later says fate kept her from the first because the second suits her perfectly. Which concept fits?",
+    "a": "The illusion of external agency. She is inferring a guiding hand from an outcome she has come to like, not detecting a presence in ambiguous input."
+  },
+  "faqs": [
+    {
+      "q": "Is agent detection the same as HADD?",
+      "a": "Close but not identical. HADD, the hypersensitive agency detection device, names the mechanism proposed to produce the tendency. Agent detection is the tendency itself. Testing HADD means testing its specific predictions, such as the effect of threat, which is where Maij and colleagues found trouble."
+    },
+    {
+      "q": "Does the illusion of external agency show that God does not exist?",
+      "a": "No. Gilbert and colleagues say plainly that they do not deny the existence of God. Their claim is only that a mechanism exists which could lead people to believe an outside agent arranged their fate when they arranged their own satisfaction."
+    },
+    {
+      "q": "Do people who believe in the supernatural detect more agents?",
+      "a": "The evidence is mixed. Maij and colleagues found agent and intentionality detection unrelated to supernatural belief, though linked to a negativity bias. Other work has reported a link for paranormal belief, so the answer depends on which belief and which task."
+    }
+  ],
+  "sources": [
+    {
+      "id": "gilbert-2000",
+      "text": "Gilbert, D. T., Brown, R. P., Pinel, E. C., & Wilson, T. D. (2000). The illusion of external agency. Journal of Personality and Social Psychology, 79(5), 690-700.",
+      "url": "https://dtg.sites.fas.harvard.edu/Gilbert%20et%20al%20(External%20Agency).PDF",
+      "supports": "Definition of the illusion as inferring an influential, insightful and benevolent agent from self-generated satisfaction; the three studies; Study 1's subliminal teammate result; the authors' statement that they do not deny the existence of God.",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "maij-2019",
+      "text": "Maij, D. L. R., van Schie, H. T., & van Elk, M. (2019). The boundary conditions of the hypersensitive agency detection device: an empirical investigation of agency detection in threatening situations. Religion, Brain & Behavior, 9(1), 23-51.",
+      "url": "https://doi.org/10.1080/2153599X.2017.1362662",
+      "supports": "The error-management rationale for hypersensitive agent detection; six experiments (N = 233) in which threat did not increase false agent or intentionality detection; a response bias towards assuming agents were absent; no relation with supernatural belief but a relation with negativity bias.",
+      "checked": "2026-12-02"
+    }
+  ],
+  "writtenAt": "2026-12-02",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

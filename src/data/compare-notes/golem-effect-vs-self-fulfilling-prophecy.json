@@ -1,0 +1,57 @@
+{
+  "answer": "A self-fulfilling prophecy is the general mechanism: a false belief leads people to act in ways that make it come true. The Golem effect is one proposed case of it, in which a teacher's or manager's low expectations lower the performance of the people they lead. Every Golem effect is a self-fulfilling prophecy; most self-fulfilling prophecies are not Golem effects.",
+  "difference": [
+    "Merton's 1948 idea covers any setting. His examples run from a bank run to an arms race to the exclusion of black workers from trade unions. What defines it is a false starting belief and behaviour that turns the belief true. It says nothing about direction, hierarchy or whether the result is good or bad, and much of his account concerns whole groups and institutions rather than one person judging another.",
+    "The Golem effect narrows this to one relationship and one sign. Babad, Inbar and Rosenthal named it in 1982 as the negative counterpart of the positive outcome they called Galatea. The claim is that someone with authority expects little of a person, treats them accordingly, and the person then performs worse. It is the downward partner of the Pygmalion effect, and it inherits the burden of showing that the belief was wrong to begin with.",
+    "On evidence, the general mechanism stands on firmer ground, but neither entry earns more than a mixed verdict. Jussim and Harber's 2005 review concluded that self-fulfilling prophecies in classrooms do occur but are typically small, and that teacher expectations predict results mainly because they are accurate. They also left open whether such prophecies do more harm than good, which is the Golem question in another form, while noting that powerful effects may occur among pupils from stigmatised groups. The Golem effect rests on fewer and less direct tests, so it should be held more loosely than the broader idea."
+  ],
+  "case": "Take a hypothetical new sales hire whose first month is weak because she was handed the poorest territory. Her manager decides she cannot sell, passes her fewer leads and less coaching, and her figures stay low. That is a Golem effect and a self-fulfilling prophecy at once. Now take a rumour that a small, solvent firm is about to fail. Suppliers demand cash up front, the firm runs short and collapses. That is a self-fulfilling prophecy but not a Golem effect, because no leader is judging a subordinate's ability. And if the hire's figures stay low because she lacks the skill, neither label applies. The manager simply predicted correctly.",
+  "study": {
+    "text": "Babad, Inbar and Rosenthal (1982) sorted 26 student teachers into biased and unbiased groups by how far biasing information swayed their scoring of drawings said to come from high- or low-status pupils. Unbiased teachers treated all three groups of pupils, 202 in total, equitably. Biased teachers showed negative expectancy effects, clearest in dogmatic behaviour, and these showed up in pupils' performance on purpose-built tasks as well. The Golem effect depended on the teacher, which is narrower than Merton's general claim that a false belief can make itself true.",
+    "source": "babad-1982"
+  },
+  "confusion": "Both terms describe an expectation coming true through behaviour, and the best-known psychological examples of self-fulfilling prophecy are teacher expectations. So the general term and the classroom case get used as if they were the same thing. The two terms also come from different fields. Merton was a sociologist writing about banks, war and race relations, while the Golem effect grew out of educational and later organisational psychology.",
+  "test": {
+    "q": "A rumour that petrol will run out leads drivers to fill their tanks, and the stations run dry. Golem effect, self-fulfilling prophecy, or both?",
+    "a": "A self-fulfilling prophecy only. A false belief produced the outcome, but no one in authority held low expectations of anyone's performance."
+  },
+  "faqs": [
+    {
+      "q": "Is the Golem effect the opposite of the Pygmalion effect?",
+      "a": "In direction, yes. Pygmalion is high expectations raising performance and Golem is low expectations lowering it. Evidence for one does not establish the other, since the two directions could differ in size or not appear at all, so each has to be tested on its own."
+    },
+    {
+      "q": "Can a self-fulfilling prophecy be positive?",
+      "a": "Yes. Merton's own examples are mostly harmful, but the mechanism has no fixed sign. A high expectation that was unfounded at the start and then raised someone's performance would count, and that is the Pygmalion case."
+    },
+    {
+      "q": "How would anyone show that a Golem effect happened?",
+      "a": "The low expectation has to be assigned independently of the person's ability, ideally at random, and then performance compared with a group that was not labelled."
+    }
+  ],
+  "sources": [
+    {
+      "id": "merton-1948",
+      "text": "Merton, R. K. (1948). The self-fulfilling prophecy. The Antioch Review, 8(2), 193-210",
+      "url": "https://www.jstor.org/stable/4609267",
+      "supports": "Definition of the self-fulfilling prophecy as a false definition of the situation evoking behaviour that makes the original false conception come true; examples of a bank run, an arms race and trade union exclusion.",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "babad-1982",
+      "text": "Babad, E. Y., Inbar, J., & Rosenthal, R. (1982). Pygmalion, Galatea, and the Golem: Investigations of biased and unbiased teachers. Journal of Educational Psychology, 74(4), 459-474",
+      "url": "https://cris.huji.ac.il/en/publications/pygmalion-galatea-and-the-golem-investigations-of-biased-and-unbi",
+      "supports": "Naming of Galatea (positive) and Golem (negative) outcomes; 26 student teachers classified by susceptibility to biasing information when scoring drawings; unbiased teachers treated all 3 groups (N = 202) equitably; strongest Golem effects in dogmatism; effects also in students' task performance.",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "jussim-harber-2005",
+      "text": "Jussim, L., & Harber, K. D. (2005). Teacher expectations and self-fulfilling prophecies: Knowns and unknowns, resolved and unresolved controversies. Personality and Social Psychology Review, 9(2), 131-155",
+      "url": "https://www.researchwithrutgers.org/en/publications/teacher-expectations-and-self-fulfilling-prophecies-knowns-and-un/",
+      "supports": "Classroom self-fulfilling prophecies occur but are typically small; powerful effects may occur among stigmatised groups; whether they do more harm than good remains unclear; expectations predict outcomes more because they are accurate than because they are self-fulfilling.",
+      "checked": "2026-12-02"
+    }
+  ],
+  "writtenAt": "2026-12-02",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

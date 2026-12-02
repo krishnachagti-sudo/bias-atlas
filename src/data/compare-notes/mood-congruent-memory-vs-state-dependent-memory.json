@@ -1,0 +1,57 @@
+{
+  "answer": "State-dependent memory says recall is easier when your condition at retrieval, such as a place, drug or mood, matches your condition at learning, whatever the material was. Mood-congruent memory says your present mood favours material with the same emotional tone. One is a match between two moments; the other is a match between mood and content.",
+  "difference": [
+    "State-dependent memory, in its mood form usually called mood-dependent memory, is a claim about cues. The mood you were in while learning gets stored along with the material and helps bring it back if you are in that mood again. The emotional tone of the material plays no part, which is why researchers test it with neutral word lists. Faul and LaBar describe it as a case of the encoding specificity principle, the same logic that covers rooms and drugs.",
+    "Mood-congruent memory is a claim about content. A sad mood makes sad material easier to take in or easier to bring back, and it can do so at a single point in time. There is no second moment that has to match the first. Faul and LaBar add that the two are not mutually exclusive. Someone who is sad at learning and sad at test can show both, so a careful experiment has to vary the tone of the material and the match in mood separately.",
+    "Neither is settled, and both entries rate the evidence as mixed. Mood-congruent effects turn up readily in the lab and in depression, but they are small and missing from a share of induction studies. Mood-dependent effects were harder to obtain at first, and early tests gave inconsistent results. Faul and LaBar report that they appear more reliably with free recall, with events people generate themselves and with longer delays. The wider state-dependent literature has a small average effect, and its best-known study, the divers tested on land and underwater, did not replicate when Murre repeated it in 2021. Neither should be presented as a strong general law."
+  ],
+  "case": "A hypothetical student revises a neutral topic, the order of the Tudor monarchs, while anxious and low the night before an exam, then sits the exam feeling calm. State-dependent memory predicts a small cost, because the mood present at learning is missing at test, and it predicts a larger cost for free recall than for multiple choice. Mood-congruent memory predicts nothing here, since a list of kings carries no emotional tone. Now ask the same student, while still low, to write about their school year. Mood congruence predicts that failures come to mind more easily than successes, whatever mood they were in when those events happened. State dependence has nothing to say about which events surface.",
+  "study": {
+    "text": "Eich and Macaulay (2000) asked students only to act happy or sad while describing positive, neutral and negative events from their past, then to recall those events two days later while acting a matching or mismatched mood. Comparing the results with an earlier study that used real induced moods, they found that acted moods produced mood-congruent effects that were qualitatively different from those of genuine moods, and that only genuine moods produced mood-dependent effects. In this design the two phenomena came apart.",
+    "source": "eich-macaulay-2000"
+  },
+  "confusion": "The two ideas share a birthplace. Bower's 1981 network model generated hypotheses for both, the same mood inductions are used to study them, and depression gets offered as an illustration of each. The names are close as well, since both describe a match involving mood. In daily life the two also travel together. A bad week is both a sad mood and a run of sad events, so remembering it later while sad fits either account. Only when the material is neutral, or when the mood at learning and at recall differ, do the two make different predictions.",
+  "test": {
+    "q": "Volunteers learn a list of neutral household words while made to feel happy. Two days later half recall while happy and half while sad, and the happy group recalls more. Which effect is this?",
+    "a": "State-dependent (mood-dependent) memory. The words carry no emotional tone, so only the match in mood between learning and recall can explain the gap."
+  },
+  "faqs": [
+    {
+      "q": "Is context-dependent memory the same as state-dependent memory?",
+      "a": "They are close relatives. Context usually means the external setting, such as a room or being underwater, while state usually means an internal condition such as a drug or a mood. Both rest on the idea that features present at learning act as retrieval cues later."
+    },
+    {
+      "q": "Does mood-congruent memory explain why depressed people dwell on bad memories?",
+      "a": "Only in part. The pooled effect in depression is small, and the evidence summarised in our entry suggests the gap lies more in recalling fewer good things than in recalling more bad ones."
+    },
+    {
+      "q": "Should I revise in the same mood I expect to be in for the exam?",
+      "a": "The evidence does not support planning around it. Mood-dependent effects are small and unreliable in the lab, and they are weakest when the test itself supplies cues, as a multiple-choice paper does."
+    }
+  ],
+  "sources": [
+    {
+      "id": "faul-labar-2023",
+      "text": "Faul, L., & LaBar, K. S. (2023). Mood-congruent memory revisited. Psychological Review, 130(6), 1421-1456 (author's advance online version, Duke University)",
+      "url": "https://dibs-web01.vm.duke.edu/labar/pdfs/Faul_and_LaBar_2022.pdf",
+      "supports": "Definitions separating mood-congruent from mood-dependent memory; mood dependence as encoding specificity tested with neutral content; the two not mutually exclusive; only mood congruence operates at a single time point; early inconsistent findings and the conditions (free recall, generative encoding, longer delays) that strengthen mood dependence; Bower's 1981 network yielding hypotheses for both.",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "eich-macaulay-2000",
+      "text": "Eich, E., & Macaulay, D. (2000). Are real moods required to reveal mood-congruent and mood-dependent memory? Psychological Science, 11(3), 244-248",
+      "url": "https://doi.org/10.1111/1467-9280.00249",
+      "supports": "Simulated moods produced mood-congruent effects qualitatively different from those of induced moods, and only authentic moods produced mood-dependent effects.",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "murre-2021",
+      "text": "Murre, J. M. J. (2021). The Godden and Baddeley (1975) experiment on context-dependent memory on land and underwater: A replication. Royal Society Open Science",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8568063/",
+      "supports": "A replication with sixteen divers did not find better recall in the same context where the words had been learned.",
+      "checked": "2026-12-02"
+    }
+  ],
+  "writtenAt": "2026-12-02",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

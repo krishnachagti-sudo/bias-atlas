@@ -1,0 +1,58 @@
+{
+  "answer": "Both lean on origins, but they judge different things. The etymological fallacy reads a word's history as its present meaning, so it is an error about sense. The genetic fallacy judges a claim or argument true or false by where it came from, so it is an error about truth. Neither has been tested experimentally as a reasoning habit.",
+  "difference": [
+    "The etymological fallacy is a mistake in semantics. Someone takes the oldest recoverable sense of a word, or the sense of its parts, and treats that as the word's true meaning today. The Internet Encyclopedia of Philosophy defines it as falsely assuming that a word's meaning can be discovered from its etymology. The object of the error is a word, and the cost is misreading what a speaker said.",
+    "The genetic fallacy is a mistake in assessing a claim. The same encyclopedia describes it as trying to discredit or support a claim or argument because of its origin when that origin is irrelevant. The object here is a proposition or a line of reasoning, and the cost is accepting or rejecting it for the wrong reason. A person can avoid one and commit the other. Knowing that a word has drifted from its root does nothing to stop you dismissing an argument because you dislike who made it.",
+    "The line can blur. Kevin Klement notes that the term 'genetic fallacy' widened after its introduction and has been used for confusing anything's origins with its nature, not only a belief's. On that broad reading the etymological fallacy is a special case. He also points out that on many theories of reference the causal history of a word partly fixes its content, so history is not always idle. The narrower and more common usage keeps the genetic fallacy for beliefs and arguments, which leaves word meaning to the etymological fallacy.",
+    "On evidence, neither entry should be oversold. For the etymological fallacy no experiment was located; the case against it rests on linguistic argument and on documented histories of words that changed sense. The genetic fallacy has a small applied literature on how doctors weigh industry funding, and its three trials disagree. So the atlas treats both as logical labels with patchy or absent behavioural support."
+  ],
+  "case": "Anthony Thiselton reports James Barr's complaint that some writers explain 'holy' through an English etymology and take its basic meaning to be 'healthy' or 'sound'. Picture a hypothetical sermon built on that move: a holy life is a healthy one. A listener who objects that the word's current use says nothing about health is spotting the etymological fallacy. A second listener who says 'that came from a pulpit, so nothing in it can be true' is committing the genetic fallacy. The first corrects what the word means. The second rejects every claim in the sermon by its source, including any claims that are well supported. Fixing one leaves the other untouched.",
+  "study": {
+    "text": "Thiselton (1977), drawing on Barr's 1961 book, sets out the linguistic case against reading meaning from etymology. He gives 'nice', said to derive from Latin nescius (ignorant), and 'hussy', an etymological doublet of 'housewife', and notes that hundreds of words diverge from or even oppose their etymology. The argument concerns how words mean, not whether claims are true, which is what separates it from the genetic fallacy. It is a scholarly argument, not an experiment.",
+    "source": "thiselton-1977"
+  },
+  "confusion": "Both names point at origins, and both are often taught with the same slogan: where something came from does not settle what it is. General fallacy lists carry both, often a few entries apart. The confusion is easier because the genetic fallacy has itself been stretched. Klement records an older, broader sense covering origins and nature in general, and under that sense a word's history would count. Many readers also meet the etymological fallacy inside an argument, such as a debate where one side insists a term must keep its root sense. That makes it look like a judgement about the argument's source, when the error sits in a premise about meaning.",
+  "test": {
+    "q": "A colleague says: 'Nice comes from the Latin for ignorant, so calling someone nice is an insult.' Which fallacy is this?",
+    "a": "The etymological fallacy. The mistake is about what the word now means, not about judging a claim true or false by its source."
+  },
+  "faqs": [
+    {
+      "q": "Is the etymological fallacy a kind of genetic fallacy?",
+      "a": "Only on a broad reading. Klement notes that 'genetic fallacy' has been used for confusing anything's origins with its nature. He also reports that today the term is mostly restricted to beliefs and theories, and the Internet Encyclopedia of Philosophy lists the two separately."
+    },
+    {
+      "q": "Is it ever right to use a word's history or a claim's origin?",
+      "a": "Yes for both. Thiselton allows that etymology can help in lexicography, for instance when two distinct words share one form. Klement shows that a belief produced by a reliable process is, for that reason, probably true, which is a sound genetic argument."
+    },
+    {
+      "q": "Has anyone measured how often people commit these fallacies?",
+      "a": "Not for the etymological fallacy, as far as the atlas could find. For the genetic fallacy the nearest work tests how doctors react to industry funding of a study, and those trials point in different directions."
+    }
+  ],
+  "sources": [
+    {
+      "id": "iep-fallacies",
+      "text": "Dowden, B. Fallacies. Internet Encyclopedia of Philosophy.",
+      "url": "https://iep.utm.edu/fallacy/",
+      "supports": "Separate definitions: the etymological fallacy as assuming a word's meaning can be discovered from its etymology, and the genetic fallacy as discrediting or supporting a claim or argument because of an irrelevant origin.",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "thiselton-1977",
+      "text": "Thiselton, A. C. (1977). Semantics and New Testament interpretation. In I. H. Marshall (ed.), New Testament Interpretation: Essays on Principles and Methods, pp. 75-104. Paternoster Press.",
+      "url": "https://biblicalstudies.org.uk/pdf/nt-interpretation/nti_04.pdf",
+      "supports": "Barr's statement that etymology is about a word's history, not its meaning; the nice, hussy and holy examples; the claim that hundreds of words diverge from or oppose their etymology; the allowance for etymology in cases of homonymy.",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "klement-2002",
+      "text": "Klement, K. C. (2002). When Is Genetic Reasoning Not Fallacious? Argumentation, 16(4), 383-400.",
+      "url": "https://people.umass.edu/klement/GeneticReasoningNotFallacious.pdf",
+      "supports": "The widening of 'genetic fallacy' to confusing anything's origins with its nature; the point that a word's causal history partly fixes its content on many theories of reference; non-fallacious genetic arguments from reliable belief-forming processes.",
+      "checked": "2026-12-02"
+    }
+  ],
+  "writtenAt": "2026-12-02",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

@@ -1,0 +1,64 @@
+{
+  "answer": "Selection bias is a fault in a dataset: whatever decided which cases reached the analysis made the estimate answer a different question from the one asked. Selective omission is an informal label for material left out of a told account, such as a news report or a national history. One distorts a number, the other a story.",
+  "difference": [
+    "Selection bias has a precise home. It needs a target population, a quantity you want from it, and a filter that decided which cases you could see. Hernán, Hernández-Díaz and Robins gave it a causal structure: the analysis conditions on a common effect of the exposure and the outcome, or of their causes. That turns it into a structure you can reason about and sometimes adjust for. Heckman, working on wages, showed that a sample cut by self selection or by an analyst's decisions can be handled as a specification error with its own correction.",
+    "Selective omission has no such home. No research programme runs under the name, and both atlas entries record that no replication exists, for different reasons. Selection bias is a property of data, so the right question is how large it was in a given study, not whether it replicates. Selective omission is a label that has never been operationalised as one effect, so there is nothing to repeat. The nearest working concept is gatekeeping bias in media research, which studies which stories editors run and which they drop.",
+    "The line falls at the denominator. Selection bias is defined against a population you can at least describe. An omission is only measurable when you know everything that could have been said. D'Alessio and Allen make this point about news: without a record of all potential stories, gatekeeping bias can be presumed but not estimated. They found the only workable case in presidential campaigns, where the set of campaign events can be listed. So the two ideas share a logic of something filtered out, but only selection bias comes with tools for sizing the gap."
+  ],
+  "case": "A hypothetical local paper runs a reader poll on the town council and reports that 70 per cent of respondents approve. The poll went only to current subscribers, and people angry with the paper's coverage have cancelled, so the figure is inflated by who could answer. That is selection bias, and the remedy is to reach or reweight the missing people. The same paper also never reported a critical audit of the council. That is selective omission, and no reweighting of the poll would reveal it. You would find it only by setting the paper's coverage against the full list of council business, such as published minutes. One needs a better sample; the other needs a complete record.",
+  "study": {
+    "text": "D'Alessio and Allen (2000) pooled 59 studies of partisan bias in US presidential campaign coverage. Only five could count the events available to report, which is what measuring omission requires. In those five the net gatekeeping bias was close to zero, though the authors warn that five studies are too few to conclude there is none. Elsewhere, they argue, its size cannot be estimated at all.",
+    "source": "dalessio-allen-2000"
+  },
+  "confusion": "The vocabulary overlaps in three places at once. Heckman described sample selection bias as a kind of omitted variables bias, so the word omission sits inside the statistical definition. Media researchers use selection bias for an editor's choice of stories, which is close to what selective omission means. And the same taxonomy reserves omission bias for dropping words from a sentence, not stories from a bulletin. A reader moving between statistics and journalism studies meets the same words pointing at different objects. Both ideas also describe something missing, which makes them sound like one complaint about incomplete information.",
+  "test": {
+    "q": "A hypothetical fitness app announces that its users lose an average of 5 kg, computed only from people still using the app after six months. Which problem is this?",
+    "a": "Selection bias. The average comes from a subset filtered by staying on the app; if the announcement also leaves out how many dropped out, that silence is an omission layered on top."
+  },
+  "faqs": [
+    {
+      "q": "Is selective omission a recognised cognitive bias?",
+      "a": "Not as a tested effect. The phrase is used informally for leaving material out of an account, and the research that comes closest studies it under other names, such as gatekeeping in news selection. There is no experiment or meta-analysis under the label itself."
+    },
+    {
+      "q": "If a researcher drops awkward data before analysis, is that selection bias or omission?",
+      "a": "If the dropped cases change who is in the dataset, it is selection bias. Heckman noted that sample selection decisions by analysts or data processors work in much the same way as self selection by the people studied. Leaving a finished result out of a report is the reporting problem."
+    },
+    {
+      "q": "Can selection bias be corrected?",
+      "a": "Sometimes. Heckman proposed a two stage estimator for censored samples, and the structural approach of Hernán and colleagues gives a unified way to think about adjustment. Both depend on assumptions about the selection process, so a correction is an argument, not a guarantee."
+    }
+  ],
+  "sources": [
+    {
+      "id": "hernan-2004",
+      "text": "Hernán, M. A., Hernández-Díaz, S., & Robins, J. M. (2004). A structural approach to selection bias. Epidemiology, 15(5), 615-625",
+      "url": "https://doi.org/10.1097/01.ede.0000135174.63482.43",
+      "supports": "Selection bias as conditioning on a common effect of exposure (or a cause) and outcome (or a cause), distinguished from confounding, with a unified approach to adjustment.",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "heckman-1979",
+      "text": "Heckman, J. J. (1979). Sample selection bias as a specification error. Econometrica, 47(1), 153-161",
+      "url": "https://math.la.asu.edu/~prhahn/Heckman79.pdf",
+      "supports": "Selection bias framed as an omitted variables or specification error; two sources (self selection and analysts' sample selection decisions); a two stage estimator for censored samples.",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "dalessio-allen-2000",
+      "text": "D'Alessio, D., & Allen, M. (2000). Media bias in presidential elections: A meta-analysis. Journal of Communication, 50(4), 133-156",
+      "url": "http://jonathanstray.com/papers/Media%20Bias%20in%20Presidential%20Elections.pdf",
+      "supports": "Gatekeeping bias defined as editors selecting and deselecting stories; its magnitude cannot be estimated without population data; five campaign studies showed net gatekeeping bias essentially zero, with the caution that this is premature to generalise.",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "spinde-2023",
+      "text": "Spinde, T., Hinterreiter, S., Haak, F., Ruas, T., Giese, H., Meuschke, N., & Gipp, B. (2023). The media bias taxonomy: A systematic literature review on the forms and automated detection of media bias. arXiv:2312.16148",
+      "url": "https://arxiv.org/html/2312.16148v3",
+      "supports": "Media research uses selection (gatekeeping) bias for choosing stories, and omission bias for omitting words from a sentence.",
+      "checked": "2026-12-02"
+    }
+  ],
+  "writtenAt": "2026-12-02",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

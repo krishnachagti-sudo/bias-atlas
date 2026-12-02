@@ -1,0 +1,57 @@
+{
+  "answer": "Ad hominem rejects a claim by attacking the person who makes it: their character, motives or consistency. The association fallacy rejects a claim, or a person, because of who else holds it or keeps company with it. Logic texts often file guilt by association under ad hominem, but it can also target an idea with no arguer in sight.",
+  "difference": [
+    "Ad hominem draws on facts about the speaker. The standard forms point to a discreditable trait, to a self-interest that might explain the position, or to the speaker failing to follow their own advice. The association fallacy draws on facts about someone else. A third party carries the bad reputation, and the argument relies on a link, such as membership, friendship, shared support or shared origin in a cause, to carry that reputation across to the claim or the person.",
+    "So the line falls where the damaging fact sits. If it is about the arguer, it is ad hominem. If it is about the arguer's company and only reaches them through a link, it is guilt by association, which the Internet Encyclopedia of Philosophy treats as a branch of ad hominem aimed at the arguer's associates. The fit is imperfect. 'Hitler backed this policy' attacks a view, not the person now defending it, and Harris, Hsu and Madsen note that some researchers think calling it ad hominem stretches the term. They suggest it could equally be read as an appeal to a negative authority.",
+    "Neither move is always an error. The encyclopedia entries both say the hard part is deciding whether the personal or associated fact is relevant. The evidence base also differs. That personal attacks shift belief has been repeated across labs and languages. The association literature is mixed: the effect is real in some designs, and how far it reaches in realistic settings is less clear. A note claiming both are equally established would outrun the record."
+  ],
+  "case": "A hypothetical council debates a new cycle lane. One opponent says the planner who drew it up drives everywhere herself. That is ad hominem in its tu quoque form, and the fair reply is that her commute does not change the traffic counts. A second opponent says the plan is backed by the same campaign group that pushed a failed one-way scheme last year. That is an association argument, and the fair reply is different: ask whether the group's backing tells you anything about this plan. If most of its past schemes failed for reasons that apply here, the link carries some evidence. If the schemes had nothing in common, it carries almost none.",
+  "study": {
+    "text": "Harris, Hsu and Madsen (2012) ran three experiments on arguments that judged a policy by the leader who had adopted it: Hitler in the first two, and in the third a fictional alien leader called Zhang, so that participants brought no prior knowledge. Ratings of how convincing the argument was matched Bayesian predictions built from how likely the leader was to be linked with good and bad policies. The force of the association tracked how informative the link was, not any attack on the arguer's character.",
+    "source": "harris-2012"
+  },
+  "confusion": "The two are mixed up because the reference works themselves nest them. The Internet Encyclopedia of Philosophy defines guilt by association as a version of ad hominem and, in the same entry, gives circumstantial ad hominem as another name for it. Both moves also turn attention away from the argument and towards people, and both turn up in the same smear campaigns. McCarthy-era attacks on officials for the company they kept are the textbook example, and they read as personal attacks even though the evidence offered was about other people.",
+  "test": {
+    "q": "'Ignore her climate figures; she flew to the conference.' Is that ad hominem or the association fallacy?",
+    "a": "Ad hominem, in its tu quoque form. The attack uses her own conduct, and no third party's reputation is involved."
+  },
+  "faqs": [
+    {
+      "q": "Is guilt by association always a fallacy?",
+      "a": "No. When the association is informative it is weak evidence, not a fallacy. Harris and colleagues found people weighed it roughly as a Bayesian would, discounting it where the link said little and taking it seriously where it said more."
+    },
+    {
+      "q": "Is pointing out a conflict of interest an ad hominem?",
+      "a": "It is the circumstantial form. It becomes a fallacy when the interest is used in place of checking the work. The Stanford Encyclopedia of Philosophy's example is industry studies on factory pollution: they may be self-serving and still be sound."
+    },
+    {
+      "q": "What is reductio ad Hitlerum?",
+      "a": "Leo Strauss's 1953 name for rejecting a view because Hitler held it. Strauss's own answer was that a view is not refuted because Hitler happened to share it. It is an association argument aimed at an idea rather than at the person now arguing for it."
+    }
+  ],
+  "sources": [
+    {
+      "id": "iep-fallacies",
+      "text": "Dowden, B. Fallacies. Internet Encyclopedia of Philosophy.",
+      "url": "https://iep.utm.edu/fallacy/",
+      "supports": "Definition of ad hominem as an irrelevant attack on the arguer; the difficulty of deciding whether an attack is relevant; guilt by association defined as a version of ad hominem that attacks the arguer's associates, also called circumstantial ad hominem; the McCarthyism example.",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "sep-fallacies",
+      "text": "Hansen, H. (2024). Fallacies. Stanford Encyclopedia of Philosophy, revision of 30 August 2024.",
+      "url": "https://plato.stanford.edu/entries/fallacies/",
+      "supports": "The abusive, circumstantial and tu quoque forms of ad hominem; the self-interested factory studies example; the statement that these forms are sometimes used fairly and sometimes fallaciously.",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "harris-2012",
+      "text": "Harris, A. J. L., Hsu, A. S., & Madsen, J. K. (2012). Because Hitler did it! Quantitative tests of Bayesian argumentation using ad hominem. Thinking & Reasoning, 18(3), 311-343.",
+      "url": "https://cocosci.princeton.edu/annehsu/papers/Hitler.pdf",
+      "supports": "Three experiments in which convincingness of ad Hitlerum arguments matched Bayesian prescriptions; the fictional leader Zhang in Experiment 3; the note that classing ad Hitlerum as ad hominem may be too broad because it does not attack the present proponent, and that it could be read as an appeal to negative authority; the Strauss quotation.",
+      "checked": "2026-12-02"
+    }
+  ],
+  "writtenAt": "2026-12-02",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

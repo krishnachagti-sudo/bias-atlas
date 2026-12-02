@@ -1,0 +1,51 @@
+{
+  "answer": "The Pygmalion effect is the claim that raising a teacher's or manager's expectations of someone raises that person's performance. The Golem effect is the reverse claim, that low expectations drag performance down. They are two directions of one self-fulfilling prophecy, and evidence for one direction does not establish the other. Both have mixed records.",
+  "difference": [
+    "Pygmalion comes from Rosenthal and Jacobson's 1968 study at Oak School, where teachers were told that randomly chosen children were about to bloom. Golem was named in 1982 by Babad, Inbar and Rosenthal, who split teacher expectancy effects into positive outcomes, which they called Galatea, and negative outcomes, which they called Golem.",
+    "The line between them is the direction of the expectation, and that changes what can be tested. Raising expectations is easy to do ethically. Lowering them on purpose is not. Jussim and Harber (2005) point out that Rosenthal and Jacobson manipulated positive expectations only, since instilling false negative ones would have been unethical. The original Pygmalion study therefore says nothing about Golem, and most Golem evidence is indirect.",
+    "Neither direction is on firm ground. The same review of 35 years of research concluded that classroom self-fulfilling prophecies do occur but are typically small, and that whether they do more harm than good remains unclear. That is why both entries carry a mixed verdict. Babad's study, the one most often cited for Golem, is read in the review as a mixed picture with no consistent sign that negative effects outweigh positive ones.",
+    "Babad and colleagues also found the effect depended on the teacher. Teachers who were swayed by biasing information treated pupils they saw as low potential negatively, while teachers who were not swayed treated all groups equitably. That points to a property of some perceivers rather than a general law about expectations."
+  ],
+  "case": "Babad and colleagues' gym classes are a documented case where the two readings come apart. Among high-bias teachers, pupils labelled high expectancy outperformed pupils labelled low expectancy. That gap alone fits Pygmalion, Golem or both. Jussim and Harber used pupils of low-bias teachers as a baseline and found the answer changed by task. The distance jump looked like Golem. For sit-ups and push-ups, low expectancy pupils of high-bias teachers did 3.8 fewer than their baseline counterparts and high expectancy pupils 4.7 more, leaning towards Pygmalion. Running speed showed no negative effect at all.",
+  "study": {
+    "text": "Babad, Inbar and Rosenthal (1982) first sorted 26 student teachers by how far biasing information about pupils' status swayed their scoring of drawings. They then compared how these teachers treated 202 pupils. High-bias teachers treated pupils they saw as low potential negatively, and the negative expectancy effects showed up in pupils' performance on specially designed tasks. Unbiased teachers treated all three groups equitably. The study separated the two directions by name and tied Golem to the teacher, not the label.",
+    "source": "babad-1982"
+  },
+  "confusion": "People mix them up because they share a mechanism and a researcher. Rosenthal is an author on both founding papers, and the self-fulfilling prophecy covers both directions. It is tempting to treat Golem as proven once Pygmalion is accepted. That step does not hold. Positive and negative effects could differ in size or appear in different settings, and deliberate low expectations are rarely tested, for ethical reasons rather than because anyone has shown the effect is absent.",
+  "test": {
+    "q": "A coach is told at random that three players on a new squad are late developers with little promise. By the end of the season those three have improved less than the rest. If the claim is that the label caused the gap, which effect is being claimed?",
+    "a": "Golem. A low expectation is said to have lowered performance; a Pygmalion claim would need a raised expectation lifting it."
+  },
+  "faqs": [
+    {
+      "q": "Is the Golem effect stronger than the Pygmalion effect?",
+      "a": "Many reviews have assumed that negative self-fulfilling prophecies are the likelier kind. Jussim and Harber found only three published teacher expectation studies on the question, and they yielded a decidedly mixed picture. There is no settled answer."
+    },
+    {
+      "q": "How big is the Pygmalion effect?",
+      "a": "Smaller than its reputation. Jussim and Harber put effects in most naturalistic studies and meta-analyses at about .1 to .2, and say they do not accumulate greatly over time and may be more likely to dissipate."
+    },
+    {
+      "q": "Who is most affected by teacher expectations?",
+      "a": "The same review suggests that powerful self-fulfilling prophecies may occur selectively among pupils from stigmatised social groups. Babad and colleagues found that the teacher mattered too: unbiased teachers showed no differential treatment."
+    }
+  ],
+  "sources": [
+    {
+      "id": "babad-1982",
+      "text": "Babad, E. Y., Inbar, J., & Rosenthal, R. (1982). Pygmalion, Galatea, and the Golem: Investigations of biased and unbiased teachers. Journal of Educational Psychology, 74(4), 459-474.",
+      "url": "https://cris.huji.ac.il/en/publications/pygmalion-galatea-and-the-golem-investigations-of-biased-and-unbi",
+      "supports": "Distinguishes positive (Galatea) and negative (Golem) expectancy outcomes; 26 student teachers classed as biased or unbiased; high-bias teachers treated pupils perceived as low potential negatively, unbiased teachers treated all groups (N = 202) equitably; negative effects appeared in pupils' task performance.",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "jussim-harber-2005",
+      "text": "Jussim, L., & Harber, K. D. (2005). Teacher expectations and self-fulfilling prophecies: Knowns and unknowns, resolved and unresolved controversies. Personality and Social Psychology Review, 9(2), 131-155.",
+      "url": "https://doi.org/10.1207/s15327957pspr0902_3",
+      "supports": "Expectancy effects typically small (.1 to .2) and may dissipate; harm versus help unclear; Rosenthal and Jacobson manipulated positive expectations only as negative ones would be unethical; only three studies on positive versus negative power, decidedly mixed; reanalysis of Babad et al. by task (distance jump, sit-ups/push-ups 3.8 fewer vs 4.7 more, running speed); powerful effects may concentrate among stigmatised groups.",
+      "checked": "2026-12-02"
+    }
+  ],
+  "writtenAt": "2026-12-02",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

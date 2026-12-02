@@ -1,0 +1,64 @@
+{
+  "answer": "The fundamental attribution error is about judging other people: an observer credits someone's character for behaviour the situation produced. The self-serving bias is about judging yourself: you take more credit for your successes than for your failures. One weighs person against situation when explaining others; the other compares good and bad outcomes when explaining your own.",
+  "difference": [
+    "The fundamental attribution error is an observer's error. Its testable core is what Gilbert and Malone (1995) call the correspondence bias: inferring a lasting disposition from behaviour that the situation fully explains. Nothing in that definition needs the behaviour to be good or bad, or the observer to have any stake in it. A neutral act forced by circumstance is enough. The mistake lies in how much weight goes to the person and how little to the setting.",
+    "The self-serving bias is an actor's pattern, and outcome valence is the whole point. It is measured as a gap: the same person gives more internal, stable and global causes for good outcomes than for bad ones. Mezulis and colleagues (2004) pooled 266 studies and found an average d of 0.96, present in nearly all samples. The gap was smaller in Asian samples (d = 0.30) and smallest in samples with depression (d = 0.21). Miller and Ross (1975), who named the claim, found support for the credit-taking half and only minimal evidence for the blame-shifting half.",
+    "So the line falls on two axes. The fundamental attribution error asks whether the explainer underrates the situation behind someone else's behaviour. The self-serving bias asks whether the explainer treats their own wins and losses differently. Both are rated replicated in our entries, but on different evidence: one rests on forced-behaviour experiments, the other on outcome attributions pooled across hundreds of studies. Neither licenses the popular slogan that we excuse ourselves and blame others. That slogan is the actor-observer hypothesis, which has the weakest support of the three."
+  ],
+  "case": "A hypothetical sales team. Two reps, Ana and Ben, both beat target in spring and miss it in autumn, after a competitor cuts prices. The fundamental attribution error predicts that their manager, watching from outside, reads both quarters as signs of character: drive in spring, slackness in autumn, with the price cut underweighted each time. The self-serving bias predicts something about Ana's own account instead: she credits her skill for spring and blames the competitor for autumn. In spring, manager and rep agree that Ana caused the result. In autumn they disagree, and each bias accounts for one side of that disagreement.",
+  "study": {
+    "text": "Malle (2006) meta-analysed 173 published studies of the claim that people explain their own behaviour by the situation and other people's by the person. The average effect was close to zero, d = -0.016 to 0.095. Split by valence, the asymmetry held for negative events and reversed for positive ones. Malle suggests this valence effect may be a self-serving pattern, and concludes that across valence no actor-observer asymmetry exists. The self-versus-other contrast often credited to attribution error turns out to track whether the outcome was good or bad.",
+    "source": "malle-2006"
+  },
+  "confusion": "Both are attribution biases, both use the language of person and situation, and textbooks teach them in the same chapter. The bridge between them is the everyday phrase that people excuse themselves and blame others. That phrase sounds like the fundamental attribution error, because it involves blaming character, and like the self-serving bias, because it involves excusing yourself. It is neither. The fundamental attribution error says nothing about the self, and the self-serving bias says nothing about how you judge other people. When the self-and-other comparison is tested directly, what survives is a difference between good and bad outcomes rather than between self and other.",
+  "test": {
+    "q": "A pupil hears a classmate give a speech for school uniforms. The teacher picked the side. The pupil concludes the classmate must like uniforms. Which bias is this?",
+    "a": "The fundamental attribution error, in its correspondence-bias form: an attitude is inferred from behaviour the assignment explains, and no one is judging their own success or failure."
+  },
+  "faqs": [
+    {
+      "q": "Is the self-serving bias the opposite of the fundamental attribution error?",
+      "a": "No. They sit on different axes. One concerns the weight given to the situation behind another person's behaviour. The other concerns how one person explains their own good and bad outcomes. A single person can show both at once, as in the sales case above."
+    },
+    {
+      "q": "Is taking credit for a success a sign of the self-serving bias?",
+      "a": "Not on its own. A single attribution can be accurate. The bias is the gap between how you explain wins and how you explain losses. Miller and Ross found the credit-taking side better supported than the blame-shifting side."
+    },
+    {
+      "q": "Is the self-serving bias about protecting self-esteem?",
+      "a": "That is the common reading, but it is not settled. Miller and Ross proposed that the effect need not come from motivational distortion. People expect their actions to succeed, see a closer link between action and outcome when success grows, and misread contingency."
+    }
+  ],
+  "sources": [
+    {
+      "id": "gilbert-malone-1995",
+      "text": "Gilbert, D. T., & Malone, P. S. (1995). The correspondence bias. Psychological Bulletin, 117(1), 21-38.",
+      "url": "https://doi.org/10.1037/0033-2909.117.1.21",
+      "supports": "Definition of the correspondence bias as inferring enduring dispositions from behaviour the situation can entirely explain (abstract, read via PubMed record 7870861).",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "miller-ross-1975",
+      "text": "Miller, D. T., & Ross, M. (1975). Self-serving biases in the attribution of causality: Fact or fiction? Psychological Bulletin, 82(2), 213-225.",
+      "url": "https://web.mit.edu/curhan/www/docs/Articles/biases/82_Psychological_Bulletin_213_(Miller).pdf",
+      "supports": "Some support for self-enhancing attributions after success, only minimal evidence for self-protective attributions after failure, and the proposal that the effect may not be motivational but due to expectation, perceived covariation and misread contingency (abstract, page 213).",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "mezulis-2004",
+      "text": "Mezulis, A. H., Abramson, L. Y., Hyde, J. S., & Hankin, B. L. (2004). Is there a universal positivity bias in attributions? A meta-analytic review of individual, developmental, and cultural differences in the self-serving attributional bias. Psychological Bulletin, 130(5), 711-747.",
+      "url": "https://doi.org/10.1037/0033-2909.130.5.711",
+      "supports": "266 studies, 503 effect sizes, average d = 0.96; bias present in nearly all samples; Asian samples d = 0.30 versus U.S. d = 1.05; depression d = 0.21 (abstract, read via PubMed record 15367078).",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "malle-2006",
+      "text": "Malle, B. F. (2006). The actor-observer asymmetry in attribution: A (surprising) meta-analysis. Psychological Bulletin, 132(6), 895-919.",
+      "url": "https://doi.org/10.1037/0033-2909.132.6.895",
+      "supports": "173 studies, average effects d = -0.016 to 0.095; asymmetry held for negative events and reversed for positive events; the valence effect may indicate a self-serving pattern; across valence no actor-observer asymmetry exists (abstract, read via PubMed record 17073526).",
+      "checked": "2026-12-02"
+    }
+  ],
+  "writtenAt": "2026-12-02",
+  "author": "Krishna Chagti, The Bias Atlas"
+}
