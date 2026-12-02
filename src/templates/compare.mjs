@@ -86,7 +86,41 @@ ${rows.map(([k, v]) => `          <div class="cmp-f"><dt>${escapeHtml(k)}</dt><d
 }
 
 /** /compare/<a>-vs-<b>/ */
-export function comparePage(pair, { base = '/', origin = '', entries = [] } = {}) {
+// A written note on the pair (src/data/compare-notes/<a>-vs-<b>.json), added
+// from Dec 2026 to the pairs people actually search for. Without one the page
+// is quoted from the two entries only; with one it carries our own account of
+// the difference, a case that separates them, the study that told them apart,
+// why people mix them up and a check question, every claim sourced.
+export const NOTE_MIN = { answer: [40, 60], case: 60, words: 450, sources: 2, faqs: 2 };
+const wc = (t) => String(t || '').trim().split(/\s+/).filter(Boolean).length;
+export function noteWords(n) {
+  return [n.answer, ...(n.difference || []), n.case, n.study && n.study.text, n.confusion, n.test && n.test.q, n.test && n.test.a, ...(n.faqs || []).map((f) => `${f.q} ${f.a}`)].reduce((t, x) => t + wc(x), 0);
+}
+
+function noteBlock(n) {
+  const e = escapeHtml;
+  const src = (id) => (n.sources || []).find((s) => s.id === id) || {};
+  return `
+    <section class="cmp-note" aria-labelledby="cn-diff">
+      <h2 class="vd-h" id="cn-diff">The difference, in plain terms</h2>
+${(n.difference || []).map((p) => `      <p class="vd-p">${e(p)}</p>`).join('\n')}
+      <h2 class="vd-h">One case that separates them</h2>
+      <p class="vd-p">${e(n.case)}</p>
+      <h2 class="vd-h">What told them apart</h2>
+      <p class="vd-p">${e(n.study.text)} <a href="${e(src(n.study.source).url || '')}" rel="noopener">Source</a>.</p>
+      <h2 class="vd-h">Why people mix them up</h2>
+      <p class="vd-p">${e(n.confusion)}</p>
+      <h2 class="vd-h">Check yourself</h2>
+      <details class="cmp-test"><summary>${e(n.test.q)}</summary><p class="vd-p">${e(n.test.a)}</p></details>
+      <h2 class="vd-h">Sources for this note</h2>
+      <ol class="cmp-why">
+${(n.sources || []).map((s) => `        <li><a href="${e(s.url)}" rel="noopener">${e(s.text)}</a>. Supports: ${e(s.supports)}. Checked ${e(s.checked)}.</li>`).join('\n')}
+      </ol>
+    </section>
+`;
+}
+
+export function comparePage(pair, { base = '/', origin = '', entries = [], note = null } = {}) {
   const { a, b, why } = pair;
   const sa = (a.replication || {}).state;
   const sb = (b.replication || {}).state;
@@ -94,11 +128,12 @@ export function comparePage(pair, { base = '/', origin = '', entries = [] } = {}
 
   // The lead sentence states the difference when there is one, because that is
   // the thing a reader citing both of them has most likely got wrong.
-  const answer = differs
+  const answer = note ? note.answer : differs
     ? `${a.name} and ${b.name} get mixed up, and they did not fare the same: ${a.name} is recorded here as ${String(replicationLabel(sa)).toLowerCase()} and ${b.name} as ${String(replicationLabel(sb)).toLowerCase()}.`
     : `${a.name} and ${b.name} get mixed up, and both are recorded here as ${String(replicationLabel(sa)).toLowerCase()}. What separates them is the claim, not the evidence.`;
 
   const faq = hubFaq([
+    ...(note ? (note.faqs || []).map((f) => ({ q: f.q, a: escapeHtml(f.a) })) : []),
     {
       q: `What is the difference between ${a.name} and ${b.name}?`,
       a: `${escapeHtml(a.name)} claims that ${escapeHtml(String(a.statement || '').replace(/^./, (c) => c.toLowerCase()))} ${escapeHtml(b.name)} claims that ${escapeHtml(String(b.statement || '').replace(/^./, (c) => c.toLowerCase()))}`,
@@ -117,9 +152,9 @@ ${hubHead({
     answer,
     base,
     crumbs: [['tensions/', 'Pairs that disagree']],
-    lede: 'Side by side, from the two entries. Nothing on this page is written about the pair — every line is quoted from one entry or the other.',
+    lede: note ? 'Our note on the pair first, every claim sourced; then the two entries side by side.' : 'Side by side, from the two entries. Nothing on this page is written about the pair — every line is quoted from one entry or the other.',
   })}
-    <div class="cmp-grid">
+${note ? noteBlock(note) : ''}    <div class="cmp-grid">
 ${column(a, base)}
 ${column(b, base)}
     </div>

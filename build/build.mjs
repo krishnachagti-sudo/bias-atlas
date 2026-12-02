@@ -246,7 +246,11 @@ for (const f of sheetFields(entries)) pages[sheetPath(f.cat)] = sheetPage(f, { b
 // than two copies of itself.
 const PAIRS = comparePairs(graph, entries);
 pages['compare/'] = compareIndexPage(PAIRS, { base, origin, entries });
-for (const pr of PAIRS) pages[pr.slug] = comparePage(pr, { base, origin, entries });
+// Written notes on searched-for pairs (src/data/compare-notes/<a>-vs-<b>.json).
+const NOTES = existsSync('src/data/compare-notes')
+  ? Object.fromEntries(readdirSync('src/data/compare-notes').filter((f) => f.endsWith('.json')).map((f) => [`compare/${f.slice(0, -5)}/`, JSON.parse(readFileSync('src/data/compare-notes/' + f, 'utf8'))]))
+  : {};
+for (const pr of PAIRS) pages[pr.slug] = comparePage(pr, { base, origin, entries, note: NOTES[pr.slug] || null });
 const sets = collections(entries, graph);
 pages['collections/'] = collectionsPage({ base, origin, entries, sets });
 for (const c of sets) pages[`collections/${c.slug}/`] = collectionPage(c, { base, origin, entries });
@@ -302,7 +306,8 @@ const write = async (path, body) => {
 // The sitemap filter below drops them because it reads the robots directive.
 {
   const policy = existsSync('src/data/index-policy.json') ? JSON.parse(readFileSync('src/data/index-policy.json', 'utf8')) : null;
-  const noindexed = makeIndexPolicy(policy);
+  // A pair with a written note is indexed whatever the section rule says.
+  const noindexed = makeIndexPolicy(policy && { ...policy, keep: [...(policy.keep || []), ...Object.keys(NOTES)] });
   for (const k of Object.keys(pages)) if (noindexed(k)) pages[k] = applyNoindex(pages[k]);
 }
 for (const [path, html] of Object.entries(pages)) {
