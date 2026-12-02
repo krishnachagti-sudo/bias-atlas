@@ -14,6 +14,9 @@ this file differs. The detector measures; this run researches, judges by
 - `autopublish.json` in law-tome-waves: the `biasAtlas` block is the switch and
   the cap. If `biasAtlas.enabled` is not `true`, publish nothing and write the
   pack as drafts.
+  If `biasAtlas.pages` is `false` or `biasAtlas.maxPagesPerDay` is 0, make no
+  new case pages and no backfill: publish bias-page examples only, and list the
+  catches that would have had a page under "Case pages held (paused)".
 
 ## Running the detector
 
