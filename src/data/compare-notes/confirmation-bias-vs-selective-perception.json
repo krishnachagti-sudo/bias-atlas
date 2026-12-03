@@ -1,0 +1,64 @@
+{
+  "answer": "Selective perception is about what people take in from a complex scene: their loyalties or job steer which parts they notice, so two people report different events. Confirmation bias is about how people search for and read evidence on a belief they hold. One concerns the intake of an event. The other concerns testing a hypothesis.",
+  "difference": [
+    "Selective perception starts with a stimulus too rich to take in whole. Dearborn and Simon stated the idea in 1958: shown something complex, a person perceives what they are ready to perceive, and the more ambiguous the stimulus, the more the result depends on the person. Their executives read the same business case, and the sales managers named sales as the main problem far more often than the others did. No hypothesis was being tested. Their role decided what stood out.",
+    "Confirmation bias needs a belief or hypothesis first. Nickerson describes it as unwitting selectivity in gathering and using evidence that bears on a view, which covers what people go looking for, how they weigh what they find and what they later recall. The direction is set by the belief, not by allegiance or role as such.",
+    "The line between them is the stage at which the slant enters. Selective perception claims that the event itself is registered differently. Confirmation bias usually works later, on search and interpretation. The verdicts differ too. Confirmation bias is marked replicated on the strength of a selective exposure meta-analysis. Selective perception is marked mixed, because the classic studies are small and the best modern test found the slant in judgements rather than in seeing."
+  ],
+  "case": "Hastorf and Cantril showed the same film of a rough 1951 Dartmouth against Princeton football game to students at both colleges. Princeton students checked an average of 9.8 infractions by Dartmouth and 4.2 by their own side. Dartmouth students saw 4.3 by Dartmouth and 4.4 by Princeton. The authors read this as two groups seeing different games. A confirmation bias account gives a different story: students arrived believing the other side had started the rough play and read ambiguous moments to fit. The two accounts predict different things about what viewers attend to and remember. Selective perception expects those to differ by group. Confirmation bias allows them to match while the verdicts differ.",
+  "study": {
+    "text": "Huff and colleagues (2017) tested that question with Borussia Dortmund and Bayern Munich fans watching the 2013 Champions League final live. The fans' later judgements of each team's contribution split by allegiance, d = 0.83. Yet eye movements, event segmentation and cued recall did not differ between the groups. The authors concluded that fandom biases subjective judgements but not basic perceptual and cognitive processes. That result fits an interpretation stage account better than a perceptual one, though it comes from one match and a small eye-tracked subsample.",
+    "source": "huff-2017"
+  },
+  "confusion": "Both are described with the same verb. People with a stake are said to see what they want to see, and that phrase fits either idea. The best known demonstration adds to it. Hastorf and Cantril's study is usually cited as proof of selective perception, yet it recorded only what students checked and said afterwards, which is equally what confirmation bias would produce. Huff and colleagues make the same point: the football result is a retrospective judgement that is often read as evidence about perception. Without a measure of attention or memory taken during the event, the two cannot be separated.",
+  "test": {
+    "q": "A safety officer and a marketing manager read the same incident report. The officer lists the missing guard rail as the main issue, and the manager lists the bad press. Neither had a theory beforehand. Which fits better?",
+    "a": "Selective perception. Each person's role decided what stood out, and no prior belief was being tested."
+  },
+  "faqs": [
+    {
+      "q": "Does selective perception change what people actually see?",
+      "a": "The evidence is thin. In Huff and colleagues' study, rival fans looked at the same parts of the screen and remembered the same events, and differed only in their later judgements. Strong claims that loyalty alters perception itself go beyond what has been shown."
+    },
+    {
+      "q": "Did Hastorf and Cantril say one group was wrong?",
+      "a": "No. They state in a footnote that they were not concerned with guilt or blame, and they warn that a film of a game follows the ball and leaves out much of the action."
+    },
+    {
+      "q": "Is selective perception always driven by motives?",
+      "a": "Not on Dearborn and Simon's account. They set their study up so that executives had no immediate motive to favour their own department, and read the result as a learned habit of attention built up through their work."
+    }
+  ],
+  "sources": [
+    {
+      "id": "hastorf-cantril-1954",
+      "text": "Hastorf, A. H., & Cantril, H. (1954). They saw a game: A case study. Journal of Abnormal and Social Psychology, 49(1), 129-134.",
+      "url": "https://doi.org/10.1037/h0057880",
+      "supports": "Table 2: Princeton students (N = 49) checked a mean 9.8 Dartmouth and 4.2 Princeton infractions; Dartmouth students (N = 48) checked 4.3 and 4.4. Nearly nine tenths of Princeton students thought the other side started the rough play. Authors write the game was many different games; footnotes disclaim judgement of guilt and note the film follows the ball. Read in full from a scanned copy.",
+      "checked": "2026-12-03"
+    },
+    {
+      "id": "dearborn-simon-1958",
+      "text": "Dearborn, D. C., & Simon, H. A. (1958). Selective perception: A note on the departmental identifications of executives. Sociometry, 21(2), 140-144.",
+      "url": "https://iiif.library.cmu.edu/file/Simon_box00064_fld04875_bdl0001_doc0001/Simon_box00064_fld04875_bdl0001_doc0001.pdf",
+      "supports": "Presented with a complex stimulus, the subject perceives what he is ready to perceive, more so the more ambiguous the stimulus; 5 of 6 sales executives against 29% of others named sales as the main problem; the situation removed immediate motivation, so the data are read as internalised selective processes.",
+      "checked": "2026-12-03"
+    },
+    {
+      "id": "huff-2017",
+      "text": "Huff, M., Papenmeier, F., Maurer, A. E., Meitz, T. G. K., Garsoffky, B., & Schwan, S. (2017). Fandom biases retrospective judgments not perception. Scientific Reports, 7, 43083.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5324040/",
+      "supports": "Rival fans' retrospective judgements differed, t(49) = 2.89, p = 0.006, d = 0.83, while eye movements, event segmentation and recall did not; fandom biases subjective judgements but not basic perceptual and cognitive processes; the earlier football result is often interpreted as evidence for selective perception though it reported only retrospective judgements.",
+      "checked": "2026-12-03"
+    },
+    {
+      "id": "nickerson-1998",
+      "text": "Nickerson, R. S. (1998). Confirmation bias: A ubiquitous phenomenon in many guises. Review of General Psychology, 2(2), 175-220.",
+      "url": "https://pages.ucsd.edu/~cmckenzie/nickersonConfirmationBias.pdf",
+      "supports": "Confirmation bias refers usually to unwitting selectivity in the acquisition and use of evidence, including selective gathering, undue weighting and distorted recall of evidence bearing on a favoured view.",
+      "checked": "2026-12-03"
+    }
+  ],
+  "writtenAt": "2026-12-03",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

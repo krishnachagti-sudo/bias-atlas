@@ -1,0 +1,57 @@
+{
+  "answer": "Group polarisation is a claim about direction: after discussion, like-minded people end up further along the side they already leaned towards. Groupthink is a claim about decision quality: cohesive, insulated groups under pressure seek agreement, silence doubt and choose badly. Polarisation needs only a shared lean. Groupthink names a chain of causes, and that chain has held up poorly.",
+  "difference": [
+    "Group polarisation began as the risky shift, Stoner's 1961 finding that groups advised riskier options than their members had alone. Myers and Lamm widened it in 1976 into a general claim: discussion tends to strengthen whatever position was already dominant in the group. The claim says nothing about whether the new position is wiser. A group can polarise towards caution, towards leniency or towards a correct answer.",
+    "Groupthink, from Irving Janis in 1972, is a model of failure. It sets out antecedents, such as high cohesion, insulation from outsiders, a directive leader and a stressful situation, which are said to produce concurrence seeking. That in turn produces symptoms such as self-censorship and an illusion of unanimity, and those lead to poor decisions. The line between the two is that polarisation describes a shift in an average, while groupthink explains a bad outcome through a specific set of conditions.",
+    "Both entries are marked mixed, for different reasons. The polarisation effect is found in most tests, but Myers and Lamm themselves wrote that it is not always observed and is usually small. For groupthink, the descriptive part has fared better than the causal part. Tetlock and colleagues found that historians' accounts matched Janis's classification of cases, while group cohesiveness and situational stress did not predict the symptoms. Robert Baron's 2005 review argues that what Janis described is common in ordinary groups without his antecedents, and that group polarisation is one reason why."
+  ],
+  "case": "Hypothetical: a hiring panel of five, who have never worked together and have no leader, each lean slightly towards one candidate after reading the files. After an hour's discussion they favour that candidate more strongly than any of them did alone. Group polarisation predicts exactly this, because all it needs is a shared initial lean. Groupthink, read strictly, predicts little here: the panel is not cohesive, not insulated and not under threat. If the same shift happened in a close-knit board facing a crisis and led to a costly mistake, a groupthink account would claim the case, and the polarisation account would still describe only the shift.",
+  "study": {
+    "text": "Baron (2005) set the two side by side. He notes that the key condition for group polarisation is a like-minded group, and that cohesion, crisis, threat, directive leadership and time pressure, Janis's antecedents, are rarely present in polarisation research and have not been found to heighten polarisation when manipulated. He uses this to argue that Janis was right about the symptoms of groupthink and wrong about the conditions that cause them.",
+    "source": "baron-2005"
+  },
+  "confusion": "They are mixed up because both describe groups that end up more extreme and more confident than their members were. Baron's summary of Janis's model ends in polarised, extreme solutions, so polarisation looks like one symptom of groupthink. In everyday speech the word groupthink is also stretched to cover any conformity in a group, which is far wider than the model Janis proposed. Read that way, every polarised discussion looks like groupthink.",
+  "test": {
+    "q": "Strangers who mildly support a new tax meet once to discuss it and leave supporting it more strongly. No leader, no pressure, no bad decision. Polarisation or groupthink?",
+    "a": "Group polarisation. A shared lean was strengthened by discussion, and none of groupthink's conditions or failures are present."
+  },
+  "faqs": [
+    {
+      "q": "Does group polarisation mean every member becomes more extreme?",
+      "a": "No. It is defined on the group's average. Myers and Lamm give an example where members starting at +3, +1 and -2 all settle on +1, so the mean moves outward while no individual becomes more extreme."
+    },
+    {
+      "q": "Is cohesion the cause of groupthink?",
+      "a": "The evidence does not support that as a general rule. Tetlock and colleagues found cohesiveness did not independently predict groupthink symptoms in historical cases, while structural and procedural faults in the organisation did."
+    },
+    {
+      "q": "Can group polarisation lead to good decisions?",
+      "a": "Yes. It describes direction, not quality. If a group already leans towards a correct answer, discussion can strengthen that lean. Groupthink, by contrast, is defined by poor decision making."
+    }
+  ],
+  "sources": [
+    {
+      "id": "myers-lamm-1976",
+      "text": "Myers, D. G., & Lamm, H. (1976). The group polarization phenomenon. Psychological Bulletin, 83(4), 602-627.",
+      "url": "https://pub-fb5027e0bdfb4fc4ab71242ed2116543.r2.dev/uploads/GroupPolarizationPhenomenon.pdf",
+      "supports": "Opens with Stoner's 1961 choice-dilemmas finding; defines group polarisation as enhancement of the tendency initially dominant in the sample; gives the +3, +1, -2 example where the mean moves to +1 though no member becomes more extreme; states that group enhancement of initial mean tendencies is not always observed and is generally of small absolute magnitude.",
+      "checked": "2026-12-03"
+    },
+    {
+      "id": "baron-2005",
+      "text": "Baron, R. S. (2005). So right it's wrong: Groupthink and the ubiquitous nature of polarized group decision making. Advances in Experimental Social Psychology, 219-253. Author's preprint.",
+      "url": "https://www.paci.com.au/downloads_public/risk/10_Paper_Groupthink.pdf",
+      "supports": "The crucial antecedent for group polarisation is a like-minded group; Janis's antecedents (cohesion, crisis, threat, directive leadership, time pressure) are rarely present in polarisation research and when manipulated have not been found to heighten it; Janis was right about the symptoms and wrong about the antecedent conditions; Janis's model ends in polarised, extreme group solutions.",
+      "checked": "2026-12-03"
+    },
+    {
+      "id": "tetlock-1992",
+      "text": "Tetlock, P. E., Peterson, R. S., McGuire, C., Chang, S., & Feld, P. (1992). Assessing political group dynamics: A test of the groupthink model. Journal of Personality and Social Psychology, 63(3), 403-425.",
+      "url": "https://randallspeterson.com/wp-content/uploads/2023/05/assessing-political-group-dynamics-a-test-of-the-groupthink-model.pdf",
+      "supports": "Ten decision episodes gave considerable support for Janis's classification of groupthink and vigilant cases, but neither group cohesiveness nor situational stress emerged as independent predictors of groupthink symptoms, while structural and procedural faults of the organisation did.",
+      "checked": "2026-12-03"
+    }
+  ],
+  "writtenAt": "2026-12-03",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

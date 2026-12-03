@@ -1,0 +1,57 @@
+{
+  "answer": "The fallacy of exclusive premises is drawing any conclusion from two negative premises, which can never support one. The negative premise fallacies are about the conclusion's form: an affirmative conclusion where one premise is negative, or a negative conclusion from two affirmative premises. The first rule blocks the premise pair. The second governs what kind of conclusion is allowed.",
+  "difference": [
+    "Both rules belong to the classic set used to test categorical syllogisms, and both turn on the word no or not. The ban on exclusive premises says that if both premises deny, nothing follows about the two end terms at all. Knowing that A lies outside B and that C lies outside B places A and C nowhere in relation to each other. The negative premise rules allow one negative premise but control the conclusion. If one premise denies, the conclusion must deny. If both premises affirm, the conclusion must affirm.",
+    "So the line falls between a ban on a whole argument and a constraint on its last line. An argument with two negative premises fails whatever conclusion it draws, even a negative one. An argument with one negative premise can be valid, but only if its conclusion is negative. Textbooks do not always print the full set. Cohen and Nagel's list, as quoted by Khemlani and Johnson-Laird, gives all three rules. The six rules from Copi and Cohen on one open textbook page name the exclusive premises fallacy and the affirmative from negative fallacy, and have no rule against a negative conclusion from affirmative premises.",
+    "Both entries are marked replicated, and the data point the same way for each: people break these rules less than most other syllogistic rules. They do not break them equally, though. With two negative premises, many people still offer a conclusion, often a negative one. With one negative premise, affirmative conclusions are rarer. The two entries record the same pooled dataset, so the comparison is about which rule people keep better, not about whether either effect exists."
+  ],
+  "case": "Hypothetical: a payroll clerk reasons, \"No contractors are on the payroll. No one on the payroll gets a bonus. So no contractors get a bonus.\" A colleague reasons, \"Some contractors are not on the payroll. All staff on the payroll get a bonus. So some contractors get a bonus.\" The first argument rests on two negative premises, so the exclusive premises rule says it fails whatever it concludes; contractors could be paid a bonus some other way. The second has only one negative premise and passes that rule, but it draws an affirmative conclusion, which the negative premise rule forbids. Each rule catches one argument and clears the other.",
+  "study": {
+    "text": "Khemlani and Johnson-Laird (2012) pooled six experiments that gave people all 64 pairs of syllogistic premises. The pair \"None of the A is B, None of the C is B\" was the easiest invalid syllogism, with 76% correctly answering that nothing follows. Other pairs of two negative premises fared worse: two of the four universal negative pairs drew 44% correct answers, with many people choosing a negative conclusion. The worst breach of the negative premise rule, an affirmative conclusion from \"All B are A, Some C are not B\", drew 24% of answers.",
+    "source": "khemlani-jl-2012"
+  },
+  "confusion": "They are confused because older textbooks file all three rules under one heading about negative premises and conclusions, and because modern lists phrase them in nearly the same words. A rule that says \"at least one premise must be affirmative\" sounds like a rule about negatives in general. Popular fallacy lists then add to it by naming only one of the two converse rules, so readers meet the affirmative from negative fallacy without its partner and assume it is the same as the ban on two negative premises.",
+  "test": {
+    "q": "\"No board members are shareholders. No shareholders are employees. So no board members are employees.\" Which rule does this break?",
+    "a": "The ban on exclusive premises. Both premises are negative, so no conclusion follows, even a negative one."
+  },
+  "faqs": [
+    {
+      "q": "Can an argument with a negative premise ever be valid?",
+      "a": "Yes, if only one premise is negative and the conclusion is negative too. \"No fish are mammals; all salmon are fish; so no salmon are mammals\" is valid. What fails is two negative premises, or one negative premise with an affirmative conclusion."
+    },
+    {
+      "q": "Do people who have never studied logic follow these rules?",
+      "a": "Mostly, and better than other syllogistic rules. Khemlani and Johnson-Laird note that some people begin to grasp during a study that nothing follows from two negative premises. Riesterer and colleagues found that adding a rule saying two negative premises license nothing improved the predictions of several models of how people answer."
+    },
+    {
+      "q": "Does breaking the rule mean the conclusion is false?",
+      "a": "No. It means the premises do not support it. \"No cats are dogs; no dogs are fish; so no cats are fish\" has a true conclusion and an invalid form."
+    }
+  ],
+  "sources": [
+    {
+      "id": "khemlani-jl-2012",
+      "text": "Khemlani, S., & Johnson-Laird, P. N. (2012). Theories of the syllogism: A meta-analysis. Psychological Bulletin, 138(3), 427-457.",
+      "url": "https://modeltheory.org/papers/ssk/ssk2012syllogisms-meta-analysis.pdf",
+      "supports": "Quotes Cohen and Nagel's scholastic rules: if both premises are affirmative the conclusion must be affirmative; if one premise is negative the conclusion must be negative; if both premises are negative no valid conclusion follows. The easiest invalid syllogism, None of the A is B, None of the C is B, elicited 76% nothing follows. Table 6 gives 44% correct for EE1 and EE2, and 24% Some C are A for AO2 (All B are A, Some C are not B). Some individuals begin to grasp that no valid conclusion follows from two negative premises.",
+      "checked": "2026-12-03"
+    },
+    {
+      "id": "riesterer-2020",
+      "text": "Riesterer, N., Brand, D., Dames, H., & Ragni, M. (2020). Modeling human syllogistic reasoning: The role of 'No Valid Conclusion'. Topics in Cognitive Science, 12(1), 446-459.",
+      "url": "https://findresearcher.sdu.dk/ws/files/172972792/Open_Access_Version.pdf",
+      "supports": "Dataset of 139 Amazon Mechanical Turk participants answering all 64 syllogisms; defines a negativity rule on the assumption that two negative premises do not suffice to license a valid conclusion; attaching such rules improved the heuristic models; only 25 of 37 invalid syllogisms (68%) had nothing follows as the most frequent answer.",
+      "checked": "2026-12-03"
+    },
+    {
+      "id": "lumen-validity",
+      "text": "Establishing Validity. In Introduction to Philosophy, Lumen Learning, adapted for El Paso Community College.",
+      "url": "https://courses.lumenlearning.com/elpaso-introphilosophy/chapter/establishing-validity/",
+      "supports": "Sets out six rules from Copi and Cohen: at least one premise must be affirmative (fallacy of exclusive premises); if either premise is negative the conclusion must be negative (fallacy of drawing an affirmative conclusion from negative premises). No rule forbids a negative conclusion from affirmative premises.",
+      "checked": "2026-12-03"
+    }
+  ],
+  "writtenAt": "2026-12-03",
+  "author": "Krishna Chagti, The Bias Atlas"
+}
