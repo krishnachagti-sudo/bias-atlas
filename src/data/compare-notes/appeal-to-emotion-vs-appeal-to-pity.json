@@ -1,0 +1,64 @@
+{
+  "answer": "Appeal to emotion is the family name: an argument where stirring a feeling such as fear, anger, pride or pity is put forward in place of a reason. Appeal to pity is one member of that family, where the feeling is sympathy for someone's misfortune. Every fallacious appeal to pity is an appeal to emotion, but not the reverse.",
+  "difference": [
+    "The structure of the general fallacy runs like this. A speaker wants you to accept a claim. Instead of evidence for it, they offer something that arouses a feeling, and the feeling does the work the evidence should have done. Dowden's entry in the Internet Encyclopedia of Philosophy defines it as accepting a claim merely because the appeal arouses feelings, and lists pity among many such feelings. The same encyclopedia sends readers looking for appeal to pity to that entry, which is the plainest sign of the genus and species relation.",
+    "Appeal to pity narrows the feeling to sympathy and usually narrows the setting to a request: help me, excuse me, let me off. That narrowing matters because sympathy is often relevant to what we should do. Hansen's survey in the Stanford Encyclopedia of Philosophy notes that pity appeals have their natural home in practical reasoning and become fallacious mainly when offered as grounds for believing something. A plea for leniency in sentencing can be reasonable; a plea that a defendant is innocent because he is pitiable is not. Walton goes further and states that the appeal to pity is not, in itself, fallacious.",
+    "Neither is a finding about the mind in the way a bias is, so evidence here means work on how people judge such moves. The appeal to emotion entry is marked mixed: emotional content changes how people evaluate arguments, but the direction depends on whether the emotion is relevant. The appeal to pity entry is marked none-located, as only one experimental measurement was found. So the safest claim is about logic, not frequency. A feeling is never by itself evidence that a factual claim is true, and whether it is a fair reason for action has to be judged case by case."
+  ],
+  "case": "Walton (1995) analysed a documented case. In 1990 a fifteen-year-old Kuwaiti girl named Nayirah testified, crying, that Iraqi soldiers had taken babies from hospital incubators and left them to die. Later investigations found no basis for the claim, and the testimony turned out to be part of a public relations campaign financed mainly by Kuwaitis. A broad appeal to emotion reading would flag the testimony simply for being moving. Walton's pity analysis gives a different verdict: an appeal for help in a desperate situation is legitimate, and what made this one fallacious was the concealed interest and deceptive staging behind it, not the tears.",
+  "study": {
+    "text": "van Eemeren and Garssen (2023) summarise a pragma-dialectical research programme in which ordinary respondents rated short dialogues on a seven point scale, where 1 meant wholly unreasonable, 4 neither and 7 wholly reasonable. The fallacious argumentum ad misericordiam averaged 3.86, against 5.06 for a matched move that broke no rule. Threats, the argumentum ad baculum, scored lower, from 1.86 to 3.72 depending on the variant. Respondents treated a pity appeal as close to neutral and threats as plainly unreasonable, so not all emotional appeals are judged alike. These are averages from a summary table, using different dialogues for each fallacy, not a head to head test.",
+    "source": "van-eemeren-garssen-2023"
+  },
+  "confusion": "They are mixed up because textbooks and websites list them side by side as if they were rivals, when one sits inside the other. Many examples of appeal to emotion in teaching materials happen to use pity, such as a student pleading for a better grade, so readers learn the two through the same story. The Latin names add a layer: argumentum ad misericordiam for pity and ad passiones for passion in general look like separate entries in a list of fallacies. The useful question is not which label applies but which feeling is doing the work, and whether that feeling has any bearing on the claim or decision at hand.",
+  "test": {
+    "q": "A campaign leaflet says a new road will cause a rise in child deaths, shows a crying parent, and gives no traffic data. Is that an appeal to pity or an appeal to emotion?",
+    "a": "An appeal to emotion, chiefly fear. Pity for the parent plays a part, but the leaflet's main lever is alarm, not a request for sympathy or help."
+  },
+  "faqs": [
+    {
+      "q": "Is it a fallacy to mention suffering in an argument?",
+      "a": "No. Suffering is often a real reason to act, such as donating or granting an extension. It becomes a fallacy when sympathy is presented as proof that a factual claim is true, or when it is used to stop people asking questions the argument should face."
+    },
+    {
+      "q": "Is appeal to fear the same as appeal to emotion?",
+      "a": "It is another species of the same family, like appeal to pity. Reference works differ on threats: the Internet Encyclopedia of Philosophy files appeal to force under a separate scare tactic entry rather than under appeal to emotions."
+    },
+    {
+      "q": "How do I answer an appeal to pity without seeming heartless?",
+      "a": "Separate the two questions. Acknowledge the hardship as a reason for help or leniency, then ask what evidence supports the factual claim. That keeps sympathy where it is relevant and out of where it is not."
+    }
+  ],
+  "sources": [
+    {
+      "id": "dowden-iep",
+      "text": "Dowden, B. Fallacies. Internet Encyclopedia of Philosophy, entries 'Appeal to Emotions' and 'Appeal to Pity'.",
+      "url": "https://iep.utm.edu/fallacy/",
+      "supports": "Appeal to Emotions is accepting a claim merely because the appeal arouses feelings of anger, fear, grief, love, outrage, pity, pride, sympathy and so forth; using emotions in argument is not wrong, but using them as key premises or to downplay relevant information is; the entries 'Appeal to Pity' and 'Ad Misericordiam' read 'See Appeal to Emotions'.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "hansen-sep-2024",
+      "text": "Hansen, H. (2024). Fallacies. Stanford Encyclopedia of Philosophy, first published 29 May 2015, substantive revision 30 August 2024.",
+      "url": "https://plato.stanford.edu/entries/fallacies/",
+      "supports": "Sympathy alone is generally not evidence for believing any proposition; ad misericordiam arguments have their natural home in practical reasoning, and fallacy is more likely when they are used in theoretical (doxastic) argumentation; Watts added argumentum ad passiones; Copi listed ad misericordiam among fallacies of relevance.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "walton-1995",
+      "text": "Walton, D. (1995). Appeal to pity: A case study of the argumentum ad misericordiam. Argumentation, 9(5), 769-784.",
+      "url": "https://towardfreedom.org/wp-content/uploads/2014/06/95Pity.pdf",
+      "supports": "The appeal to pity or sympathy is not, in itself, fallacious; many such arguments are reasonable appeals to emotion in support of a course of action, such as pleas for leniency; in the Nayirah incubator testimony the fallacy lay in the concealed interest and deceptive tactic revealed later, not merely in the false premise.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "van-eemeren-garssen-2023",
+      "text": "van Eemeren, F. H., & Garssen, B. (2023). The pragma-dialectical approach to the fallacies revisited. Argumentation, 37(2), 167-180.",
+      "url": "https://pure.uva.nl/ws/files/147095527/s10503-023-09605-w.pdf",
+      "supports": "Table 1 reports average reasonableness on a 1 to 7 scale: argumentum ad misericordiam 3.86 against 5.06 for its non-fallacious counterpart; argumentum ad baculum variants 2.04, 2.91, 1.86 and 3.72 against 5.64 or 5.41.",
+      "checked": "2026-12-07"
+    }
+  ],
+  "writtenAt": "2026-12-07",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

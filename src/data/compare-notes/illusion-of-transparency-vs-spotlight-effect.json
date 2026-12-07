@@ -1,0 +1,78 @@
+{
+  "answer": "The spotlight effect is overestimating how much others notice your outward appearance and actions. The illusion of transparency is overestimating how much others can read your hidden feelings, such as nerves, disgust or a lie. One concerns what is on show; the other concerns what you think is leaking out. Both come from the same research group.",
+  "difference": [
+    "Both claims compare a belief with a measurable reality. In the spotlight effect the question is whether people register something already visible: a shirt, a comment, a stumble. In the illusion of transparency the question is whether people can detect something that is not directly visible at all: an internal state that the person assumes shows on their face or in their voice.",
+    "Gilovich and Savitsky reviewed both in 1999 and gave them one explanation. People anchor on their own vivid experience of themselves and do not adjust enough for the fact that others lack that view. The shared mechanism is why the two are often treated as one. The line between them is the target of the misjudgement. Spotlight errors are about salience: how much attention I attract. Transparency errors are about readability: how much of my inner state gets through.",
+    "Neither has a strong replication record. The illusion of transparency is marked mixed. MacInnis and colleagues found it in a live classroom, where speakers thought audiences saw more anxiety than audiences reported, yet over a third of their speakers erred the other way. The spotlight effect is marked none-located, because no direct repeat of the original estimated against actual design was found. Neither can be said to rest on the firmer ground, and both are better read as well argued early findings than as settled facts."
+  ],
+  "case": "Hypothetical: two people give the same five minute talk at work. The first is calm but realises halfway through that they have a large coffee stain on their shirt. The second is dressed unremarkably but has a racing heart throughout. The spotlight effect predicts the first speaker will overestimate how many colleagues noticed and remember the stain. The illusion of transparency predicts the second speaker will overestimate how anxious they looked. Swap the situations and each prediction moves with the speaker. The stain is visible to everyone, so the error is about attention. The racing heart is visible to no one, so the error is about leakage.",
+  "study": {
+    "text": "Brown and Stopa (2007) measured both biases in the same participants, who did a memory task under low or high social evaluation. Raising the evaluative pressure raised the spotlight effect but left the illusion of transparency unchanged. Under low pressure people reported more illusion of transparency than spotlight effect, and under high pressure the reverse. The authors suggest the spotlight effect may be tied to evaluative concern, while the illusion of transparency reflects broader features of social anxiety. This is one study, read here from its abstract.",
+    "source": "brown-stopa-2007"
+  },
+  "confusion": "People confuse them because they share authors, a mechanism and a typical setting. The same three researchers named both within two years and reviewed them together in one paper. Both are usually illustrated with an anxious person in front of an audience, and in real life the two often occur together: someone who feels nervous may also be sure that everyone is staring. Popular summaries then reduce both to the line that others pay less attention to you than you think. That slogan fits the spotlight effect but misses the point of the illusion of transparency, which can hold even when people are watching you closely and still cannot see what you feel.",
+  "test": {
+    "q": "During a job interview you feel a wave of panic at a hard question, and afterwards you are sure the panel saw it. They report noticing nothing unusual. Which effect is this?",
+    "a": "Illusion of transparency. The panel was watching you; what you overestimated was how readable your inner feeling was."
+  },
+  "faqs": [
+    {
+      "q": "Does knowing about the illusion of transparency help with public speaking nerves?",
+      "a": "Possibly. MacInnis and colleagues summarise Savitsky and Gilovich (2003) as finding that simply assuring speakers their anxiety was less visible than they believed reduced the effects of the illusion. That rests on a small set of studies, so treat it as promising rather than proven."
+    },
+    {
+      "q": "Are these the same as social anxiety?",
+      "a": "No. Both were first shown in ordinary student samples, so they describe general tendencies. Clinical researchers have studied them because they fit cognitive models of social anxiety, in which people build an image of how they appear to others."
+    },
+    {
+      "q": "Can the spotlight effect run the other way?",
+      "a": "It seems so for things people stop noticing in themselves. A 2022 preprint, not peer reviewed, sprayed participants with a scent and found they underestimated how many others noticed it. Warning them about lapses in self-awareness shrank that reverse effect."
+    }
+  ],
+  "sources": [
+    {
+      "id": "gilovich-savitsky-1999",
+      "text": "Gilovich, T., & Savitsky, K. (1999). The spotlight effect and the illusion of transparency: Egocentric assessments of how we are seen by others. Current Directions in Psychological Science, 8(6), 165-168. Abstract read via its OpenAlex record.",
+      "url": "https://doi.org/10.1111/1467-8721.00039",
+      "supports": "Reviews a research programme showing people anchor on their own experience when judging how others see them; defines the spotlight effect as overestimating how much one's behaviour and appearance are noticed and evaluated, and the illusion of transparency as overestimating how much one's internal states leak out and are detectable.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "gilovich-savitsky-medvec-1998",
+      "text": "Gilovich, T., Savitsky, K., & Medvec, V. H. (1998). The illusion of transparency: Biased assessments of others' ability to read one's emotional states. Journal of Personality and Social Psychology, 75(2), 332-346. Abstract read via its OpenAlex record.",
+      "url": "https://doi.org/10.1037/0022-3514.75.2.332",
+      "supports": "Three sets of studies show liars overestimate how detectable their lies are and people believe their disgust is more apparent than it is, attributed to insufficient adjustment from the anchor of one's own experience.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "gilovich-medvec-savitsky-2000",
+      "text": "Gilovich, T., Medvec, V. H., & Savitsky, K. (2000). The spotlight effect in social judgment: An egocentric bias in estimates of the salience of one's own actions and appearance. Journal of Personality and Social Psychology, 78(2), 211-222. Abstract read via its OpenAlex record.",
+      "url": "https://doi.org/10.1037/0022-3514.78.2.211",
+      "supports": "Participants wearing a flattering or embarrassing T-shirt overestimated how many observers could recall it, and group discussants overestimated how prominent their utterances were; an anchoring and insufficient adjustment account is supported.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "brown-stopa-2007",
+      "text": "Brown, M. A., & Stopa, L. (2007). The spotlight effect and the illusion of transparency in social anxiety. Journal of Anxiety Disorders, 21(6), 804-819. Abstract read at Europe PMC; full text not obtained.",
+      "url": "https://europepmc.org/article/MED/17166695",
+      "supports": "High social evaluation raised the spotlight effect but did not change the illusion of transparency; under low evaluation participants reported more illusion of transparency than spotlight effect and under high evaluation the opposite; the authors suggest the spotlight effect is specific to evaluative concern.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "macinnis-2010",
+      "text": "MacInnis, C. C., Mackinnon, S. P., & MacIntyre, P. D. (2010). The illusion of transparency and normative beliefs about anxiety during public speaking. Current Research in Social Psychology, 15(4), 42-53.",
+      "url": "https://crisp.org.uiowa.edu/sites/crisp.org.uiowa.edu/files/2020-04/15.4.pdf",
+      "supports": "Classroom speakers' imagined audience ratings of their anxiety exceeded actual audience ratings, t(91) = 7.89, p < .001, while 36% thought the audience would rate them as more anxious than they felt; summarises Savitsky and Gilovich (2003) as finding the illusion's effects ameliorated by assuring speakers their anxiety was less visible than they believed; links both biases to insufficient adjustment.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "ozdem-mertens-2022",
+      "text": "Ozdem-Mertens, C., Meshi, D., Inchauspe, A., & Tamir, D. (2022). The reverse spotlight effect: Failing to notice what others notice about us. PsyArXiv preprint, not peer reviewed. Abstract read via its OpenAlex record.",
+      "url": "https://doi.org/10.31234/osf.io/hgaqm",
+      "supports": "Across two studies, participants sprayed with a scent underestimated how much others would notice it, and alerting them to failures of self-awareness diminished this reverse spotlight effect.",
+      "checked": "2026-12-07"
+    }
+  ],
+  "writtenAt": "2026-12-07",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

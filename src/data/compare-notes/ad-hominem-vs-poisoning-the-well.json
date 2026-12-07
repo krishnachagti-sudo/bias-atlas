@@ -1,0 +1,78 @@
+{
+  "answer": "Ad hominem answers an argument that has already been made by attacking the person who made it. Poisoning the well makes the attack first, before the person has spoken, so that anything they go on to say arrives already discounted. Logic texts treat the second as a pre-emptive form of the first.",
+  "difference": [
+    "The ad hominem pattern runs: this person argues for a claim, this person has some bad property, so reject the claim. Poisoning the well moves the second premise to the front and widens the conclusion. Before the person has said anything: this person has some bad property, so distrust whatever they say. The Internet Encyclopedia of Philosophy files it as a kind of circumstantial ad hominem and defines it by that timing, an attack meant to discredit testimony or an argument before it is given.",
+    "So the line falls in two places. One is order: the attack comes before the argument, not after it. The other is scope. A reply to an argument targets that argument. A poisoned well targets every claim still to come, including ones nobody has heard yet. Newman's 1864 reply to Kingsley, where the phrase comes from, turned on exactly this. Kingsley had said he would doubt every word Newman might write, and Newman called that an attempt to poison the public mind against him in advance.",
+    "The evidence is not level. That personal attacks lower belief in a claim is the better supported result, and the ad hominem entry is marked replicated: in Barnes and colleagues' two experiments, claims of a conflict of interest hurt a scientific claim about as much as claims of a broken method. The part that belongs to poisoning the well alone, that going first makes the attack stronger, has hardly been tested, and the results that exist point in opposite directions. Its entry is marked mixed, and nothing here should be read as showing that a pre-emptive attack beats a late one."
+  ],
+  "case": "Hypothetical: a council meeting is about to hear a resident's objection to a new car park. In version one the chair says, before the resident stands up, that she runs the café next door and stands to lose trade. In version two the chair says the same thing after she has finished. Version two is an ordinary circumstantial ad hominem, and the fair test is whether her figures hold up whatever her interest. Version one is poisoning the well. The prediction that separates them is about how the room listens. If going first matters, councillors in version one should weigh her figures less, and perhaps pick holes in them as she speaks. Whether that happens has not been settled.",
+  "study": {
+    "text": "Thalhofer and Kirscht (1968) varied when a source was attacked relative to its message on contested issues. Their abstract reports that derogation before the message reduced persuasion and derogation after it did not, which supports the idea that timing matters. The full paper was not read, so its sample and effect size are unknown here. Pratkanis and colleagues (1988, Experiment 17) found a different ordering on immediate opinion: a discounting note after the message pulled opinion close to the no message control, while the same note before it left moderate opinion change. Their note said the article's conclusion was false, so it attacked the claim rather than the writer.",
+    "source": "thalhofer-kirscht-1968"
+  },
+  "confusion": "They are mixed up because poisoning the well is a species of ad hominem, so every instance of it is also an attack on the person. The difference sits in when the attack lands and what it is aimed at, and in a heated exchange nobody tracks either. Many real cases are hybrids. A speaker answers one argument with a personal attack and then adds that nothing the opponent says should be trusted, which is a reply and a poisoned well in a single sentence. The well metaphor also suggests something absolute, an audience that refuses to drink. What the measurements show is a discount, not a refusal.",
+  "test": {
+    "q": "Before a witness takes the stand, a lawyer tells the jury the witness has lied under oath before. Ad hominem or poisoning the well?",
+    "a": "Poisoning the well. The attack comes before any testimony and is aimed at everything the witness will say. Whether it is a fallacy depends on whether the past lying bears on this testimony."
+  },
+  "faqs": [
+    {
+      "q": "Is warning people about a source's conflict of interest always poisoning the well?",
+      "a": "No. If the interest is real and the audience must take the source's word on trust, the warning is relevant. Ecker and colleagues tested discrediting a source as a way to reduce reliance on misinformation and found it worked, though less than correcting the claim directly."
+    },
+    {
+      "q": "Does discrediting a source affect claims it has not made yet?",
+      "a": "In Ecker and colleagues' second experiment, people told a source had a conflict of interest or a poor track record rated their belief in new claims from that source lower than people given no discredit. That is the shape poisoning the well relies on, though the discredit there came after an earlier article, not before any speech."
+    },
+    {
+      "q": "Who coined the phrase poisoning the well?",
+      "a": "John Henry Newman, in his 1864 reply to Charles Kingsley, later printed as the Apologia Pro Vita Sua. He wrote that Kingsley had tried to poison the wells and to poison by anticipation the public mind against him."
+    }
+  ],
+  "sources": [
+    {
+      "id": "iep-fallacies",
+      "text": "Dowden, B. Fallacies. Internet Encyclopedia of Philosophy.",
+      "url": "https://iep.utm.edu/fallacy/",
+      "supports": "Ad hominem defined as an irrelevant attack on the person arguing; poisoning the well defined as a pre-emptive attack meant to discredit a person's testimony or argument before it is given, classed as a kind of circumstantial ad hominem, with the example of a prosecutor discrediting a witness before the defence calls them.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "newman-1864",
+      "text": "Newman, J. H. (1864). Apologia Pro Vita Sua, Part 1: Mr. Kingsley's Method of Disputation. Newman Reader.",
+      "url": "https://www.newmanreader.org/works/apologia/part1.html",
+      "supports": "Newman quotes Kingsley as being 'in doubt and fear' concerning 'every word Dr. Newman may write', and answers with the phrases that Kingsley attempted to poison the wells and to poison by anticipation the public mind against him, and 'This I call poisoning the wells'.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "barnes-2018",
+      "text": "Barnes, R. M., Johnston, H. M., MacKenzie, N., Tobin, S. J., & Taglang, C. M. (2018). The effect of ad hominem attacks on the evaluation of claims promoted by scientists. PLOS ONE, 13(1), e0192025.",
+      "url": "https://doi.org/10.1371/journal.pone.0192025",
+      "supports": "In two experiments, conflict of interest, past misconduct, relevant misconduct and flawed methodology all lowered attitudes to a science claim and did not differ from one another; attacks on education and sloppiness had no effect.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "thalhofer-kirscht-1968",
+      "text": "Thalhofer, N. N., & Kirscht, J. P. (1968). Source derogation and persuasion on controverted issues. Psychological Reports, 23(3), 1179-1184. Abstract read at Crossref; full text not obtained.",
+      "url": "https://doi.org/10.2466/pr0.1968.23.3f.1179",
+      "supports": "Abstract: source derogation before issue support reduced persuasiveness while derogation after support did not; derogation reduced persuasion on controverted issues only when the source was unfavourably evaluated.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "pratkanis-1988",
+      "text": "Pratkanis, A. R., Greenwald, A. G., Leippe, M. R., & Baumgardner, M. H. (1988). In search of reliable persuasion effects: III. The sleeper effect is dead. Long live the sleeper effect. Journal of Personality and Social Psychology, 54(2), 203-218.",
+      "url": "https://faculty.washington.edu/agg/pdf/Pratkanis&GLB.JPSP.1988.pdf",
+      "supports": "Experiment 17: with the discounting cue after the message, immediate opinion was near the no message control; with the cue before the message, there was moderate initial opinion change. The cue was an editor's note about the article's conclusion.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "ecker-2024",
+      "text": "Ecker, U. K. H., Prike, T., Paver, A. B., Scott, R. J., & Swire-Thompson, B. (2024). Don't believe them! Reducing misinformation influence through source discreditation. Cognitive Research: Principles and Implications, 9, 52.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11345350/",
+      "supports": "Experiment 1: misinformation reliance of 6.87 with no intervention, 5.17 after source discreditation, 4.62 after correction; discreditation worked but less than correction. Experiment 2: discreditation lowered belief in new claims the source might make; discreditations were delivered after the misinformation.",
+      "checked": "2026-12-07"
+    }
+  ],
+  "writtenAt": "2026-12-07",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

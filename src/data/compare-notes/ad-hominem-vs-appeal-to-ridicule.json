@@ -1,0 +1,64 @@
+{
+  "answer": "Ad hominem rejects a claim by pointing to something bad about the person making it. An appeal to ridicule rejects a claim by making it look laughable, with mockery standing in for a reason. The two overlap when the joke is about the person. When the joke is about the position, no one's character comes into it.",
+  "difference": [
+    "The two moves pick different targets. The ad hominem pattern runs: this person holds the view, this person has some discreditable trait, motive or inconsistency, so reject the view. The appeal to ridicule runs: the view can be made to sound absurd, the audience laughs, so reject the view. The first puts a fact about the arguer where evidence should be. The second puts an emotional reaction to the position there instead.",
+    "So the line falls on what is being mocked or attacked. Mocking a minister's accent to dismiss her housing plan is an abusive ad hominem delivered as a joke. Reading the plan aloud in a silly voice is ridicule of the position, with no claim about her at all. The reference works treat them differently. The Stanford Encyclopedia of Philosophy sets out abusive, circumstantial and tu quoque forms of ad hominem and has no entry for ridicule. The Internet Encyclopedia of Philosophy leaves ridiculing and sarcasm off its list of fallacies as persuasive techniques, while saying that reasoning based mainly on them is fallacious. Ridicule is a manner of delivery. Ad hominem is a type of premise.",
+    "The evidence behind each entry differs. That personal attacks lower belief has been shown twice in the same design, and the ad hominem entry is marked replicated. For ridicule, the closest literature is on humour and satire, and the persuasion results there are small and inconsistent, so that entry is marked mixed. Neither literature tests the logical charge itself. They measure whether audiences move, not whether they had good grounds to."
+  ],
+  "case": "Hypothetical: a scientist proposes a sugar tax at a public meeting. Opponent A says she is funded by a dental charity, so of course she wants it. Opponent B does an impression of a shopkeeper weighing every sweet on a scale, and the room laughs. A is a circumstantial ad hominem. The fair reply is that her funding does not change the trial data, and the attack only bears on her claims where the audience is taking her word on trust. B is an appeal to ridicule aimed at the policy. The fair reply is to ask what the impression shows. If it exaggerates how the tax would work, it is also a straw man. If it describes the scheme accurately and the scheme is still absurd, the joke may be carrying a real objection that should be stated plainly.",
+  "study": {
+    "text": "Burgers and Brugman (2022) pooled 70 experiments on satirical news with 22,969 participants. They found limited evidence that satire persuades overall, while it did raise message discounting compared with regular news. Their moderator analysis split satire by target. Satire aimed at a person had a larger persuasive effect than regular news and other satire, and a worse effect on learning. Satire aimed at an issue did better on learning. The comparison is across studies, and satire is not pure ridicule, but it suggests that mockery aimed at a person behaves more like an ad hominem than mockery of a policy does.",
+    "source": "burgers-brugman-2022"
+  },
+  "confusion": "They are mixed up because so much ridicule in public life is aimed at people. Political comedy mocks politicians more often than policies, and a mocking nickname does both jobs at once: it ridicules and it attacks the person. The two also share a result, which is that the argument goes unanswered while the audience's attention moves elsewhere. A third reason is that the name appeal to ridicule is used loosely for any sarcastic remark, including sarcasm aimed at an opponent's character, and sarcasm aimed at character is ad hominem in a sarcastic tone.",
+  "test": {
+    "q": "In a debate on a four day week, one speaker says, 'Next they will want a four hour day and a nap room,' and the audience laughs. Ad hominem or appeal to ridicule?",
+    "a": "Appeal to ridicule. The joke targets the proposal by exaggerating it, and says nothing about the person who proposed it."
+  },
+  "faqs": [
+    {
+      "q": "Is every joke in an argument an appeal to ridicule?",
+      "a": "No. A joke that points to a real flaw, such as a hidden cost or an inconsistency, carries an objection in a humorous form. The fallacy is when the laughter is offered in place of the objection, so that once the joke is removed no reason is left."
+    },
+    {
+      "q": "Do personal attacks work even when they are about competence?",
+      "a": "Not in Barnes and colleagues' experiments. Telling people a researcher was paid by an interested company, or had faked data before, lowered their view of the claim. Telling them the researcher had a weak doctorate or a sloppy reputation did not move it."
+    },
+    {
+      "q": "How is an appeal to ridicule different from reductio ad absurdum?",
+      "a": "A reductio derives a contradiction or an unacceptable consequence from the position, step by step, and that derivation is a reason anyone can check. Ridicule skips the derivation and relies on the audience finding the view silly. Both can end in laughter, but only the reductio has shown anything."
+    }
+  ],
+  "sources": [
+    {
+      "id": "iep-fallacies",
+      "text": "Dowden, B. Fallacies. Internet Encyclopedia of Philosophy.",
+      "url": "https://iep.utm.edu/fallacy/",
+      "supports": "Ad hominem defined as an irrelevant attack on the person arguing; ridiculing and being sarcastic listed among persuasive techniques left off the fallacy list, with the statement that basing reasoning primarily on such techniques is fallacious.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "sep-fallacies",
+      "text": "Hansen, H. (2024). Fallacies. Stanford Encyclopedia of Philosophy.",
+      "url": "https://plato.stanford.edu/entries/fallacies/",
+      "supports": "The abusive, circumstantial and tu quoque versions of the ad hominem fallacy. A text search of the entry finds no occurrence of the word ridicule.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "barnes-2018",
+      "text": "Barnes, R. M., Johnston, H. M., MacKenzie, N., Tobin, S. J., & Taglang, C. M. (2018). The effect of ad hominem attacks on the evaluation of claims promoted by scientists. PLOS ONE, 13(1), e0192025.",
+      "url": "https://doi.org/10.1371/journal.pone.0192025",
+      "supports": "In two experiments, conflict of interest and misconduct attacks lowered attitudes to a science claim as much as an attack on its method; attacks on education and sloppiness did not differ from zero.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "burgers-brugman-2022",
+      "text": "Burgers, C., & Brugman, B. C. (2022). How satirical news impacts affective responses, learning, and persuasion: A three-level random-effects meta-analysis. Communication Research, 49(7), 966-993.",
+      "url": "https://pure.uva.nl/ws/files/101732051/How_satirical_news_impacts_affective_responses_learning_and_persuasion.pdf",
+      "supports": "Meta-analysis of k = 70, N = 22,969: limited evidence for a main persuasion effect; satire raised message discounting against regular news; person-focused satire had a larger persuasive effect and a negative effect on learning compared with regular news and other satire, while issue-focused satire had a larger effect on learning.",
+      "checked": "2026-12-07"
+    }
+  ],
+  "writtenAt": "2026-12-07",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

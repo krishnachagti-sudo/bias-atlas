@@ -1,0 +1,57 @@
+{
+  "answer": "The sunk-cost effect is about how much has already been spent: a bigger unrecoverable outlay makes people more willing to carry on. Escalation of commitment is about who chose the course: people pour more into a failing plan they picked than into the same plan handed to them. Sunk cost has the firmer evidence.",
+  "difference": [
+    "The sunk-cost claim needs no failure and no chooser. Arkes and Ayton summarise the classic field test: theatre patrons who were randomly sold season tickets at full price went to more plays over six months than those sold the same tickets at a discount. Nobody was defending a decision, since the price was assigned. The only thing that varied was the money already paid, and it still pulled behaviour.",
+    "Escalation, in Staw's 1976 design, holds the outlay fixed and varies something else. Every participant faced the same 10 million dollar first allocation. Some had made it themselves and some were told a previous officer had made it. The claim is that the self-chosen, failing investment draws the most new money, because backing out would mean admitting a mistake. So the line falls between the size of the past cost and the ownership of the past choice. Arkes and Ayton treat personal responsibility as something that makes the sunk-cost effect worse, and they give the two different explanations: a learned rule against waste for sunk cost, and self-justification for escalation.",
+    "On the evidence, sunk cost is marked replicated on this site and escalation is marked mixed. Arkes and Ayton describe the responsibility effect as found a number of times since 1976, and the 2026 replication found it again, but the specific pattern Staw reported, where responsibility mattered most after bad news, did not come back in a preregistered replication. That should limit how hard anyone leans on the self-justification story as the reason people keep going."
+  ],
+  "case": "Hypothetical: a council inherits a half-built leisure centre from the previous administration. Twelve million pounds is spent, costs are rising and usage forecasts have been cut. A sunk-cost account predicts the new councillors will still feel pressure to finish it, because twelve million is a lot to write off, whoever spent it. An escalation account predicts they will find it easier to stop than the old councillors would have, since cancelling admits nothing about their own judgement. If the new administration cancels quickly while the old one had kept approving top-ups, that pattern fits escalation better than a pure sunk-cost story.",
+  "study": {
+    "text": "Dhanda, Ziano and colleagues (2026) ran a preregistered close replication of Staw's 1976 experiment with 400 online participants. People who had made the first funding decision themselves gave more to the same division later, the responsibility effect Staw reported. But bad news did not increase allocations; good news drew more money, the reverse of the original. The interaction that defined escalation, responsibility mattering most after failure, did not appear. Responsibility survived; the failure-specific pattern did not.",
+    "source": "dhanda-2026"
+  },
+  "confusion": "They are mixed up because they look identical from outside. Someone keeps funding a project that is going badly, and both labels seem to fit. Most real cases bundle the two together: the person who chose the project is usually the person whose money or time went in. Staw's own NBA work with Hoang was titled around sunk costs, while being part of the escalation literature, and Arkes and Ayton cite Staw's escalation papers as examples of the sunk-cost effect. Separating them needs a design like Staw's low-responsibility condition or the theatre ticket study, where one factor moves and the other is held still.",
+  "test": {
+    "q": "You won a free festival ticket in a raffle and another friend paid 200 pounds for theirs. It pours with rain. Your friend insists on going and you are happy to stay home. Which effect explains the difference?",
+    "a": "Sunk cost. Neither of you chose a failing plan; only the amount already paid differs."
+  },
+  "faqs": [
+    {
+      "q": "Is escalation of commitment just a type of sunk-cost fallacy?",
+      "a": "Researchers disagree on the boundary. Arkes and Ayton fold it in as a factor that strengthens the sunk-cost effect. The escalation literature treats it as its own problem, defined by negative feedback and personal responsibility. Both readings agree that prior spending and prior choosing are separate causes that can push the same way."
+    },
+    {
+      "q": "Is it always irrational to keep investing after losses?",
+      "a": "No. Carrying on is sensible when the remaining costs are worth the remaining benefits. Both effects concern the case where past spending or past choosing, not future value, drives the decision."
+    },
+    {
+      "q": "Does handing a failing project to a new decision maker help?",
+      "a": "It can remove the responsibility factor that escalation research focuses on, since the newcomer has no earlier choice to defend. It does not remove the sunk-cost pull, which in the theatre ticket study worked with no personal choice involved at all."
+    }
+  ],
+  "sources": [
+    {
+      "id": "staw-1976",
+      "text": "Staw, B. M. (1976). Knee-deep in the big muddy: A study of escalating commitment to a chosen course of action. Organizational Behavior and Human Performance, 16(1), 27-44.",
+      "url": "https://strategy.sjsu.edu/www.stable/B290/reading/Staw,%20B%20M,%201976,%20Organizational%20Behavior%20and%20Human%20Performance.%2016%20pp%2027-44.pdf",
+      "supports": "240 business students made a second R&D allocation after an initial 10 million dollar decision they either made themselves or were told another officer had made; the most money went to the previously chosen division when subjects were personally responsible for negative consequences (13.07 million), the only cell differing from the other three.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "arkes-ayton-1999",
+      "text": "Arkes, H. R., & Ayton, P. (1999). The sunk cost and Concorde effects: Are humans less rational than lower animals? Psychological Bulletin, 125(5), 591-600. Full text read from a mirrored copy of the published PDF.",
+      "url": "https://doi.org/10.1037/0033-2909.125.5.591",
+      "supports": "Defines the sunk cost effect as a greater tendency to continue once money, effort or time has been invested; describes Arkes and Blumer's (1985) randomly priced Ohio University Theater season tickets, with full-price buyers attending more plays; states that personal responsibility exacerbates the sunk cost effect (citing Staw, 1976), explained by self-justification, and attributes the sunk cost effect itself to overgeneralising a 'Don't waste' rule.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "dhanda-2026",
+      "text": "Dhanda, N., Ziano, I., Ching, K. H., Phuong, A. K. L., Lo, Y. T., Yip, M. K., Shi, B. J., & Cheng, B. (2026). A replication and extension of three studies investigating escalation of commitment and regret aversion. Personality and Social Psychology Bulletin, 52(9), 2677-2692.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13392164/",
+      "supports": "Study 1, a close replication of Staw (1976) with 400 participants analysed, found higher commitment under high responsibility (F(1,396) = 16.39, d = 0.41), higher commitment after positive rather than negative consequences (d = 0.53), and no responsibility by consequences interaction (F(1,396) = 1.20, p = .273).",
+      "checked": "2026-12-07"
+    }
+  ],
+  "writtenAt": "2026-12-07",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

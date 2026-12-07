@@ -1,0 +1,64 @@
+{
+  "answer": "Selection bias is the general problem: the cases that reach an analysis differ from the population in a way that distorts the answer. Berkson's paradox is one specific form of it. When two conditions each raise the chance of entering a sample, such as a hospital, they can look linked inside the sample even if they are unrelated outside it.",
+  "difference": [
+    "Selection bias names a gap, not a mechanism. Whatever process decided who ended up in the data, the estimate from that subset differs from the one the study wanted. Badly chosen controls in a case-control study and loss to follow up in a cohort both fall under it. Hernán and colleagues gave the field a structural definition in 2004: in their account, selection bias comes from conditioning on a common effect of two variables, as opposed to confounding, which comes from a common cause.",
+    "Berkson's paradox is the textbook case of that structure. Berkson described in 1946 how hospital data can show a link between two diseases that does not exist in the community, because having either one raises the chance of admission. Westreich (2012) set it out with causal diagrams: hospital attendance is a collider, an effect of both the exposure and the disease, and restricting the study to people who attend opens a false path between them.",
+    "So every Berkson's paradox is a selection bias, but not the reverse. Selection that depends on only one of the two variables behaves differently, and Hernán (2017) showed that selection bias can arise without any collider at all. The verdicts follow the same split. Berkson's paradox is marked replicated, because household data showed an association appearing only in the hospitalised subset. Selection bias has no replication located, and its entry argues there is nothing to replicate: it is a property of a particular dataset, measured case by case."
+  ],
+  "case": "Roberts, Spitzer, Delmore and Sackett interviewed random samples of the general population about both their illnesses and recent hospital stays, and Sackett reprinted two of their tables in 1979. Among 2,784 people, the relative odds of disease of the bones and organs of movement given respiratory disease were 1.06, close to no link. Among the 257 of them who had been in hospital in the previous six months, the same figure was 4.06. Calling this selection bias is correct but vague. Calling it Berkson's paradox says more: the false link appeared because both conditions affected who was admitted, and Sackett notes that people with both conditions can have high or low admission rates, so the bias can push either way. A second table showed it reversing, from 1.89 to 0.37.",
+  "study": {
+    "text": "Westreich (2012) worked through every arrangement of three variables: exposure, disease and selection into the study. If neither causes selection, the sample behaves like a random one. If only the exposure causes selection, risks and their contrasts stay unbiased. If only the disease does, the odds ratio stays unbiased, as in a case-control study. Only when both feed into selection, the classic Berkson arrangement, can every measure be biased, and even then the odds ratio survives in expectation if the two effects on selection do not interact. That is the clearest account of where Berkson's paradox sits inside the wider class.",
+    "source": "westreich-2012"
+  },
+  "confusion": "The two are mixed up because Berkson's paradox is the example most often used to teach selection bias, and many writers use the terms as if they were the same. The word paradox adds to it. A paradox sounds like a separate puzzle about reasoning, while selection bias sounds like a technical fault in a study, so readers expect them to be different kinds of thing when one is a member of the other. The epidemiology literature has also shifted. Sackett treated it as admission rate bias and stretched that to any cause of differential admission, wider than Berkson's own example, while later work tied it to the collider structure. Depending on which source a reader meets first, the boundary moves.",
+  "test": {
+    "q": "A phone poll overstates support for one party because that party's voters are likelier to answer unknown numbers. Berkson's paradox or selection bias?",
+    "a": "Selection bias, but not Berkson's paradox. It distorts a single proportion; no false link between two conditions is created by requiring one of them to get into the sample."
+  },
+  "faqs": [
+    {
+      "q": "Is Berkson's paradox the same as collider bias?",
+      "a": "It is a special case of it. Collider bias is any distortion from conditioning on a common effect of two variables. Berkson's version is the one where the conditioning is restriction to a single group, such as people in hospital."
+    },
+    {
+      "q": "Does Berkson's paradox only happen in hospitals?",
+      "a": "No. Hospitals were Berkson's setting, but Westreich gives a clinic-based example and shows the same structure applies to any study where both the exposure and the outcome affect who is included, or whose data go missing."
+    },
+    {
+      "q": "Can statistics fix Berkson's paradox after the fact?",
+      "a": "Not easily. Berkson, as quoted by Sackett, saw no ready way to correct the false correlation in hospital data without collecting data that would themselves answer the main question. The practical fix is to sample from the wider population."
+    }
+  ],
+  "sources": [
+    {
+      "id": "westreich-2012",
+      "text": "Westreich, D. (2012). Berkson's bias, selection bias, and missing data. Epidemiology, 23(1), 159-164.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3237868/",
+      "supports": "Berkson's bias is a special case of collider bias; clinic attendance as a collider affected by exposure and disease; neither causing selection is like random sampling; exposure only leaves risk contrasts unbiased; disease only leaves the odds ratio unbiased; both causing selection can bias all contrasts, with the odds ratio unbiased in expectation when the effects do not interact. Full text read via PMC.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "sackett-1979",
+      "text": "Sackett, D. L. (1979). Bias in analytic research. Journal of Chronic Diseases, 32(1-2), 51-63.",
+      "url": "https://www.jameslindlibrary.org/wp-data/uploads/2014/06/Sackett-1979-whole-article.pdf",
+      "supports": "Tables 2 and 3 adapted from Roberts et al.: relative odds 1.06 in 2,784 people versus 4.06 in 257 hospitalised, and 1.89 versus 0.37; individuals with both conditions may have high or low admission rates; Berkson preferred the term paradox; Berkson quoted on no ready way to correct the spurious correlation; Sackett's definition extends to all factors leading to differential admission.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "hernan-2004",
+      "text": "Hernán, M. A., Hernández-Díaz, S., & Robins, J. M. (2004). A structural approach to selection bias. Epidemiology, 15(5), 615-625.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15308962/",
+      "supports": "Abstract: selection bias covers various biases with the shared structure of conditioning on a common effect of two variables; distinguishes selection bias (common effects) from confounding (common causes). Abstract only read.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "hernan-2017",
+      "text": "Hernán, M. A. (2017). Invited commentary: Selection bias without colliders. American Journal of Epidemiology, 185(11), 1048-1050.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6664806/",
+      "supports": "Abstract: conditioning on a prognostic factor independent of exposure, not a collider, can also cause selection bias when the exposure has an effect and the factor's association with the outcome varies by exposure.",
+      "checked": "2026-12-07"
+    }
+  ],
+  "writtenAt": "2026-12-07",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

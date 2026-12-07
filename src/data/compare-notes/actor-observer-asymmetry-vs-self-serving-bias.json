@@ -1,0 +1,57 @@
+{
+  "answer": "The actor-observer asymmetry says people explain their own actions by circumstances and other people's actions by character, whether the act was good or bad. The self-serving bias says people explain their own outcomes differently depending on whether those outcomes went well or badly. One compares roles, the other compares outcomes. Only the second has held up.",
+  "difference": [
+    "Jones and Nisbett proposed the actor-observer claim in 1971 as a general rule about perspective. The person acting looks out at the situation. The person watching looks at the actor. So the two should disagree about causes for any behaviour at all, from choosing a degree to drinking a liquid in a laboratory. Jones and Nisbett allowed that an actor's need to justify blameworthy action can feed the tendency, but they stated the rule as pervasive, not as a rule about failures. The self-serving bias, as Miller and Ross framed it in 1975, needs valence and needs a self. It is a gap within one person: credit taken for success, less blame accepted for failure. An observer appears in that design only as a baseline.",
+    "The line falls on what varies. In the asymmetry it is the role, actor against observer, with the event held constant. In the self-serving bias it is the outcome, good against bad, with the person held constant. The two claims overlap in one cell. When an actor explains their own failure and an observer explains the same failure, both predict that the actor will point outward more. They part company on success. There the self-serving bias predicts the actor will point inward, which is the reverse of what the asymmetry predicts.",
+    "That disagreement on success is where the evidence sits. Malle's 2006 meta-analysis found that the overall actor-observer gap barely differed from zero, and our entry marks the asymmetry as failed. The self-serving bias is marked replicated across several meta-analyses, though one preregistered replication found nothing. So when a self versus other difference does turn up in an attribution study, the safer reading is that outcome valence drove it, not perspective as such. Malle himself warns that even this need not mean motivated thinking."
+  ],
+  "case": "Hansen and Stonner's first study, as Malle describes it, separates the two claims. Actors drank as much of a liquid as they liked. Both actors and observers were then told, falsely, that the actor had drunk three to four times more or less than 15 earlier participants. Asked whether thirst or the liquid's taste explained the amount, the two groups gave different answers. The asymmetry claims credit for this. The self-serving bias has nothing to say, because drinking a given amount is neither a success nor a failure. Malle's reading is that information drove the split. Actors could rule out thirst from their own experience. Observers had reason to rule out the taste, since 15 others drank the same liquid differently.",
+  "study": {
+    "text": "Malle (2006) coded the valence of the events in the studies he pooled. In the 61 studies of clearly negative events, observers gave more internal relative to external causes than actors did, d = 0.241. In the 45 studies of positive events the gap reversed, d = -0.158. The negative-event gap came almost entirely from actors avoiding internal causes for their failures, d = 0.311, with no difference on external causes. Weighting positive and negative studies equally, the overall asymmetry fell to d = 0.042. That is the pattern the self-serving bias predicts, and it leaves little for a perspective effect.",
+    "source": "malle-2006-full"
+  },
+  "confusion": "Most studies that tested the asymmetry used failures, accidents and lapses, because those are what people want explained. In that cell both claims make the same prediction, so a result that fits one fits the other. The popular slogan that we excuse ourselves and blame others blends them further. It mentions self and other, which sounds like the asymmetry, and it mentions excuses, which only make sense for bad outcomes, which is the self-serving bias. Miller and Ross saw the problem early. They noted that comparing participants with observers seemed a good way to test self-serving attributions, but that nobody can be sure the two groups are receiving or attending to the same information.",
+  "test": {
+    "q": "A runner who won a race says she trained hard. A spectator says she had a soft draw and a tailwind. Which claim predicts this split?",
+    "a": "The self-serving bias. The asymmetry predicts the runner would cite the conditions and the spectator her ability, which is the opposite."
+  },
+  "faqs": [
+    {
+      "q": "Is the actor-observer bias the same as the fundamental attribution error?",
+      "a": "No. The fundamental attribution error concerns observers alone and how much they weight character against circumstance. The actor-observer claim adds a comparison with the actor's own account. Malle treated them as separate questions, and his meta-analysis tested only the actor-observer one."
+    },
+    {
+      "q": "If the actor-observer asymmetry failed, why is it still in textbooks?",
+      "a": "Early reviews described it as robust and firmly established. Malle found the first decade of studies gave larger effects than later ones, d = 0.155 against 0.037, so opinion may have formed early. Negative-event studies also outnumbered positive ones, which propped up the average."
+    },
+    {
+      "q": "Can an actor's outward explanation for failure be correct rather than biased?",
+      "a": "Yes. Malle argues that if someone usually does well and is told they did badly, putting it down to a fluke is a sound use of their own track record. An observer with no such record has only the single result to go on."
+    }
+  ],
+  "sources": [
+    {
+      "id": "malle-2006-full",
+      "text": "Malle, B. F. (2006). The actor-observer asymmetry in attribution: A (surprising) meta-analysis. Psychological Bulletin, 132(6), 895-919. Full text on the author's laboratory page at Brown.",
+      "url": "https://research.clps.brown.edu/SocCogSci/Publications/Pubs/Malle_(2006)_ActObs_meta.pdf",
+      "supports": "Table 3 and pages 902 to 908: positive events I-E d = -0.158 (45 studies), negative events I-E d = 0.241 (61 studies), negative internal d = 0.311, negative external d = -0.020; unweighted average across 106 valenced studies d = 0.042; self-serving hypothesis framed as H2; base-rate argument for actors' failure attributions; account of Hansen and Stonner (1978, Study 1) and the thirst versus taste explanation; I-E fell from d = 0.155 (1971 to 1981) to d = 0.037 (1982 to 2004); the article frames the FAE as only discussion material.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "miller-ross-1975",
+      "text": "Miller, D. T., & Ross, M. (1975). Self-serving biases in the attribution of causality: Fact or fiction? Psychological Bulletin, 82(2), 213-225.",
+      "url": "https://web.mit.edu/curhan/www/docs/Articles/biases/82_Psychological_Bulletin_213_(Miller).pdf",
+      "supports": "Page 215: participant-observer comparisons seem an effective way to test for self-serving attributions, but one can never be certain participants and observers receive or attend to the same information (citing Jones and Nisbett, 1971); observers are treated as a baseline against ego-biased attributions.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "jones-nisbett-1971",
+      "text": "Jones, E. E., & Nisbett, R. E. (1971). The actor and the observer: Divergent perceptions of the causes of behavior. General Learning Press. Reprinted in Jones et al. (Eds.), Attribution: Perceiving the Causes of Behavior, 79-94.",
+      "url": "https://archive.org/download/15341_Readings/15341_Readings/Social_Cognition/Jones_%26_Nisbett_The_Actor_%26_the_Observer_Attribution_pp79-94_text.pdf",
+      "supports": "The original proposition of a pervasive tendency for actors to attribute their actions to situational requirements while observers attribute the same actions to stable personal dispositions, which the authors say often stems in part from the actor's need to justify blameworthy action.",
+      "checked": "2026-12-07"
+    }
+  ],
+  "writtenAt": "2026-12-07",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

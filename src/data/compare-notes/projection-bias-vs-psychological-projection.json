@@ -1,0 +1,64 @@
+{
+  "answer": "Projection bias is an economists' term for treating your present tastes and state as a better guide to your future wants than they are. Psychological projection is Freud's idea of seeing in other people a fault you will not admit in yourself. They share a word and little else: one is a forecasting error, the other a proposed defence.",
+  "difference": [
+    "Projection bias is about time. Loewenstein, O'Donoghue and Rabin (2003) proposed that people grasp which way their tastes will move, from hunger to fullness or from shock to adaptation, but allow for too little of the move. The person doing the forecasting is the same as the person being forecast, a few hours or years later. Nothing is hidden. Someone booking a summer holiday during a January freeze knows they are cold and knows August will be warm. The error is one of degree.",
+    "Psychological projection is about other people, and in its classical form about concealment. A trait the person cannot accept in themselves is seen in someone else, and seeing it there is meant to keep it out of view. That predicts something projection bias does not: the less someone admits a trait, the more readily they should find it in others. The word is also used for a plainer habit, called social projection, of assuming others are like you. Govorun, Fuegen and Payne separate the two and describe social projection as an egocentric cognitive bias without the motive that defines the defensive kind.",
+    "On the evidence, projection bias is in the stronger position. Its entry is marked replicated, on the strength of field studies of catalogue returns, car sales and cinema tickets, though those studies cannot rule out salience as an alternative explanation. Psychological projection is marked mixed. Social projection is well supported, with a meta-analysis putting the link between self and ingroup judgements at r = .46. The defensive version is not. Holmes's 1968 review found projection only when people were aware of the trait in themselves, the opposite of what the Freudian account requires."
+  ],
+  "case": "Hypothetical: a woman holding two tickets to a sold out concert is asked what a stranger would pay for them. She names a figure well above what buyers are offering. A projection bias account says her own state, as the owner who values the tickets highly, is leaking into her estimate. It predicts her guess sits between her own price and the buyers' price, and that it should fall once she has sold the tickets and no longer owns them. A defensive projection account would only apply if she then called the buyers greedy, and it would predict that she denies any greed of her own. The first account needs no hidden motive. The second stands or falls on one.",
+  "study": {
+    "text": "Loewenstein, O'Donoghue and Rabin (2003) report an experiment by Van Boven, Dunning and Loewenstein (2000) that shows what the economic sense covers. Owners of coffee mugs asked $6.37 on average and non owners offered $1.85. Asked to predict the other side's figure, owners guessed $3.93 and non owners guessed $4.39, each estimate pulled towards their own position. Nobody in that study had a trait to disown. They were reasoning from a state they knew they were in, and still underestimated how much it shaped their view. That is projection bias. A defensive account has nothing to explain here.",
+    "source": "loewenstein-2003"
+  },
+  "confusion": "The shared word does most of the damage. Both terms describe something inside a person being cast outward, so readers assume one is the technical version of the other. Projection bias is also sometimes used for errors about other people's tastes, as in the mug study, which brings it closer to social projection. The everyday accusation, 'you are just projecting', adds to the muddle. It asserts the Freudian version, a hidden trait, while the evidence people reach for in support usually concerns the plainer habit of assuming others are like us. None of the three claims depends on the others.",
+  "test": {
+    "q": "On a full stomach after lunch, a man orders a small, healthy supper to be delivered at eight, and by eight he is starving. Projection bias or psychological projection?",
+    "a": "Projection bias. He knew he would be hungry later and underweighted by how much, and no one else and no hidden trait is involved."
+  },
+  "faqs": [
+    {
+      "q": "Is projection bias the same as the hot-cold empathy gap?",
+      "a": "They are close. Loewenstein's earlier empathy gap covers visceral states such as hunger, pain and craving. The 2003 model is broader and covers any change in taste, including slow adaptation to illness or ownership, and it gives a single parameter for how far a forecast is tilted towards the present."
+    },
+    {
+      "q": "Did Freud think projection was only a defence?",
+      "a": "No. In Totem and Taboo he wrote that projection is not specially created for defence and also arises where there is no conflict, as a basic mechanism that shapes how people see the outside world. The defensive sense is the one that entered popular speech."
+    },
+    {
+      "q": "Is it true that people who accuse others are usually guilty of the same thing?",
+      "a": "The evidence does not support that as a rule. Studies have found that people under threat about a trait can read it into others, but reviews disagree on whether this protects the self, and the classic claim that the projector is unaware of the trait has not held up."
+    }
+  ],
+  "sources": [
+    {
+      "id": "loewenstein-2003",
+      "text": "Loewenstein, G., O'Donoghue, T., & Rabin, M. (2003). Projection bias in predicting future utility. The Quarterly Journal of Economics, 118(4), 1209-1248.",
+      "url": "https://www.cmu.edu/dietrich/sds/docs/loewenstein/projectionbias.pdf",
+      "supports": "People exaggerate how far future tastes will resemble current tastes; they understand the direction of taste changes but underestimate the magnitude; the Van Boven, Dunning and Loewenstein mug figures of $6.37 selling, $1.85 buying, and estimates of $3.93 by sellers and $4.39 by buyers; the reference to Loewenstein's hot and cold empathy gaps.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "govorun-2006",
+      "text": "Govorun, O., Fuegen, K., & Payne, B. K. (2006). Stereotypes focus defensive projection. Personality and Social Psychology Bulletin, 32(6), 781-793.",
+      "url": "https://bkpayne.web.unc.edu/wp-content/uploads/sites/7990/2015/02/GovorunFuegenPayne2006.pdf",
+      "supports": "Defensive projection defined as perceiving one's undesirable qualities in others to protect the self; Holmes (1968) found evidence for projection only when people were aware of the trait in themselves; studies disagree on whether projection benefits the self; social projection is distinguished as an egocentric cognitive bias without a strong motivational component.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "robbins-krueger-2005",
+      "text": "Robbins, J. M., & Krueger, J. I. (2005). Social projection to ingroups and outgroups: A review and meta-analysis. Personality and Social Psychology Review, 9(1), 32-47.",
+      "url": "http://files.clps.brown.edu/jkrueger/journal_articles/robbins-2005-social.pdf",
+      "supports": "Social projection defined as the tendency to expect similarities between oneself and others; average ingroup projection effect r = .46 (CI .42 to .50) across 48 hypothesis tests and 5,053 participants.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "freud-1919",
+      "text": "Freud, S. (1919). Totem and Taboo, translated by A. A. Brill. London: Routledge. Project Gutenberg text.",
+      "url": "https://www.gutenberg.org/cache/epub/41214/pg41214.txt",
+      "supports": "Projection of unconscious hostility as a way to settle an emotional conflict, and the statement that projection is not specially created for the purpose of defence and also arises where there are no conflicts.",
+      "checked": "2026-12-07"
+    }
+  ],
+  "writtenAt": "2026-12-07",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

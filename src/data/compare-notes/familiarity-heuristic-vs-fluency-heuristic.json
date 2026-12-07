@@ -1,0 +1,71 @@
+{
+  "answer": "Both are rules for choosing between two things you already recognise. The familiarity heuristic picks the one you feel you know more about. The fluency heuristic picks the one your memory recognises faster. One cue is a sense of how much you know, the other is a retrieval time. Both skip actual knowledge of the thing being judged.",
+  "difference": [
+    "The fluency heuristic was set out by Schooler and Hertwig in 2005 and tested by Hertwig and colleagues in 2008. Its cue is retrieval fluency, measured as how long it takes to judge a name as recognised. The rule says that if both objects are recognised and one is recognised faster, infer that it has the higher value. The cue is small and partly hidden. Hertwig's team found that people could tell which of two names they had recognised faster only when the gap exceeded about 100 milliseconds. Below that, accuracy fell close to chance.",
+    "The familiarity heuristic, as Honda and colleagues proposed it in 2011, uses a graded sense of how much a person knows about each object. In two experiments on pairs of cities, people inferred that the more familiar city of a pair was the more populous. When they did hold relevant knowledge about population, they used that instead. In the replication by Xu and colleagues, familiarity was a rating participants gave for each city. The cue is something a person can report, not a latency they may not notice.",
+    "The two rules cover the same ground, pairs where both objects are recognised, so they compete for the same choices. They can come apart, because a name can feel well known and still be slow to retrieve, or come quickly to mind after a recent glimpse without feeling well known. The evidence is uneven. Our familiarity entry is marked replicated for this narrow comparison rule. Our fluency entry is marked mixed: choices follow the faster name in about two thirds of applicable pairs, but model estimates put decisions made on speed alone at about one in five. That does not show familiarity is the stronger cue in general. The one direct head to head test located here comes from a single research group and was read at abstract level."
+  ],
+  "case": "Hypothetical: a quiz asks which of two towns has the larger population. A contestant has visited the first, knows its football club and could describe its centre, so she would rate it as the more familiar. The second she knows only as a name, but it was on a departures board she stared at this morning, so it comes to mind faster. The familiarity heuristic predicts she picks the first. The fluency heuristic predicts the second. Hertwig and colleagues showed a version of this pull in the laboratory: cities seen earlier in an unrelated syllable counting task were chosen as larger in 55% of inferences, a small to medium effect.",
+  "study": {
+    "text": "Honda, Matsuka and Ueda (2017) ran competitive tests of formal models for the fluency heuristic, the familiarity heuristic and knowledge-based inference on the same binary choice data. Their abstract reports that a simple heuristic model, especially the familiarity model, best explained choices on items people found subjectively difficult, while a knowledge-based model explained the easy ones. This note relies on the abstract only, as the full text was not obtained.",
+    "source": "honda-2017"
+  },
+  "confusion": "The words overlap in the research itself. In the fluency tradition that Hertwig and colleagues draw on, fluent processing is attributed to past experience and produces a conscious feeling of familiarity, so fluency is treated as a cause of familiarity rather than a rival to it. Memory researchers also use familiarity for a fast recognition process, distinct from recollection, which is not the same as Honda's rating of how much someone knows. Schwikert and Curran used that memory sense and found fluency heuristic choices drew on recollected knowledge as well as speed. Both heuristics were also built for the same job, extending the recognition heuristic to pairs where both names are known.",
+  "test": {
+    "q": "A participant rates city A 6 out of 7 for familiarity and city B 3 out of 7, but recognises B a fraction of a second faster. She knows nothing about either population and picks A. Which rule fits?",
+    "a": "The familiarity heuristic. The choice follows the rated sense of knowing, against the retrieval speed that the fluency heuristic would use."
+  },
+  "faqs": [
+    {
+      "q": "How do these differ from the recognition heuristic?",
+      "a": "The recognition heuristic can only be applied when one object is recognised and the other is not. Both of these rules take over when both are recognised. Xu and colleagues describe their familiarity difference model as encompassing the recognition heuristic as a special case."
+    },
+    {
+      "q": "Is the fluency heuristic the same thing as the processing fluency behind the illusory truth effect?",
+      "a": "No. Hertwig and colleagues note many kinds of fluency, perceptual and conceptual among them, and state that the heuristic they test concerns retrieval fluency only. Effects of easy reading on belief or liking are a separate and wider claim."
+    },
+    {
+      "q": "Can people sense which of two names came to mind faster?",
+      "a": "Partly. In Hertwig and colleagues' data, people judged which of two names they had recognised faster with a median accuracy of .76 when the gap exceeded 100 milliseconds. Gaps over 700 milliseconds pushed accuracy to .86 or higher."
+    }
+  ],
+  "sources": [
+    {
+      "id": "hertwig-2008",
+      "text": "Hertwig, R., Herzog, S. M., Schooler, L. J., & Reimer, T. (2008). Fluency heuristic: A model of how the mind exploits a by-product of information retrieval. Journal of Experimental Psychology: Learning, Memory, and Cognition, 34(5), 1191-1206. Full text read in the Max Planck Society repository copy.",
+      "url": "https://doi.org/10.1037/a0013025",
+      "supports": "Fluency heuristic as studied focuses on retrieval fluency, distinct from other fluency variants; the fluency tradition involves attributing fluent processing to prior experience and the resulting conscious experience of familiarity; discrimination of recognition latencies: median accuracy .76 above 100 ms, near chance below 100 ms, .86 and higher above 700 ms; Experiment 4 syllable counting manipulation: manipulated city chosen in .55 of inferences, d = .37.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "honda-2011",
+      "text": "Honda, H., Abe, K., Matsuka, T., & Yamagishi, K. (2011). The role of familiarity in binary choice inferences. Memory & Cognition, 39(5), 851-863. Read as its abstract at PubMed (PMID 21264580).",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21264580/",
+      "supports": "Proposes familiarity-based inference: when subjective knowledge levels (familiarity) of recognised objects differ, people infer the more familiar object has the higher criterion value; participants inferred the more familiar city was more populous; when cue knowledge about population was available, they used it instead of familiarity.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "honda-2017",
+      "text": "Honda, H., Matsuka, T., & Ueda, K. (2017). Memory-based simple heuristics as attribute substitution: Competitive tests of binary choice inference models. Cognitive Science, 41(S5), 1093-1118. Read as its abstract at PubMed (PMID 27435359); full text not obtained.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27435359/",
+      "supports": "Competitive tests of fluency heuristic, familiarity heuristic and knowledge-based models; a simple heuristic model, especially a familiarity heuristic model, explained inference patterns for subjectively difficult tasks, a knowledge-based model explained subjectively easy tasks.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "schwikert-curran-2014",
+      "text": "Schwikert, S. R., & Curran, T. (2014). Familiarity and recollection in heuristic decision making. Journal of Experimental Psychology: General, 143(6), 2341-2365. Author manuscript read in full at PubMed Central.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4244259/",
+      "supports": "The recognition heuristic can only be applied when one item is recognised and one is not; the fluency heuristic compares recognition speeds when both are recognised; results suggest fluency heuristic decisions draw on both recognition speed and recollected knowledge, whereas the recognition heuristic relies on familiarity in the dual-process memory sense.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "xu-2018",
+      "text": "Xu, P., González-Vallejo, C., Weinhardt, J., Chimeli, J., & Karadogan, F. (2018). Use of the familiarity difference cue in inferential judgments. Memory & Cognition, 46(2), 298-314. Read as its abstract at Europe PMC (PMID 29067637); full text blocked by a bot challenge.",
+      "url": "https://doi.org/10.3758/s13421-017-0765-5",
+      "supports": "Participants rated their familiarity with cities and made choices on a city size task; tests a familiarity difference model that encompasses the recognition heuristic; participants ignored further knowledge in a substantial number of cases when the familiarity difference cue was available; differences from the fluency heuristic are discussed.",
+      "checked": "2026-12-07"
+    }
+  ],
+  "writtenAt": "2026-12-07",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

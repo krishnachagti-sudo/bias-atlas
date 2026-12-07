@@ -1,0 +1,71 @@
+{
+  "answer": "They share a word and nothing else. The accentuation effect is a finding about perception: a two-class label on a graded series makes items either side of the class line look further apart. The fallacy of accent is a flaw in reasoning: an argument that gets its force from where the stress falls in a sentence.",
+  "difference": [
+    "The accentuation effect is a claim about how people estimate size. Tajfel and Wilkes showed people eight lines of slightly different length. When the four shorter lines always carried the letter A and the four longer ones B, people judged the gap between the longest A and the shortest B as larger than it was. Nobody argues anything. The distortion sits in a number someone reports.",
+    "The fallacy of accent is a claim about arguments. Logic textbooks file it with the fallacies of ambiguity, next to equivocation and amphiboly. Its structure is this: a sentence is accepted under one stress pattern, and a conclusion is then drawn that only follows under a different one. The words stay the same. The meaning shifts because emphasis changes what is being contrasted. Aristotle listed it among the fallacies that depend on language and gave the reason it slips through: people assume raising or lowering the voice does not change what a phrase means.",
+    "So the line is between a measured perceptual bias and a named error in reasoning. One is tested with stimuli and estimates, the other is identified by analysing an argument. The two verdicts reflect this. The accentuation entry is marked mixed, because the between-class stretch has been repeated only under some conditions, chiefly when people are unsure of the scale they are using, and the within-class squeeze is weaker still. The fallacy entry is marked replicated, but only for its premise, that moving emphasis changes what listeners and readers take a sentence to mean. Whether arguments that trade on emphasis persuade people has not been tested."
+  ],
+  "case": "Hypothetical: a café sells coffee on a strength scale of 1 to 8 and prints \"mild\" over 1 to 4 and \"strong\" over 5 to 8. Customers who taste blends 4 and 5 report a bigger jump than between 3 and 4, though the roasts differ by the same step. That is the accentuation effect, a judged difference stretched at a category line. Now a local reviewer writes that \"the strong blends are good\", and the café's rival quotes it with stress on \"strong\" to argue that the reviewer thinks the mild blends are poor. That is the fallacy of accent. The review never said it. The second reading only exists because of where the rival put the emphasis. The first case needs no argument at all; the second needs no perception error.",
+  "study": {
+    "text": "Tajfel and Wilkes (1963) gave one group lines labelled consistently, A for short and B for long, another group the same letters at random, and a third no letters. In the first sessions the judged gap at the class boundary was 100% larger than the real one for the consistently labelled groups and 11% larger for the controls. Random labels did nothing, which is what separates a categorisation effect from any effect of the letters. No comparable experiment exists for the fallacy of accent, because a fallacy is shown by analysing an argument, not by measuring a judgement.",
+    "source": "tajfel-wilkes-1963"
+  },
+  "confusion": "The names overlap and both are about emphasis in a loose sense. Accentuation sounds like stressing something, and a fallacy of accent is about stress, so a reader meeting either term for the first time can guess the other. There is also a thin thematic link that makes the mix-up feel reasonable. Both describe the same input producing a different output depending on how it is framed: a category label in one case, a stressed word in the other. But one is a fact about the mind's estimates of quantities and the other is a pattern for spotting a bad argument. Treating the accentuation effect as a logical error, or the fallacy of accent as a perceptual bias, puts each in the wrong toolbox.",
+  "test": {
+    "q": "A school groups marks into \"pass\" from 50 and \"fail\" below it. Teachers then rate a 49 and a 51 essay as further apart in quality than a 51 and a 53. Accentuation effect or fallacy of accent?",
+    "a": "Accentuation effect. A class boundary is stretching a judged difference, and no argument is being made."
+  },
+  "faqs": [
+    {
+      "q": "Is the accentuation effect the same as stereotyping?",
+      "a": "It was proposed as a simple model of it. Tajfel and Wilkes said their findings bore on the general problem of stereotyping. Their own lines were physical stimuli, though, and the part most tied to stereotyping, people in one class looking more alike, was the weaker result."
+    },
+    {
+      "q": "Can the fallacy of accent happen in writing?",
+      "a": "Yes. Hansen's encyclopedia entry notes that written Greek in Aristotle's day carried no accents, so the fallacy was more likely in written work. Leaving the stress unmarked still does the job today, when a reader is left to supply the emphasis that makes a weak argument look strong."
+    },
+    {
+      "q": "Why does the accentuation effect not always replicate?",
+      "a": "One answer is uncertainty. Corneille and colleagues found the effect stronger when people estimated line lengths in a unit they did not normally use, and suggested this may explain why earlier attempts struggled to repeat it."
+    }
+  ],
+  "sources": [
+    {
+      "id": "tajfel-wilkes-1963",
+      "text": "Tajfel, H., & Wilkes, A. L. (1963). Classification and quantitative judgement. British Journal of Psychology, 54(2), 101-114.",
+      "url": "https://doi.org/10.1111/j.2044-8295.1963.tb00865.x",
+      "supports": "Groups C (consistent A/B labels), R (random labels) and U (no labels) judged eight lines; inter-class difference between stimuli 4 and 5 was judged 100% greater than actual for classified groups and 11% for controls in first sessions (122% and 44% in second); the abstract says a classification unrelated to the physical scale does not affect judgement and links the findings to stereotyping. Read from a scanned full text hosted by the University of Western Macedonia.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "corneille-2002",
+      "text": "Corneille, O., Klein, O., Lambert, S., & Judd, C. M. (2002). On the role of familiarity with units of measurement in categorical accentuation: Tajfel and Wilkes (1963) revisited and replicated. Psychological Science, 13(4), 380-383.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12137143/",
+      "supports": "Abstract: accentuation was higher when lines were systematically categorised, stronger when estimates were made in an unfamiliar unit, and this may help explain past difficulty replicating the effect. Abstract only read.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "dowden-iep",
+      "text": "Dowden, B. Fallacies. Internet Encyclopedia of Philosophy.",
+      "url": "https://iep.utm.edu/fallacy/",
+      "supports": "Defines the accent fallacy as a fallacy of ambiguity due to the different ways a word or syllable is emphasised; gives examples where unmarked stress leaves a reader to supply it.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "hansen-sep",
+      "text": "Hansen, H. Fallacies. Stanford Encyclopedia of Philosophy.",
+      "url": "https://plato.stanford.edu/entries/fallacies/",
+      "supports": "Accent is one of Aristotle's fallacies dependent on language; there were no accents in written Greek in Aristotle's day, so the fallacy would be more likely in written work; Copi's fallacies of ambiguity include equivocation, amphiboly, accent, composition and division.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "aristotle-soph-ref",
+      "text": "Aristotle. On Sophistical Refutations, translated by W. A. Pickard-Cambridge. The Internet Classics Archive.",
+      "url": "https://classics.mit.edu/Aristotle/sophist_refut.mb.txt",
+      "supports": "Chapter 7: with arguments that depend on accent, the lowering or raising of the voice upon a phrase is thought not to alter its meaning.",
+      "checked": "2026-12-07"
+    }
+  ],
+  "writtenAt": "2026-12-07",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

@@ -1,0 +1,64 @@
+{
+  "answer": "Ignoratio elenchi, or wrong conclusion, is an argument that proves something, just not the thing at issue. A red herring is a diversion: the speaker leads the audience onto another topic, often without proving anything at all. Many textbooks merge them. Walton separates them by whether a definite wrong conclusion is reached and whether diversion was the tactic.",
+  "difference": [
+    "Ignoratio elenchi is defined by the gap between two propositions. One is the conclusion the argument was supposed to establish. The other is the conclusion it actually reaches. If those differ, the fallacy is present, however good the reasoning in between. The Stanford Encyclopedia gives a plain example: showing by sound argument that Calgary is not the biggest city in Canada does nothing to defeat the claim that it is the fastest growing. The fault lies in the product, not in the motive.",
+    "A red herring is defined by what happens in the exchange. The speaker brings in a topic that will grab the audience and the original question is dropped. Walton, writing in 2004, argued that two features mark it out. First, there is evidence of a deliberate tactic of diversion, usually a stimulating or emotive side issue. Second, the side argument often proves nothing definite. It is an interlude that leads away from the question rather than towards a rival answer. A wrong conclusion is a bad shot that hits the wrong target. A red herring is a walk away from the range.",
+    "So the line falls in two places. Ignoratio elenchi needs an identifiable conclusion and does not need intent. A red herring needs a diversion and does not need a conclusion. Plenty of cases have both, which is why Copi and Cohen file the red herring as a subspecies of irrelevant conclusion. Neither label has an experimental record. Both entries are marked no replication located, and the distinction between them is a matter of logical analysis, not of evidence about how audiences respond."
+  ],
+  "case": "Hypothetical: a parish meeting must decide whether a new pedestrian crossing goes on Mill Road or Church Street. One resident speaks at length on why children need a safe place to cross. Everything said is true and the reasoning holds, but it proves that a crossing is needed, which nobody disputes, not where it should go. That is ignoratio elenchi, and it needs no bad faith. A second resident, who lives on Church Street, answers by recounting a council expenses row from years ago and asking whether the meeting can trust the highways officer at all. No conclusion about either road is drawn. If the record shows the story was raised to move the meeting off the choice, that is a red herring in Walton's sense.",
+  "study": {
+    "text": "Walton (2004) diagrammed textbook examples of both fallacies with the Araucaria software. He found that several standard red herring examples, such as attacking a coffee maker's ethics when the question is which coffee tastes better, arguably meet all three conditions for wrong conclusion: an actual conclusion, a proper conclusion, and a difference between them. Logical structure alone could not keep the categories apart. What did separate them was textual evidence that the arguer deliberately brought in a distracting controversy, and in some cases the fact that the diversion proved nothing.",
+    "source": "walton-2004"
+  },
+  "confusion": "The two names have been used for the same thing for a long time. Walton's own 1984 paper is titled \"Ignoratio Elenchi: The Red Herring Fallacy\", and the Internet Encyclopedia of Philosophy lists irrelevant conclusion as a form of red herring. Textbooks then disagree on which is the parent. Hurley splits the old category into missing the point and red herring, while Copi and Cohen put red herring inside irrelevant conclusion. On top of that, most real diversions do end somewhere, so a red herring usually leaves a wrong conclusion behind it, and an analyst can describe the same passage either way.",
+  "test": {
+    "q": "Asked whether his firm's bulbs last longer than a rival's, a salesman spends five minutes on the rival's poor treatment of factory workers and never draws a conclusion about the bulbs. Which is it?",
+    "a": "Red herring. There is an emotive diversion and no definite conclusion, so the wrong conclusion test has nothing to grip."
+  },
+  "faqs": [
+    {
+      "q": "Is a straw man a type of ignoratio elenchi?",
+      "a": "The Stanford Encyclopedia treats it as a variation. The opponent's view is distorted, the distorted version is refuted, and the original is left standing. A sound refutation of the wrong thesis is exactly the structure of a wrong conclusion."
+    },
+    {
+      "q": "Are ad hominem arguments examples of ignoratio elenchi?",
+      "a": "In the older tradition, yes. Whately in the nineteenth century placed the ad arguments under ignoratio elenchi as variants, and counted them fallacies only when used unfairly. Showing an opponent is committed to a claim is not the same as proving the claim true."
+    },
+    {
+      "q": "Does changing the subject always count as a red herring?",
+      "a": "No. In Walton's account the test is whether the move draws attention away from the issue set for the discussion. A new point that bears on that issue is part of the argument, not a diversion from it, even if it sounds like a change of topic."
+    }
+  ],
+  "sources": [
+    {
+      "id": "walton-2004",
+      "text": "Walton, D. (2004). Classification of fallacies of relevance. Informal Logic, 24(1), 71-103.",
+      "url": "https://doi.org/10.22329/il.v24i1.2133",
+      "supports": "Wrong conclusion and red herring as the two pure fallacies of relevance; three defining characteristics of wrong conclusion (actual conclusion, proper conclusion, difference); red herring marked by evidence of a deceptive tactic of diversion and by an interlude that may prove nothing; wrong conclusion as a bad shot or blunder; textbook red herring examples (coffee, light bulb) arguably meet the wrong conclusion criteria; Copi and Cohen classify red herring under irrelevant conclusion, Hurley splits the category into missing the point and red herring.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "hansen-sep-2024",
+      "text": "Hansen, H. (2024). Fallacies. Stanford Encyclopedia of Philosophy.",
+      "url": "https://plato.stanford.edu/entries/fallacies/",
+      "supports": "Ignoratio elenchi indicates misdirection rather than weak inference; the Calgary fastest growing versus biggest city example; straw man as a variation of ignoratio elenchi; Whately placed the ad arguments under ignoratio elenchi as fallacies only when used unfairly.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "dowden-iep",
+      "text": "Dowden, B. Fallacies. Internet Encyclopedia of Philosophy.",
+      "url": "https://iep.utm.edu/fallacy/",
+      "supports": "Beside the Point: arguing for a conclusion not relevant to the current issue, also called irrelevant conclusion, and a form of the red herring fallacy; red herring defined as a digression that leads the reasoner off the track of considering only relevant information.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "walton-1984",
+      "text": "Walton, D. N. (1984). Ignoratio elenchi: The red herring fallacy. Informal Logic, 2(3).",
+      "url": "https://doi.org/10.22329/il.v2i3.2823",
+      "supports": "Uses ignoratio elenchi and red herring as names for one fallacy in its title; describes ignoratio elenchi as having become a rag-bag category for arguments whose fault is unclear.",
+      "checked": "2026-12-07"
+    }
+  ],
+  "writtenAt": "2026-12-07",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

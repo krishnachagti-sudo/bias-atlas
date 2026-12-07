@@ -1,0 +1,57 @@
+{
+  "answer": "A self-fulfilling prophecy is Merton's general idea: a false belief about a situation leads people to act in ways that make it true. The Pygmalion effect is one tested version of it, in which a teacher led to expect more from certain pupils is said to raise their performance. It is a case of the prophecy, not a rival.",
+  "difference": [
+    "Merton wrote in 1948 as a sociologist, not an experimenter. His prophecy starts with a false definition of the situation, which provokes new behaviour, which makes the original belief come true. His illustration was a solvent bank ruined by a run on a rumour, and his main application was white trade unionists who kept black workers out of unions and then pointed to the results as proof. The mechanism can run through crowds, institutions and markets, and nothing in it requires one person to judge another.",
+    "The Pygmalion effect, from Rosenthal and Jacobson's 1968 study, narrows this to a single relationship. An experimenter plants a high expectation in a teacher, the teacher is assumed to treat the named pupils differently, and the pupils' test scores are said to rise. Its design has one strength Merton's examples lack. Because the bloomers were picked at random, the teacher's belief was false by construction, so any gain cannot be put down to the teacher spotting real talent.",
+    "That design also exposed how fragile the classroom version is. Both entries carry a mixed verdict, for different reasons. The general prophecy keeps turning up across settings, but its size varies widely and much of the link between expectations and outcomes turns out to be accuracy. Jussim and Harber note that accurate beliefs, by definition, cannot be self-fulfilling. The Pygmalion effect on IQ in particular pooled to a small average and vanished once teachers already knew their pupils."
+  ],
+  "case": "Merton's own sequel to his bank parable shows where the two come apart. He reports that bank suspensions averaged 635 a year in the 1920s and 2,276 a year around the Crash, then fell to 28 a year in the twelve years after the Federal Deposit Insurance Corporation was set up. Insurance removed the grounds for panic, so a rumour could no longer turn into a run. That is a self-fulfilling prophecy stopped by changing an institution. The Pygmalion effect has nothing to say about it. There is no teacher, no pupil and no expectation about one person's ability. A Pygmalion account only applies where an authority figure holds a belief about a specific person and treats them accordingly.",
+  "study": {
+    "text": "Raudenbush (1984) pooled 18 experiments that planted false high expectations in teachers and measured pupil IQ. The mean effect size was 0.11. The deciding factor was how well teachers knew their pupils when the false information arrived. Four studies with no prior contact averaged 0.32, three with one week averaged 0.26, and eight with more than two weeks averaged minus 0.04. That fits Merton's logic, since a prophecy only works while the false belief is believed. It also shows the classroom form is narrow: once teachers have their own information, the planted belief stops doing anything measurable to IQ.",
+    "source": "raudenbush-1984"
+  },
+  "confusion": "Teacher expectations are the best known example of a self-fulfilling prophecy in psychology, so the general term and the classroom study are often used as if they meant the same thing. Reviews of the Pygmalion literature, such as Jussim and Harber's, open by citing Merton, which strengthens the habit. The two also share a feature that hides the difference in scope. Both describe a belief producing its own evidence. But Merton's concept was built to explain social structures such as bank runs and job discrimination, while Pygmalion names one experimental set-up. Judging the broad idea by the weak IQ results, or the classroom by the bank run, mixes up a mechanism with one test of it.",
+  "test": {
+    "q": "A researcher tells a swimming coach that four children, chosen at random, have hidden talent. By the end of term those four have improved more than the rest. Pygmalion effect, self-fulfilling prophecy, or both?",
+    "a": "Both. It is a Pygmalion design, a planted expectation in a coach about named individuals, and every such case is a self-fulfilling prophecy."
+  },
+  "faqs": [
+    {
+      "q": "If a teacher predicts a pupil will struggle and the pupil does, is that a self-fulfilling prophecy?",
+      "a": "Not necessarily. Merton's definition starts with a false belief. If the teacher was simply right about the pupil, the prediction was accurate, and Jussim and Harber treat accurate expectations as something separate from self-fulfilment."
+    },
+    {
+      "q": "Did the original Pygmalion study show large gains?",
+      "a": "Mostly not. Jussim and Harber report that bloomers gained about 12 IQ points and controls about 8, a difference of about four points, and that significant effects appeared in only three of the eleven grade comparisons across two years. The large differences were in the first and second grades in the first year."
+    },
+    {
+      "q": "Do teacher expectation effects build up over time?",
+      "a": "The review evidence says they usually do not. Jussim and Harber concluded that classroom self-fulfilling prophecies are typically small, do not accumulate greatly across teachers or years, and may be more likely to fade than to grow."
+    }
+  ],
+  "sources": [
+    {
+      "id": "merton-1948",
+      "text": "Merton, R. K. (1948). The self-fulfilling prophecy. The Antioch Review, 8(2), 193-210.",
+      "url": "https://doi.org/10.2307/4609267",
+      "supports": "The self-fulfilling prophecy is, in the beginning, a false definition of the situation evoking a new behaviour which makes the originally false conception come true; the Last National Bank parable; the trade union exclusion example; bank suspensions of 635 a year in the 1920s, 2,276 a year around the Crash and 28 a year in the twelve years after the FDIC. Full text read from a scanned copy of the JSTOR original.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "raudenbush-1984",
+      "text": "Raudenbush, S. W. (1984). Magnitude of teacher expectancy effects on pupil IQ as a function of the credibility of expectancy induction: A synthesis of findings from 18 experiments. Journal of Educational Psychology, 76(1), 85-97.",
+      "url": "https://doi.org/10.1037/0022-0663.76.1.85",
+      "supports": "18 Pygmalion-type experiments, mean effect size 0.11 (SD 0.20); the better teachers knew pupils at induction, the smaller the effect; no prior contact mean 0.32 (4 studies), 1 week 0.26 (3 studies), more than 2 weeks minus 0.04 (8 studies). Full text read from a scan hosted at gwern.net.",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "jussim-harber-2005",
+      "text": "Jussim, L., & Harber, K. D. (2005). Teacher expectations and self-fulfilling prophecies: Knowns and unknowns, resolved and unresolved controversies. Personality and Social Psychology Review, 9(2), 131-155.",
+      "url": "https://doi.org/10.1207/s15327957pspr0902_3",
+      "supports": "Classroom self-fulfilling prophecies occur but are typically small, do not accumulate greatly and may dissipate; accurate beliefs by definition do not create self-fulfilling prophecies (citing Merton); Oak School bloomers gained about 12 IQ points and controls about 8, a 4-point difference, r = .15; significant effects in two of six grades in year one and one of five in year two; large first- and second-grade differences in year one. Full text read from a copy hosted at gwern.net.",
+      "checked": "2026-12-07"
+    }
+  ],
+  "writtenAt": "2026-12-07",
+  "author": "Krishna Chagti, The Bias Atlas"
+}
