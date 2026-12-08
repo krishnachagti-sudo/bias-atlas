@@ -1,0 +1,64 @@
+{
+  "answer": "Both misjudge independent trials, but they point in opposite directions in time. The gambler's fallacy looks forward: after a run, it expects the other outcome next. The inverse gambler's fallacy looks backward: from one rare outcome, it concludes that many unseen trials came before. One predicts an outcome, the other reconstructs a history.",
+  "difference": [
+    "The gambler's fallacy is a claim about the next trial. Tversky and Kahneman tied it in 1971 to a belief that even short runs of a random process must mirror the true proportions, so a run that strays calls for a correction in the other direction. Their line on it is hard to improve: even the fairest coin cannot be as fair as the gambler expects. The error is treating a memoryless process as if it kept a ledger.",
+    "The inverse gambler's fallacy is a claim about the past. Ian Hacking named it in 1987, aiming it at a cosmological argument rather than at casino behaviour. Goff sets the two side by side with dice. The ordinary gambler thinks a double six on the next roll is made likelier by earlier rolls. The inverse gambler sees a double six on arrival and thinks the shooter must have been rolling for a while, as though earlier rolls had made this one likelier. In both cases earlier rolls change nothing about the roll in question. What many rolls do raise is the chance of a double six turning up somewhere in the sequence, and the inverse error confuses that with the roll on view.",
+    "So the line falls on what is being inferred. The gambler's fallacy infers an outcome. The inverse fallacy infers a number of trials. Oppenheimer and Monin argued in 2009 that both grow from the same root, the belief in the law of small numbers, and that rare outcomes seem to need long sequences. The two entries carry different verdicts. Our gambler's fallacy entry is marked mixed: people often pick reversal when asked for the next outcome, but probability judgements and some field settings show no reversal or the opposite. Our inverse gambler's fallacy entry is marked replicated, though only for the weak version tested, where a process is already running and people estimate how long. Neither study line shows that people infer unseen trials exist when nothing suggests a process at all."
+  ],
+  "case": "Hypothetical: you walk into a room where a man is tossing a coin, and you see five heads in a row. The gambler's fallacy predicts that you will expect tails on the sixth toss. The inverse gambler's fallacy predicts that you will guess he has been tossing for a long time before you came in. A third version, tested by Matthews in 2010, predicts that you will guess the toss just before the run was tails. These are three separate judgements. A person could make one without the others. The correct answers are a half for the sixth toss, nothing at all about how long he has been going, and a half for the toss before the run. The picture changes if you were fetched only because something striking happened. Then a long history is a sound guess.",
+  "study": {
+    "text": "Matthews (2010) asked 207 people about a run of four heads or four successful basketball shots. Half predicted the next outcome and half judged the outcome just before the run. For the coin, people leaned towards the opposite outcome in both directions, and looking back made no difference compared with looking forward. For basketball there was no bias either way. Matthews read this as support for one set of heuristics serving past and future. He then proposed that the label retrospective gambler's fallacy be kept for judging the preceding outcome as the opposite one, and that the effect Oppenheimer and Monin found, more trials inferred from a rarer outcome, be called retrospective representativeness.",
+    "source": "matthews-2010"
+  },
+  "confusion": "The names do most of the damage. Inverse suggests a mirror image of the gambler's fallacy, as though one says the streak will end and the other says it will continue. That is not the contrast. Continuing streaks belong to the hot hand. The inverse fallacy is not about outcomes at all but about how many trials there were. The psychology adds to the muddle. Oppenheimer and Monin called their effect the retrospective gambler's fallacy, while Matthews tested a backward version of the ordinary fallacy and suggested a different name for theirs. Both also share a root in the law of small numbers, so textbooks file them together. Finally, the inverse fallacy is best known from arguments about multiple universes, a setting far from casinos, which makes it hard to see that it is a claim about dice too.",
+  "test": {
+    "q": "A friend walks into a pub, sees a stranger win the jackpot on the fruit machine, and says the stranger must have been feeding it all night. Which fallacy is this?",
+    "a": "The inverse gambler's fallacy. Your friend infers a long history of plays from one rare win, though earlier plays do not change the odds of the play that won."
+  },
+  "faqs": [
+    {
+      "q": "Is it ever correct to infer many trials from one rare outcome?",
+      "a": "Yes, when the outcome you see was selected because it was rare. Goff reports McGrath's case of a sleeper woken only when a double six is rolled. On waking she can reason that many rolls probably came first. The fallacy is the same inference made when nothing tied your arrival to the rare event."
+    },
+    {
+      "q": "What does the inverse gambler's fallacy have to do with the multiverse?",
+      "a": "Hacking used it against a theory of universes following one another in time. White later argued that it applies to every multiverse argument from fine-tuning. On his account, that some universe permits life would favour many universes, but that this one does would not. Whether the charge holds is still argued in philosophy of physics."
+    },
+    {
+      "q": "Do the two fallacies tend to go together?",
+      "a": "Oppenheimer and Monin derive both from the law of small numbers. No study located for this note measured both in the same people and compared how often each person makes them, so the link is a shared explanation rather than a measured correlation."
+    }
+  ],
+  "sources": [
+    {
+      "id": "tversky-kahneman-1971",
+      "text": "Tversky, A., & Kahneman, D. (1971). Belief in the law of small numbers. Psychological Bulletin, 76(2), 105-110. Read in a scanned copy of the journal article.",
+      "url": "https://doi.org/10.1037/h0031322",
+      "supports": "People expect any segment of a random sequence to reflect the true proportion, so a straying sequence calls for a corrective bias in the other direction, which is called the gambler's fallacy; even the fairest coin cannot be as fair as the gambler expects; people treat random sampling as self-correcting.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "oppenheimer-monin-2009",
+      "text": "Oppenheimer, D. M., & Monin, B. (2009). The retrospective gambler's fallacy: Unlikely events, constructing the past, and multiple universes. Judgment and Decision Making, 4(5), 326-334. Read in full in the journal's own HTML copy.",
+      "url": "https://jbaron.org/journal/9609/jdm9609.html",
+      "supports": "The gambler's fallacy is the most famous instance of the law of small numbers, and the same law should lead to inferences about unknown past events; in Study 1, five heads led to a mean estimate of 16.2 prior flips against 8.7 for three heads and two tails; the authors test a weaker form than Hacking and White, taking prior trials as given; they suggest people confuse an event happening at some point in a sequence with it happening on a particular trial.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "matthews-2010",
+      "text": "Matthews, W. J. (2010). The gambler's fallacy in retrospect: A supplementary comment on Oppenheimer and Monin (2009). Judgment and Decision Making, 5(2), 133-137. Read in full in the journal's PDF.",
+      "url": "https://jbaron.org/journal/10/10319/jdm10319.pdf",
+      "supports": "207 participants judged a run of four heads or four basketball shots, predicting the next outcome or inferring the one before; coin runs were judged likely to end in both directions with no effect of time; basketball showed no overall bias; proposes reserving retrospective gambler's fallacy for inferring the preceding outcome was opposite and calling Oppenheimer and Monin's effect retrospective representativeness.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "goff-2024",
+      "text": "Goff, P. (2024). Is the fine-tuning evidence for a multiverse? Synthese, 204(1), article 3. Open access, read in full at PubMed Central.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11189337/",
+      "supports": "Contrasts the gambler's fallacy (a double six on the next roll is not made likelier by previous rolls) with Hacking's inverse gambler's fallacy (seeing a double six and concluding the player has been rolling a while); Hacking applied it to Wheeler's oscillating universe; White extended it to all multiverses, separating 'this universe is life-permitting' from 'some universe is life-permitting'; McGrath's sleeper woken only when a double six is rolled.",
+      "checked": "2026-12-08"
+    }
+  ],
+  "writtenAt": "2026-12-08",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

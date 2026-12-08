@@ -1,0 +1,57 @@
+{
+  "answer": "The availability heuristic is one specific shortcut: judging how common or likely something is by how easily examples come to mind. Attribute substitution is a later, general account of how all such shortcuts work: a hard question is quietly answered with an easier, related one. Availability is one case of substitution; substitution covers far more than availability.",
+  "difference": [
+    "The availability heuristic, from Tversky and Kahneman in 1973, has a fixed target and a fixed cue. The target is a frequency or a probability. The cue is retrieval: how readily instances or associations come to mind. It makes no claim about judgements of anything else. Attribute substitution, set out by Kahneman and Frederick in 2002, has neither fixed. It says a judgement is heuristic whenever a hard target attribute is assessed through a related attribute that comes to mind more easily. Kahneman's own example of availability under the new scheme is a person asked what share of long-distance relationships end within a year, who answers as though asked whether swift break-ups come readily to mind.",
+    "So the line is one of level. Availability is a member of the family, and attribute substitution is the rule that defines the family. Kahneman states there is no finite list of heuristic attributes. Similarity, ease of retrieval and feeling all qualify, and the rule also explains a visual size illusion. It also draws a boundary that the 1974 trio did not: anchoring is excluded, because it raises one value of the target rather than swapping in a different attribute.",
+    "Neither claim is settled, and the entries mark both as mixed. For substitution to explain an availability effect, the substituted attribute must be the felt ease of recall. Schwarz and colleagues pointed out in 1991 that the classic availability studies could not tell felt ease apart from the content that was recalled. Their reformulation, which isolates ease, is the version that later failed in two preregistered replications, as our availability entry records. The content reading survives better but fits the substitution picture less neatly. Attribute substitution itself is a framework, and Shah and Oppenheimer warn that applying it to a new heuristic needs evidence that the easy question did replace the hard one."
+  ],
+  "case": "A documented case that availability cannot reach. Kahneman and Frederick cite a survey by Strack, Martin and Schwarz in which students were asked how happy they were with life in general and how many dates they had had last month. Asked in that order, the answers were barely related. With the dating question first, the correlation rose to 0.66. Attribute substitution explains this: the dating question leaves a feeling about one part of life, and that feeling is used to answer the broader question. The availability heuristic has nothing to say, because life satisfaction is not a frequency or a probability. Only the general account covers it.",
+  "study": {
+    "text": "Schwarz and colleagues (1991) built conditions where content and ease pulled apart. People who recalled 12 examples of their own assertive behaviour, which was hard, rated themselves less assertive than those who recalled 6, which was easy. In Experiment 3, people told that background music made such memories easier or harder to reach no longer showed that pattern, and tended to follow what they had recalled, though the authors call that reading somewhat ambiguous. This fits Kahneman's later claim that a substitute is adjusted or dropped once people notice it does not fit. The cells held only about ten people each, and the crossover from Experiment 1 has since failed to replicate, so this separates the ideas in principle rather than settling them.",
+    "source": "schwarz-1991"
+  },
+  "confusion": "The two come from the same authors and the same research programme, and attribute substitution was first offered as a fresh account of availability and representativeness. Kahneman also admits to a naming tangle. In his Nobel lecture he notes that the availability heuristic rests on an assessment of accessibility, and that he and Tversky were responsible for the confusion between the two words. Accessibility in his later scheme is what makes an attribute a candidate for substitution, so availability and accessibility get used as if they meant the same thing. Popular summaries then shrink both to answering an easier question, which is true of each but hides the difference in scope.",
+  "test": {
+    "q": "Asked what share of new restaurants close within three years, Priya answers by how much she likes the owner of the café she is sitting in. Is this the availability heuristic or attribute substitution?",
+    "a": "Attribute substitution, but not availability. She swaps a hard frequency question for an easy feeling, and no examples of closures are being recalled."
+  },
+  "faqs": [
+    {
+      "q": "Is anchoring a form of attribute substitution?",
+      "a": "Not on Kahneman's definition. Anchoring raises the accessibility of one particular value of the quantity being judged. Substitution needs a different attribute to be judged in its place, so anchoring is left out."
+    },
+    {
+      "q": "Is attribute substitution the same as the recognition or fluency heuristics?",
+      "a": "Not the same, though close. Shah and Oppenheimer note that attribute substitution, the recognition heuristic and fluency heuristics come from different traditions yet all lean on one easy-to-access cue. They argue that a shared language about effort reduction would make such overlaps clearer."
+    },
+    {
+      "q": "Do people know they are substituting?",
+      "a": "Kahneman describes substitution as silent: people do not notice they are answering a different question. He adds that when they do notice, they adjust the intuitive answer or drop it. Our attribute substitution entry records later evidence that the unawareness is only partial."
+    }
+  ],
+  "sources": [
+    {
+      "id": "kahneman-nobel-2002",
+      "text": "Kahneman, D. (2002). Maps of bounded rationality: A perspective on intuitive judgment and choice. Nobel Prize Lecture, 8 December 2002, published in Les Prix Nobel 2002. Read in full in the Nobel Foundation's PDF.",
+      "url": "https://www.nobelprize.org/uploads/2018/06/kahnemann-lecture.pdf",
+      "supports": "Definition of attribute substitution from Kahneman and Frederick (2002); the long-distance relationships example as an application of the availability heuristic; anchoring excluded; three-dimensional size illusion; no finite list of heuristic attributes; Strack, Martin and Schwarz dating study with correlation rising to 0.66; substitution is silent and respondents modify or abandon the judgement when they notice; footnote that availability rests on accessibility and that he and Tversky caused the terminological confusion.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "schwarz-1991",
+      "text": "Schwarz, N., Bless, H., Strack, F., Klumpp, G., Rittenauer-Schatka, H., & Simons, A. (1991). Ease of retrieval as information: Another look at the availability heuristic. Journal of Personality and Social Psychology, 61(2), 195-202. Read in full in a copy of the journal article.",
+      "url": "https://doi.org/10.1037/0022-3514.61.2.195",
+      "supports": "Availability defined as estimating frequency by the ease with which instances come to mind (quoting Tversky and Kahneman, 1973, p. 208); classic studies could not separate ease from content of recall; recalling 12 assertive behaviours led to lower self-rated assertiveness than recalling 6; in Experiment 3 a misattribution to music removed the ease effect, with 9 or 10 participants per condition.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "shah-oppenheimer-2008",
+      "text": "Shah, A. K., & Oppenheimer, D. M. (2008). Heuristics made easy: An effort-reduction framework. Psychological Bulletin, 134(2), 207-222. Read in full in the copy hosted at UC San Diego.",
+      "url": "https://pages.ucsd.edu/~cmckenzie/Shah&Oppenheimer2008PsychBull.pdf",
+      "supports": "Availability, recognition and fluency heuristics described as conceptually similar; attribute substitution described as answering an easy question to solve a related problem; applications of attribute substitution often lack evidence that the substituted cue is the only cue and that its question is easier; calls for a common language about effort reduction.",
+      "checked": "2026-12-08"
+    }
+  ],
+  "writtenAt": "2026-12-08",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

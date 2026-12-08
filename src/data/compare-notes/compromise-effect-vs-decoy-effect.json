@@ -1,0 +1,72 @@
+{
+  "answer": "Both effects come from adding a third option to a pair. In the decoy effect the new option is worse on every count than one existing option, and that option gains. In the compromise effect nothing is dominated: the new option is a fair choice that leaves an existing one in the middle, and the middle one gains.",
+  "difference": [
+    "The line falls at dominance. A decoy is beaten on both attributes by the option it is meant to help and beaten on only one by the rival. Nobody is supposed to choose it. The compromise effect needs no dominated option at all. The added option trades off the two attributes like the others and often sells well itself. What changes is position: an option that used to sit at an end of the range now sits between two neighbours.",
+    "The two also rest on different accounts. Simonson and Tversky proposed two principles in 1992 and said they explain both findings. Tradeoff contrast says an option looks better when the trade-offs around it favour it. Extremeness aversion says an option looks better when it is intermediate and worse when it is extreme. Chernev, writing in 2005, treats the decoy effect as the main case of the first and the compromise effect as the main case of the second. A decoy works by giving the target an easy win. A compromise works because people shy away from the ends.",
+    "On the evidence they part company. This site records the compromise effect as replicated and the decoy effect as mixed. Frederick, Lee and Baskin found the decoy effect in four of five tests where both attributes were bare numbers, and in none of 27 studies where at least one attribute could be seen, tasted or touched. Their work tested attraction only, so it says nothing either way about compromise. The compromise effect has shown up outside the laboratory: in a German restaurant's menu data, dishes that became the middle option after a menu change gained about five per cent of market share, though not among customers eating alone.",
+    "The original decoy authors draw the same contrast from the other side. Huber, Payne and Puto wrote in 2014 that asymmetric dominance is seen as the more robust of the two in the laboratory, but that merchants framing a product between a dearer and a cheaper one, and so relying on compromise, is the more common sight in real markets."
+  ],
+  "case": "Hypothetical: a broadband provider sells 100 Mb at 25 pounds and 500 Mb at 40 pounds. To push the 500 Mb deal it can add one of two plans. Plan C offers 900 Mb at 60 pounds. Nothing dominates it, and some customers will buy it. The compromise account predicts 500 Mb gains, because it is now the middle plan; the decoy account predicts no gain, since nothing is dominated. Plan D offers 400 Mb at 45 pounds. The 500 Mb plan beats it on both speed and price, and the 100 Mb plan beats it on price only. The decoy account predicts 500 Mb gains. The compromise account predicts little, because 500 Mb is still the fastest plan, so it sits at an end on speed rather than in the middle.",
+  "study": {
+    "text": "Frederick, Lee and Baskin (2014) tried to repeat an older decoy study using frozen orange juice priced at 2.00, 1.20 and 1.10 dollars with quality ratings of 70, 50 and 30. With numeric ratings the target's share rose when the poor juice was added. They then pointed out that the decoy did three things at once. It made the target dominant, it made the target a compromise in attribute space, and it put the target in the middle of the page. Any of these, they wrote, could contribute to or fully explain the effect, and the position on the page is rarely counterbalanced.",
+    "source": "frederick-2014"
+  },
+  "confusion": "They are confused because the standard demonstrations look the same: a two-option menu, a third option added, and a shift towards one of the original two. Pricing articles call any added option a decoy, including dearer premium tiers that people buy, which are compromise set-ups. The designs also overlap. A cheap, poor option placed next to a mid-priced one is dominated by it, and it also turns the mid-priced option into the middle of three, as in the orange juice study. When both happen in one menu, a gain for the target cannot be credited to either effect without a design that pulls them apart.",
+  "test": {
+    "q": "A cinema sells standard seats at 10 pounds and recliners at 16 pounds. It adds a VIP sofa with table service at 25 pounds, which some couples book. Recliner sales rise. Which effect fits?",
+    "a": "The compromise effect. The sofa is better on comfort and worse on price, so it dominates nothing and is dominated by nothing; it moves the recliner into the middle."
+  },
+  "faqs": [
+    {
+      "q": "Is the decoy effect the same as the attraction effect?",
+      "a": "Yes. Decoy effect, attraction effect and asymmetric dominance effect are three names for the claim Huber, Payne and Puto tested in 1982. Compromise effect and extremeness aversion are names for the other claim."
+    },
+    {
+      "q": "Which works better on a real pricing page?",
+      "a": "The field evidence favours a middle option over a dominated one, but the gain is modest. The restaurant data put it at about five per cent of share, and it vanished for solo diners. Decoys have mostly failed once people judge an attribute by looking or tasting rather than reading a number. Huber, Payne and Puto also note that fully dominated products rarely survive long in real markets."
+    },
+    {
+      "q": "Can one added option create both effects at once?",
+      "a": "Yes, and that is a common design flaw. A cheap, poor option next to a mid-priced one is both dominated by it and the thing that makes it the middle choice, so the two causes are confounded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "simonson-tversky-1992",
+      "text": "Simonson, I., & Tversky, A. (1992). Choice in context: Tradeoff contrast and extremeness aversion. Journal of Marketing Research, 29(3), 281-295. Read from the abstract on the Stanford Graduate School of Business publication page.",
+      "url": "https://www.gsb.stanford.edu/faculty-research/publications/choice-context-tradeoff-contrast-extremeness-aversion",
+      "supports": "Proposes two hypotheses: tradeoff contrast, that preference for an option rises or falls with whether the trade-offs in the set favour it, and extremeness aversion, that an option is more attractive when intermediate and less when extreme; states that these explain the attraction and compromise effects.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "frederick-2014",
+      "text": "Frederick, S., Lee, L., & Baskin, E. (2014). The limits of attraction. Journal of Marketing Research, 51(4), 487-507. Read in full from the reprint hosted by Columbia Business School.",
+      "url": "https://business.columbia.edu/sites/default/files-efs/pubfiles/6131/Limits%20of%20Attraction.pdf",
+      "supports": "Significant attraction effects in four of five purely numeric tests, two of five hybrid tests, and none of 27 studies with a directly experienced attribute (one significant repulsion effect); in the orange juice replication, notes that the decoy made the target dominant, a compromise option in attribute space and a middle option in physical space, any of which may contribute to or fully explain the effect.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "huber-2014",
+      "text": "Huber, J., Payne, J. W., & Puto, C. P. (2014). Let's be honest about the attraction effect. Journal of Marketing Research, 51(4), 520-525. Read in full from the copy on Joel Huber's Duke University page.",
+      "url": "https://people.duke.edu/~jch8/bio/Papers/HuberPaynePutoJMR%202014.pdf",
+      "supports": "States that asymmetric dominance is considered robust in laboratory studies compared with the compromise effect, that there are many more marketplace examples of merchants framing a target between dearer and cheaper items, with aversion to extremes driving consumers to the compromise, and that few completely dominated decoys survive in the marketplace over time.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "pinger-2016",
+      "text": "Pinger, P., Ruhmer-Krell, I., & Schumacher, H. (2016). The compromise effect in action: Lessons from a restaurant's menu. Journal of Economic Behavior & Organization, 128, 14-34. Read from the IZA Discussion Paper 9648 version.",
+      "url": "https://docs.iza.org/dp9648.pdf",
+      "supports": "Field data from a specialities restaurant: options that become a compromise after a change in the choice set gain on average five per cent in market share; the effect is pronounced in groups and statistically insignificant for single customers.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "chernev-2005",
+      "text": "Chernev, A. (2005). Context effects without a context: Attribute balance as a reason for choice. Journal of Consumer Research, 32(2), 213-223. Read in full from the copy on the Kellogg School of Management site.",
+      "url": "https://kellogg.northwestern.edu/~/media/Files/Faculty/Research/10_Context_Effects_without_Context_Attribute_Balance_as_a_Reason_for_Choice_2005.ashx",
+      "supports": "Describes the compromise effect as the main form of extremeness aversion, produced by adding an adjacent non-dominated alternative, and the attraction effect as the main form of tradeoff contrast, produced by adding an asymmetrically dominated alternative.",
+      "checked": "2026-12-08"
+    }
+  ],
+  "writtenAt": "2026-12-08",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

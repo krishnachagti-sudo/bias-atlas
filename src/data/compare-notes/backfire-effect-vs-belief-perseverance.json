@@ -1,0 +1,72 @@
+{
+  "answer": "Belief perseverance says a discredited belief does not fall all the way back to where it started: the correction works, but only partly. The backfire effect says a correction can push belief further in the wrong direction than no correction at all. Perseverance has replicated. Backfire, at the level of whole groups, has not.",
+  "difference": [
+    "The two claims point in opposite directions. In the perseverance experiments, people form a view from evidence that is later shown to be invented, and the question is whether they come back to their starting point. Anderson, Lepper and Ross gave subjects two fictitious case studies about firefighters and risk taking, then told them the cases were made up. Debriefed subjects held less extreme theories than subjects who were never told, yet the theories survived. The correction moved belief the right way and stopped short.",
+    "The backfire claim is stronger. Nyhan and Reifler described it as people coming to support their original opinion even more strongly after unwelcome information. In their Iraq study, conservatives who read a correction saying Iraq had no weapons of mass destruction agreed more with the original claim than conservatives who read the same article without the correction. Perseverance means a correction does less than it should. Backfire means it does less than nothing.",
+    "The comparison groups differ too. A perseverance study compares people who saw the false evidence and its debunking with people who never saw the false evidence. A backfire study compares people who saw a false claim plus a correction with people who saw the false claim alone. A result can show perseverance without any backfire, and that is the pattern most studies find.",
+    "On the evidence, the two have gone different ways. Siebert and Siebert found that 251 of 366 participants were still displaced from their own baseline after a retraction. Backfire has failed in large replications, and Nyhan, one of the authors who named it, wrote in 2021 that backfire effects are rare in practice."
+  ],
+  "case": "Hypothetical: a local paper reports that a chemical has been found in the town's tap water, then prints a retraction a week later saying the test was faulty. Belief perseverance predicts that residents who read both pieces will still rate the water a little less safe than neighbours who never saw the story, though they will be less worried than readers who missed the retraction. The backfire effect predicts something different: that readers who saw the retraction, especially those who already distrust the council, will end up more worried than readers who saw the first story and nothing else. The first pattern is the one the research keeps finding.",
+  "study": {
+    "text": "Nyhan and Reifler (2010) set their design against the older perseverance paradigm in their own literature review. They describe the perseverance paradigm as comparing people shown a discredited claim with a control group never exposed to it. Their experiments instead gave every subject the same misleading claim and varied only whether a correction followed. That is why their result, where the correction group ended up agreeing more in some conservative subgroups, was a backfire finding and not a perseverance finding. In the raw figures of their tax cut study, 36% of conservatives without the correction agreed that the tax cuts had raised revenue, against 67% of those given it, in a group of 60 conservatives.",
+    "source": "nyhan-reifler-2010"
+  },
+  "confusion": "Both are told as stories about facts failing to change minds, and in casual use that is all either name means. They also come from linked work: Nyhan and Reifler cite the perseverance tradition, and both literatures study what is left after a correction. The difference is in the arithmetic. If a correction leaves someone at seven on a ten-point scale when they started at five and the false story took them to eight, that is perseverance. Backfire needs them to finish above eight. Popular summaries of the backfire effect often describe what is in fact a residue, which is why the failed claim keeps borrowing credibility from the replicated one.",
+  "test": {
+    "q": "Group A reads a fake study and is then told it was made up. Group B never sees the study. Group C reads it and is never told. Group A ends up between B and C. Which effect is this?",
+    "a": "Belief perseverance. The debriefing moved Group A back towards B, just not all the way; backfire would need A to finish above C."
+  },
+  "faqs": [
+    {
+      "q": "Is the backfire effect real?",
+      "a": "Large studies have not found it across whole samples. Nyhan wrote in 2021 that his early results had often been misread as showing that all corrections are counterproductive. Swire-Thompson, DeGutis and Lazer note that the backfire effects reported have come almost entirely from political or attitudinal subgroups."
+    },
+    {
+      "q": "Can belief perseverance be undone?",
+      "a": "Partly, and sometimes nearly in full. Siebert and Siebert found that counter-speech brought opinions back close to baseline, with no reliable difference left, though they could not confirm the two were equal. Awareness training and asking people to explain the opposite view reduced the residue without removing it."
+    },
+    {
+      "q": "Should I avoid correcting someone in case it backfires?",
+      "a": "No. Swire-Thompson and colleagues write that meta-analyses have shown corrections are generally effective. The realistic expectation is that a correction helps and leaves some residue, not that it makes things worse."
+    }
+  ],
+  "sources": [
+    {
+      "id": "nyhan-reifler-2010",
+      "text": "Nyhan, B., & Reifler, J. (2010). When corrections fail: The persistence of political misperceptions. Political Behavior, 32(2), 303-330. Full text read from the typeset copy hosted at UNC Chapel Hill.",
+      "url": "https://fbaum.unc.edu/teaching/articles/PolBehavior-2010-Nyhan.pdf",
+      "supports": "Defines the backfire effect as coming to support an original opinion even more strongly after unwelcome information; describes the belief perseverance paradigm (citing Ross and Lepper 1980) as comparing a treatment group shown a discredited claim with a control never exposed to it; reports that conservatives given a correction on Iraq WMD were more likely to believe Iraq had WMD than those in the control condition; footnote 32 gives conservative agreement on tax cuts raising revenue as 36% to 67% (n = 60).",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "anderson-lepper-ross-1980",
+      "text": "Anderson, C. A., Lepper, M. R., & Ross, L. (1980). Perseverance of social theories: The role of explanation in the persistence of discredited information. Journal of Personality and Social Psychology, 39(6), 1037-1049. Read from the reprint on Craig Anderson's site.",
+      "url": "http://www.craiganderson.org/wp-content/uploads/caa/abstracts/1979-1984/80ALR.PDF",
+      "supports": "Subjects given two fictitious case studies about risk taking and firefighter success, then debriefed on their fictitious nature, still held the induced theories; debriefed subjects consistently reported less strong beliefs than subjects who were not debriefed.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "siebert-2023",
+      "text": "Siebert, J., & Siebert, J. U. (2023). Effective mitigation of the belief perseverance bias after the retraction of misinformation: Awareness training and counter-speech. PLOS ONE, 18(3), e0282202.",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0282202",
+      "supports": "Of 366 participants, 251 (68.5%) still held the biased opinion after retraction; counter-speech returned opinions to a level not reliably different from baseline, though equivalence was not confirmed; awareness training and counter-explanation reduced but did not remove the bias.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "swire-thompson-2020",
+      "text": "Swire-Thompson, B., DeGutis, J., & Lazer, D. (2020). Searching for the backfire effect: Measurement and design considerations. Journal of Applied Research in Memory and Cognition, 9(3), 286-299.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7462781",
+      "supports": "Defines backfire as a correction increasing misinformation belief relative to a precorrection or no-correction baseline; contrasts it with barriers where people still update in the intended direction; states worldview backfire effects have almost exclusively been found in political or attitudinal subgroups; states meta-analyses have shown corrections are generally effective.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "nyhan-2021",
+      "text": "Nyhan, B. (2021). Why the backfire effect does not explain the durability of political misperceptions. Proceedings of the National Academy of Sciences, 118(15), e1912440117.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8053951/",
+      "supports": "States that backfire effects are rare in practice and that the initial backfire results have frequently been misinterpreted as showing that all corrections are counterproductive.",
+      "checked": "2026-12-08"
+    }
+  ],
+  "writtenAt": "2026-12-08",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

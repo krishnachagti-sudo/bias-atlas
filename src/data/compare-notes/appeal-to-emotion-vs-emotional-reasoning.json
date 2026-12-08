@@ -1,0 +1,72 @@
+{
+  "answer": "An appeal to emotion is a move in an argument: someone stirs a feeling in you so that you accept their claim without a reason. Emotional reasoning happens inside one person: you take your own feeling as evidence about the world. The first starts with a speaker. The second needs no speaker at all.",
+  "difference": [
+    "Appeal to emotion belongs to the study of fallacies. It describes a relation between an arguer, an audience and a claim. Dowden's entry in the Internet Encyclopedia of Philosophy says the fallacy occurs when a claim is accepted merely because the appeal arouses a feeling such as fear, pity, pride or outrage. The same entry adds that using emotion in argument is not wrong in itself. The mistake is to make the feeling a key premise, or to use it to push relevant information aside.",
+    "Emotional reasoning comes from clinical psychology. Beck, Emery and Greenberg described anxious patients who use their feelings to validate their thoughts: I will be anxious when I ask for the date, so there must be something to fear. Arntz, Rauner and van den Hout turned this into a test in 1995. They gave patients and controls short scripts that varied objective danger and the main character's anxiety separately. The patients rated a situation as more dangerous when the character was anxious, even when the facts were safe. The controls did not.",
+    "So the line falls at where the feeling comes from and who draws the inference. In an appeal to emotion the feeling is produced on purpose by someone else, and the claim is theirs. In emotional reasoning the feeling may come from anywhere, including a past experience or a bad night's sleep, and the conclusion is the person's own. A single episode can involve both. A frightening advert is an appeal to emotion. The viewer who then concludes that the danger must be real because they feel afraid is reasoning emotionally.",
+    "Both entries are marked mixed, for different reasons. For appeal to emotion, Blanchette and colleagues found in 2014 that emotion lowered correct reasoning only when it was unrelated to the content of the problem. For emotional reasoning, the effect in anxious groups has turned up again, but the original finding that healthy controls do not show it has not held. Neither result shows that feelings always mislead."
+  ],
+  "case": "Hypothetical: a man who once had a panic attack on a train feels his chest tighten as he boards one. Nobody is trying to persuade him of anything. He thinks: I feel this frightened, so something must be wrong with this train. That is emotional reasoning, and the appeal to emotion label does not fit, because there is no arguer and no claim being sold. Now a campaign leaflet shows a crowded carriage and the words 'Would you feel safe?' and asks him to back a rail closure. If he signs because the picture scares him rather than because of any safety figures, the leaflet has made an appeal to emotion. The first account predicts the fear will appear whatever anyone says. The second predicts it depends on the message.",
+  "study": {
+    "text": "Arntz, Rauner and van den Hout (1995) separated the feeling from the facts in a way that only the emotional reasoning account needs. Scripts systematically varied objective safety or danger and whether the person in the scene felt anxious. Anxiety patients were influenced by both kinds of information. Normal controls were influenced only by the objective information. No one in the scripts was trying to persuade the reader, so the result concerns an inference from one's own state, not a response to an arguer. This account follows the published abstract.",
+    "source": "arntz-1995"
+  },
+  "confusion": "The two share a word and an error: a feeling stands in where a reason should be. The fallacy literature also describes appeal to emotion from the listener's side. Dowden's entry says your reasoning contains the fallacy when you accept a claim merely because the appeal arouses your feelings, which sounds close to emotional reasoning. Hansen's survey in the Stanford Encyclopedia of Philosophy reports a further link: Correia argued in 2011 that biases are predisposing causes of fallacies and are often activated by desires and emotions. On that view a bias such as emotional reasoning can make a person more open to an emotional appeal, but the two remain different kinds of thing. One is a pattern in a person. The other is a property of an argument.",
+  "test": {
+    "q": "Before a job interview, Priya feels sick with nerves and decides the interviewers must already dislike her. No one has said anything to her. Appeal to emotion or emotional reasoning?",
+    "a": "Emotional reasoning. She treats her own anxiety as evidence about the panel, and there is no arguer stirring the feeling to win her agreement."
+  },
+  "faqs": [
+    {
+      "q": "Is emotional reasoning a cognitive distortion?",
+      "a": "It is treated as one in cognitive therapy, which traces it to Beck's clinical work on anxiety. Gangemi, Dahò and Mancini review studies linking it to anxiety disorders, obsessive-compulsive disorder and depression, and discuss it as a mechanism that may keep dysfunctional beliefs in place."
+    },
+    {
+      "q": "Can an emotional argument be a good argument?",
+      "a": "Sometimes. Hansen notes that appeals to sympathy have their natural home in practical reasoning, about what to do. Sympathy alone is generally not evidence that a factual claim is true. So a plea for leniency can be fair, while a plea that someone is innocent because their family suffered is not."
+    },
+    {
+      "q": "Is it always wrong to take a feeling as information?",
+      "a": "No. Gangemi and colleagues describe the error as taking an emotion as information even when the situation being judged did not produce it, so that a feeling left over from one event colours a judgment of another. Fear on a cliff edge is a fair signal. Fear carried over from an earlier event to a safe one is not."
+    }
+  ],
+  "sources": [
+    {
+      "id": "dowden-iep",
+      "text": "Dowden, B. Fallacies. Internet Encyclopedia of Philosophy, entry 'Appeal to Emotions'.",
+      "url": "https://iep.utm.edu/fallacy/",
+      "supports": "Your reasoning contains the Fallacy of Appeal to Emotions when someone's appeal to you to accept their claim is accepted merely because the appeal arouses your feelings of anger, fear, grief, love, outrage, pity, pride and so forth; there is nothing wrong with using emotions when you argue, but it is a mistake to use them as key premises or as tools to downplay relevant information.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "arntz-1995",
+      "text": "Arntz, A., Rauner, M., & van den Hout, M. (1995). \"If I feel anxious, there must be danger\": Ex-consequentia reasoning in inferring danger in anxiety disorders. Behaviour Research and Therapy, 33(8), 917-925. Read as its abstract at Europe PMC (PMID 7487851); full text not obtained.",
+      "url": "https://europepmc.org/article/MED/7487851",
+      "supports": "Scripts varied objective safety versus danger and anxiety response versus non-anxiety response; anxiety patients (spider phobics, panic patients, social phobics, other anxiety patients) were influenced by both objective danger and anxiety response information, whereas normal controls were influenced only by objective information; the tendency is called ex-consequentia reasoning.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "gangemi-2021",
+      "text": "Gangemi, A., Dahò, M., & Mancini, F. (2021). Emotional reasoning and psychopathology. Brain Sciences, 11(4), 471. Full text read at Europe PMC (PMC8068126).",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8068126/",
+      "supports": "Emotional reasoning, ex-consequentia reasoning and affect-as-information refer to taking emotions as information about the external world, even when the emotion is not generated by the situation being evaluated; quotes Beck, Emery and Greenberg (1985): many anxious patients use their feelings to validate their thoughts ('I'll be anxious when I ask for the date, so there must be something to fear'); reviews links with anxiety disorders, obsessive-compulsive disorder and depression.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "hansen-sep-2024",
+      "text": "Hansen, H. (2024). Fallacies. Stanford Encyclopedia of Philosophy, first published 29 May 2015, substantive revision 30 August 2024.",
+      "url": "https://plato.stanford.edu/entries/fallacies/",
+      "supports": "Sympathy alone is generally not evidence for believing any proposition; ad misericordiam arguments have their natural home in practical reasoning; section 4.4 reports Correia (2011) taking Mill's insight that biases are predisposing causes of fallacies further, with biases activated by desires and emotions.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "blanchette-2014",
+      "text": "Blanchette, I., Gavigan, S., & Johnston, K. (2014). Does emotion help or hinder reasoning? The moderating role of relevance. Journal of Experimental Psychology: General, 143(3), 1049-1064. Read as its abstract at Europe PMC (PMID 24294864).",
+      "url": "https://doi.org/10.1037/a0034996",
+      "supports": "Across four experiments, emotion decreased the proportion of normatively correct responses only when the affective state was irrelevant to the content of the reasoning task; in the relevant condition emotion did not produce reliable deleterious effects.",
+      "checked": "2026-12-08"
+    }
+  ],
+  "writtenAt": "2026-12-08",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

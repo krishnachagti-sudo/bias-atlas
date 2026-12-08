@@ -1,0 +1,71 @@
+{
+  "answer": "Confirmation bias is a broad tendency: people seek, read and remember evidence in ways that favour what they already think. The backfire effect is one narrow outcome claim: that a correction leaves belief stronger than no correction would. Confirmation bias predicts that corrections are discounted. Backfire predicts they reverse. The first holds up; the second has failed replication.",
+  "difference": [
+    "Confirmation bias is a label for a family of habits. Nickerson's review defines it as seeking or interpreting evidence in ways that are partial to existing beliefs, expectations or a hypothesis in hand. That covers where people look, how they weigh what they find and what they recall. None of it requires anyone to move away from the evidence. Someone can discount an unwelcome fact, give it less weight than it deserves, and still shift a little towards it.",
+    "The backfire effect is a claim about the end point. Nyhan and Reifler built it on the same literature, citing work showing that people favour arguments that fit their views and disparage those that do not. They then went one step further: people may not only resist unwelcome information but come to hold their original opinion more strongly. They also separated two routes to biased processing. One is biased search, which they did not study, because they assigned the correction to people instead of letting them choose. The other is counter-arguing what has already been seen. Backfire was proposed as an extreme result of that second route.",
+    "So the line falls between under-updating and reverse updating. Confirmation bias says people move less than they should, or avoid the evidence that would move them. Backfire says exposure to a correction moves them the wrong way. The evidence separates them. Hart and colleagues pooled 91 studies and found a moderate preference for information that agrees with you. Backfire did not survive large replications, and Nyhan wrote in 2021 that exposure to factual information often produces parallel changes across partisan groups rather than backlash."
+  ],
+  "case": "Hypothetical: a driver is sure a new speed camera on her road has done nothing for safety. Confirmation bias predicts that she will click on the local forum thread that agrees with her, read the council's crash figures looking for flaws, and remember the one accident since the camera went up. The backfire effect predicts something more specific: that if she is handed the council report showing crashes fell, she will end up more certain the camera failed than if she had never seen the report. Confirmation bias is satisfied if she grudgingly concedes a small improvement while calling it a fluke. Backfire is not.",
+  "study": {
+    "text": "Nyhan and Reifler (2010) set out the boundary in their own design. They described two mechanisms that slant processing towards prior beliefs: biased search for supporting information, and generating counter-arguments against unwelcome information. They chose not to study search, and instead gave subjects a mock news article with or without a correction. Their backfire hypothesis was a claim beyond ordinary resistance: that some people would end up agreeing with the false claim more after the correction than without it. They reported this for conservatives on Iraq weapons of mass destruction and on tax cuts, a result later work has not reproduced across whole samples.",
+    "source": "nyhan-reifler-2010"
+  },
+  "confusion": "The backfire effect is often presented as the most dramatic proof of confirmation bias, so people treat it as the same idea turned up. The original paper encouraged the link by placing backfire inside the motivated reasoning literature, and Swire-Thompson, DeGutis and Lazer write that the logic of the worldview backfire effect stems from that literature. Popular writing then runs the two together as the slogan that facts do not change minds. The slogan fits confirmation bias loosely and backfire not at all. When the backfire claim failed, some readers took that as evidence against confirmation bias too, which does not follow: one can be wrong while the broader tendency holds.",
+  "test": {
+    "q": "A fan reads an article showing her favourite striker scored fewer goals this season. She focuses on the paragraph about his assists, decides the decline is overstated, but admits he has scored less. Confirmation bias or backfire?",
+    "a": "Confirmation bias. She weighed the evidence selectively, but her belief still moved towards it, not away."
+  },
+  "faqs": [
+    {
+      "q": "Is the backfire effect a type of confirmation bias?",
+      "a": "It was proposed as an extreme outcome of the same motivated processing. The difference is that the milder tendency, favouring congenial information, has a meta-analysis behind it, while the extreme outcome has not held up in large tests."
+    },
+    {
+      "q": "Do echo chambers prove the backfire effect?",
+      "a": "No. Echo chambers concern which information people choose, which is selective exposure, one part of confirmation bias. Backfire concerns what a correction does once someone has read it. Nyhan also wrote in 2021 that most people are not trapped in echo chambers of like-minded information."
+    },
+    {
+      "q": "If corrections do not backfire, why do false beliefs last?",
+      "a": "Nyhan points to other causes: the gains from fact checks often fade, they can be swamped by cues from political leaders and the media, and fact checks often fail to reach the people who hold the misconception."
+    }
+  ],
+  "sources": [
+    {
+      "id": "nyhan-reifler-2010",
+      "text": "Nyhan, B., & Reifler, J. (2010). When corrections fail: The persistence of political misperceptions. Political Behavior, 32(2), 303-330. Full text read from the typeset copy hosted at UNC Chapel Hill.",
+      "url": "https://fbaum.unc.edu/teaching/articles/PolBehavior-2010-Nyhan.pdf",
+      "supports": "Cites Lord et al. (1979), Edwards and Smith (1996) and Taber and Lodge (2006) for biased evaluation of political arguments; names biased search and counter-arguing as two mechanisms and states the study does not examine search because exposure was manipulated; defines the backfire effect as coming to support the original opinion even more strongly; reports backfire among conservatives on Iraq WMD and on tax cuts and revenue.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "nickerson-1998",
+      "text": "Nickerson, R. S. (1998). Confirmation bias: A ubiquitous phenomenon in many guises. Review of General Psychology, 2(2), 175-220. Read from the copy hosted at UC San Diego.",
+      "url": "https://pages.ucsd.edu/~mckenzie/nickersonConfirmationBias.pdf",
+      "supports": "Defines confirmation bias as the seeking or interpreting of evidence in ways that are partial to existing beliefs, expectations or a hypothesis in hand, and reviews it in several guises including evaluation and interpretation of evidence.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "hart-2009",
+      "text": "Hart, W., Albarracin, D., Eagly, A. H., Brechan, I., Lindberg, M. J., & Merrill, L. (2009). Feeling validated versus being correct: A meta-analysis of selective exposure to information. Psychological Bulletin, 135(4), 555-588. Read from the author manuscript at PMC.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4797953/",
+      "supports": "67 reports containing 91 studies and just under 8,000 participants; a moderate preference for congenial over uncongenial information, d = 0.36.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "nyhan-2021",
+      "text": "Nyhan, B. (2021). Why the backfire effect does not explain the durability of political misperceptions. Proceedings of the National Academy of Sciences, 118(15), e1912440117.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8053951/",
+      "supports": "States that exposure to factual information often induces parallel changes in opinions across partisan and ideological groups rather than backlash; that most people are not trapped in echo chambers of like-minded information; that the effects of fact checks often do not last and can be overwhelmed by cues from elites and the media; and that fact checks have targeting problems in reaching people who hold misconceptions.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "swire-thompson-2020",
+      "text": "Swire-Thompson, B., DeGutis, J., & Lazer, D. (2020). Searching for the backfire effect: Measurement and design considerations. Journal of Applied Research in Memory and Cognition, 9(3), 286-299.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7462781",
+      "supports": "States that the logic behind the worldview backfire effect stems from the motivated reasoning literature, and defines backfire as a correction increasing misinformation belief relative to a precorrection or no-correction baseline.",
+      "checked": "2026-12-08"
+    }
+  ],
+  "writtenAt": "2026-12-08",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

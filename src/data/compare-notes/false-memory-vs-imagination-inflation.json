@@ -1,0 +1,57 @@
+{
+  "answer": "False memory is the broad claim that a person can come to recall an event that never happened, with images and detail that feel like remembering. Imagination inflation is one narrow, measured route towards that: picturing an unlikely childhood event nudges up confidence that it happened. It moves belief, usually by a small amount, not recollection.",
+  "difference": [
+    "The two claims sit at different points on the same road. Imagination inflation is a finding about a rating. People score how sure they are that a childhood event happened, imagine some of those events, and score them again. Garry, Manning, Loftus and Sherman found confidence rose for 34% of imagined items against 25% of items left unimagined. Nothing in that design asks whether the person now has a memory of the event. It asks whether they think the event is more likely.",
+    "False memory claims more. The person is said to remember the event: to report scenes, details and the felt sense of recollection. The implantation studies that test this use stronger suggestion, such as a story said to come from a family member, and they score interview transcripts rather than a rating scale. Brewin and Andrews place the paradigms in order of how much suggestion and apparent backing they give, with imagination at the weak end, and they split the outcome into three judgements: belief that the event happened, recollective experience, and confidence in the memory. A full false memory needs the last two. Imagination inflation is mainly evidence about the first.",
+    "On the evidence, imagination inflation is the safer claim because it is the smaller one. This site marks it replicated, with the gain usually a point or less and ratings staying in the lower half of the scale. False memory is marked mixed. The word-list effect repeats, but how often a suggested childhood event becomes a full memory depends on who codes the transcripts. So the fair reading is that imagining an event reliably makes it seem a little more plausible, while the step from there to a vivid invented memory happens to some people under some procedures, at a rate still argued over."
+  ],
+  "case": "Hypothetical: two adults are asked about breaking a window with their hand as a child, which neither of their parents recalls happening. The first is asked to picture it once, in steps, and later moves from 'probably did not happen' to 'unsure'. She cannot describe the room or the glass. The second hears over several interviews that an aunt remembers the accident, and starts to describe the kitchen, the blood and being taken to a neighbour. Imagination inflation explains the first person fully: a shift in belief with no scene attached. Only the second fits a false memory in the full sense, and an imagination account alone would not predict the detail she produces.",
+  "study": {
+    "text": "Brewin and Andrews (2017) reviewed the childhood-event literature and kept the measures apart. They write that the imagination and false feedback studies were by and large intended to assess autobiographical belief, that in 13 of 14 imagination datasets with usable means the effect was a point or less on the eight-point scale, and that whether these procedures produce full memories is unknown. For the implantation studies, which aim at memory, some recollective experience appeared in 47% of participants on average, with about 15% likely to count as full memories.",
+    "source": "brewin-andrews-2017"
+  },
+  "confusion": "They are mixed up because they come from the same research group and the same worry. Loftus is an author on the first imagination inflation paper and on the lost in the mall study, and both were written with the risk of memory-recovery techniques in mind. Popular accounts then quote the imagination result as if it showed memories being planted. The proposed mechanism adds to the blur. In both cases the explanation offered is source confusion: something feels familiar because it was imagined or suggested, and the familiarity is taken as a sign that it happened. A shared mechanism does not mean a shared outcome, and the measures used tell you which outcome was found.",
+  "test": {
+    "q": "After imagining getting lost in a supermarket at age five, Sam says: 'I suppose it might have happened, but I can't picture any of it.' Is this a false memory or imagination inflation?",
+    "a": "Imagination inflation. His belief has moved, but he reports no recollection, which a false memory requires."
+  },
+  "faqs": [
+    {
+      "q": "Can imagining something create a full false memory on its own?",
+      "a": "The imagination inflation studies were not built to show that. They measure confidence ratings. Brewin and Andrews say the extent to which these procedures produce full memories is unknown. Imagination is often one ingredient in implantation studies, alongside a story said to come from a relative, so its separate share there is hard to isolate."
+    },
+    {
+      "q": "Why do these findings matter outside the laboratory?",
+      "a": "Some therapy and interview methods ask people to picture events they cannot recall. Garry and colleagues raised that use of imagination in their 1996 paper. If picturing an event makes it seem more likely, those methods could shift belief in the wrong direction even when no detailed memory follows."
+    },
+    {
+      "q": "Can you tell a false memory from a true one by how it feels?",
+      "a": "Not reliably. In her 1997 account of the lost in the mall work, Loftus wrote that without corroboration it is hard to tell false memories from true ones. Checking against independent records is the usual answer."
+    }
+  ],
+  "sources": [
+    {
+      "id": "garry-1996",
+      "text": "Garry, M., Manning, C. G., Loftus, E. F., & Sherman, S. J. (1996). Imagination inflation: Imagining a childhood event inflates confidence that it occurred. Psychonomic Bulletin & Review, 3(2), 208-214. Read in full from the text hosted on the Loftus pages at the University of Washington.",
+      "url": "https://staff.washington.edu/eloftus/Articles/Imagine.htm",
+      "supports": "Subjects rated confidence on an 8-point Life Events Inventory, imagined some events two weeks later and re-rated; there was more positive change for imagined items (34%) than not-imagined items (25%), t(7) = 5.48; the discussion attributes the effect to familiarity mistaken for occurrence, a case of source confusion, and raises the use of imagination to search for lost memories.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "brewin-andrews-2017",
+      "text": "Brewin, C. R., & Andrews, B. (2017). Creating memories for false autobiographical events in childhood: A systematic review. Applied Cognitive Psychology, 31(1), 2-23. Read from the open full text at PMC.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5248593/",
+      "supports": "Orders imagination inflation, false feedback and implantation by strength of suggestion; separates autobiographical belief, recollective experience and memory confidence; states imagination studies were by and large intended to assess belief and that 13 of 14 datasets showed an effect of 1 point or less on the 8-point scale; reports recollective experience in 47% of implantation participants on average and about 15% likely rated as full memories.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "loftus-1997",
+      "text": "Loftus, E. F. (1997). Creating false memories. Scientific American, 277(3), 70-75. Read from the text hosted on the Loftus pages at the University of Washington.",
+      "url": "https://staff.washington.edu/eloftus/Articles/sciam.htm",
+      "supports": "Describes the lost in the mall study, in which six of 24 participants (25%) continued to claim in two follow-up interviews that they remembered the fictitious event; describes the broken-window imagination result (24% versus 12%) and explains it by imagined familiarity being misattributed to childhood memory; states that without corroboration it is difficult to differentiate false memories from true ones.",
+      "checked": "2026-12-08"
+    }
+  ],
+  "writtenAt": "2026-12-08",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

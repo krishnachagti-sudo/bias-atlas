@@ -1,0 +1,64 @@
+{
+  "answer": "Hindsight bias is a measured error in judgement: once people know an outcome, they rate it as having been more predictable than it was. The historical fallacy is Dewey's charge against an explanation: describing a process in terms that hold only once it has finished. One concerns what people estimate. The other concerns how an account is built.",
+  "difference": [
+    "Hindsight bias is a claim about people judging events. Fischhoff's 1975 experiments gave readers short accounts with four possible endings. Readers told which ending had happened rated it as more likely, and could not undo the shift when asked to answer as if they did not know. Roese and Vohs later split the effect into three levels: misremembering what you said before, believing the outcome had to happen, and believing you could have foreseen it. Each level is a judgement a person makes and a researcher can score.",
+    "Dewey's historical fallacy, from his 1896 paper on the reflex arc, is a claim about theories. His complaint was that psychologists described a coordinated act as a stimulus followed by a response, terms that only make sense once the coordination is complete. The error is to read features of a finished result back into the process that produced it. It needs no probability estimate and no memory of an earlier view. A theorist can commit it while saying nothing about what anyone expected.",
+    "The evidence is uneven, and the entries say so. Hindsight bias is recorded here as replicated, and its entry names the replication that verdict rests on. The historical fallacy is recorded as no replication located: it is an argument about how explanations go wrong, and nothing found turns it into a rate. Where the two meet is in sensemaking. Roese and Vohs report that a coherent causal story about an outcome raises the belief that it had to happen. That is a measured cousin of Dewey's worry, not a test of it."
+  ],
+  "case": "Hypothetical: after six weeks a novice cyclist rides without wobbling. Her coach says he could tell on the first day that she would pick it up fast. A training manual written by the same coach tells beginners to stay relaxed and look ahead, as skilled riders do. The first is hindsight bias, and it makes a testable prediction: if the coach wrote down his first-day estimate, it would be lower than the one he now recalls. The second is the historical fallacy. Relaxed, forward-looking riding is what the weeks of wobbling produced, so offering it as the method skips the process. No record of anyone's earlier estimate could confirm or refute that charge.",
+  "study": {
+    "text": "Fischhoff (1975) measured two things after outcome knowledge: the probability readers gave each ending, and how relevant they judged each fact in the passage. Both shifted. In his account of the British campaign against the Gurkas, the line that British officers learned caution only after sharp reverses was judged most relevant by readers told of a British victory and rather irrelevant by readers told of a Gurka victory. That is a measured case of an outcome reorganising how the run-up is read. It separates the two because it scores readers' judgements, while Dewey's charge concerns the terms a theorist uses to describe a process.",
+    "source": "fischhoff-1975"
+  },
+  "confusion": "Both describe the end of a story leaking into its beginning, and the reference books blur them. The APA Dictionary of Psychology illustrates the historical fallacy with a man who finds his lost wallet in the first place he looks and concludes he knew where it was all along. That example reads like the knew-it-all-along effect, one of hindsight bias's own names. The dictionary's point is that the knowing came out of the search, so treating it as the cause of the search is Dewey's error. But a reader who meets the phrase \"all along\" will reach for hindsight bias, and the two get filed together.",
+  "test": {
+    "q": "A textbook explains that children learn to read by recognising whole words at a glance, because that is what fluent adult readers do. Is this hindsight bias or the historical fallacy?",
+    "a": "The historical fallacy. Recognising words at a glance is the result of learning to read, and the textbook presents it as the process; no one's estimate of an outcome is involved."
+  },
+  "faqs": [
+    {
+      "q": "Is the historical fallacy just another name for hindsight bias?",
+      "a": "No. They come from different fields and different decades. Dewey named his fallacy in 1896 in an argument about psychological theory. Hindsight bias was first measured in Fischhoff's 1975 experiments on judgement under uncertainty, where he called the tendency creeping determinism."
+    },
+    {
+      "q": "Can people set aside an outcome they know if they are asked to?",
+      "a": "Not reliably. In Fischhoff's second experiment, readers asked to answer as though they did not know the outcome still gave it a higher probability than readers who had never been told. The historical fallacy is handled differently, by checking whether a description of a process uses terms that only apply to its result."
+    },
+    {
+      "q": "Why do stories make hindsight bias stronger?",
+      "a": "Roese and Vohs report that a narrative with a beginning, middle and end makes events seem connected, and that outcomes which lend themselves to a simple causal explanation produce more hindsight bias than ambiguous ones."
+    }
+  ],
+  "sources": [
+    {
+      "id": "fischhoff-1975",
+      "text": "Fischhoff, B. (1975). Hindsight is not equal to foresight: The effect of outcome knowledge on judgment under uncertainty. Journal of Experimental Psychology: Human Perception and Performance, 1(3), 288-299. Read in full as the PDF hosted at MIT.",
+      "url": "https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Behavioral_Decision_Theory/Fischhoff_1975_Hindsight_is_not_equal_to_foresight.pdf",
+      "supports": "Names the tendency to see reported outcomes as relatively inevitable creeping determinism; outcome knowledge increased the postdicted likelihood of reported events and changed the perceived relevance of the data; judges were largely unaware of the effect and overestimated what they would have known without outcome knowledge (Experiment 2, instructed to answer as if they did not know); Datum No. 11 on British officers learning caution after sharp reverses was judged most relevant by those told of a British victory and rather irrelevant by those told of a Gurka victory.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "roese-vohs-2012",
+      "text": "Roese, N. J., & Vohs, K. D. (2012). Hindsight bias. Perspectives on Psychological Science, 7(5), 411-426. Read in full as the author copy hosted by the University of Minnesota Carlson School.",
+      "url": "https://carlsonschool.umn.edu/sites/carlsonschool.umn.edu/files/2026-01/vohs-et-al-2012-hindsight-bias.pdf",
+      "supports": "Three levels of hindsight bias: memory distortion, inevitability and foreseeability; sensemaking connects most directly to the inevitability level; a narrative with a beginning, middle and end makes events seem coherently interconnected; situations that lend themselves to straightforward causal explanations evoke greater hindsight bias than ambiguous ones.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "dewey-1896",
+      "text": "Dewey, J. (1896). The reflex arc concept in psychology. Psychological Review, 3(4), 357-370. Read in full in Christopher Green's Classics in the History of Psychology transcription.",
+      "url": "https://psychclassics.yorku.ca/Dewey/reflex.htm",
+      "supports": "Names the psychological or historical fallacy: a set of considerations which hold good only because of a completed process is read into the content of the process which conditions the completed result; the context is the analysis of a coordination into stimulus and response.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "apa-historical-fallacy",
+      "text": "APA Dictionary of Psychology, entry \"historical fallacy\", updated 19 April 2018. Read in full.",
+      "url": "https://dictionary.apa.org/historical-fallacy",
+      "supports": "Defines the historical fallacy as reading into a process what only comes about as its result; gives the lost-wallet example, in which the man assumes he knew where the wallet was all along, and calls the error supposing that a state arising from the search was its cause; attributes the term to Dewey (1896).",
+      "checked": "2026-12-08"
+    }
+  ],
+  "writtenAt": "2026-12-08",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

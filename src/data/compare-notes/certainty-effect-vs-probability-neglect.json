@@ -1,0 +1,72 @@
+{
+  "answer": "The certainty effect says people still weigh probabilities, but give extra weight to a sure thing, so moving from likely to certain counts for more than an equal step elsewhere. Probability neglect says strong feeling pushes probability aside, so a frightening or thrilling outcome is valued much the same whatever its chances. One distorts probability; the other ignores it.",
+  "difference": [
+    "The certainty effect is a claim about the shape of probability weighting. Kahneman and Tversky described people as underweighting outcomes that are merely probable compared with outcomes that are certain. It needs no emotion and is shown with plain sums of money. The person still responds to probability across the range. What stands out is the jump at the end, where a risk is removed or a gain is guaranteed.",
+    "Probability neglect is a claim about what emotion does to probability. Sunstein drew the line himself. He tied the certainty effect to people sorting risks into safe and unsafe, then turned to a separate idea: when strong emotions are involved, large changes in probability matter little, even though the same changes matter when emotions are not involved. The test is a comparison between outcomes that differ in feeling, not between certain and uncertain versions of one outcome.",
+    "The two meet in Rottenstreich and Hsee's account, which treats emotion as making the probability weighting curve more S-shaped. On that view an affect-rich outcome shows bigger jumps at impossibility and certainty and less sensitivity in between. That is, in effect, a stronger certainty effect for emotional outcomes. Later work asked whether people are distorting probabilities or dropping them. In Suter, Pachur and Hertwig's data many affect-rich choices fit a rule that ignores probability better than any weighting curve did.",
+    "Neither has a clean record, and this site marks both as mixed. For probability neglect the clearest warning is the kiss-versus-cash study: Many Labs 2 ran it on 7,218 people and the effect came out small and in the opposite direction. The wider finding that emotional outcomes dull attention to probability has held up better in other designs."
+  ],
+  "case": "Hypothetical: a water company offers two upgrades. One cuts a small risk of a 50 pound billing error from 2 in 1,000 to 1 in 1,000. The other cuts it from 1 in 1,000 to zero. The certainty effect predicts customers pay far more for the second, because it removes the risk, even though both cut the chance by the same amount. Now make the outcome a contaminant linked to childhood cancer, and compare a risk of 1 in 100,000 with 1 in 1,000,000. Probability neglect predicts parents will pay almost the same to remove either, because the image of a sick child does not shrink with the odds. A dull monetary risk should show the first pattern and not the second.",
+  "study": {
+    "text": "Suter, Pachur and Hertwig (2016) asked 82 Basel students to choose between medicines with unpleasant side effects and between lotteries over money, matched in value. They then fitted each person's choices with cumulative prospect theory, which keeps probabilities but bends them, and with minimax, a rule that ignores probability and avoids the worst outcome. For money, 95 per cent were best fitted by prospect theory and none by minimax. For side effects, 31 per cent were best fitted by minimax, 29 per cent by prospect theory, and 40 per cent by neither. Bent weighting, the home of the certainty effect, described the money choices. A good share of the emotional choices looked like probability being dropped.",
+    "source": "suter-2016"
+  },
+  "confusion": "They are confused because both describe people reacting to probability in ways the textbook model does not allow, and both come out most sharply at the edges. A parent who pays heavily to bring a risk to zero could be showing either one. Sunstein's essay discusses both on the same page, and Rottenstreich and Hsee present emotion as an amplifier of the same curve that produces the certainty effect. The practical sign is what moves the response. If it jumps at certainty with dull money outcomes, that is the certainty effect. If it stays flat across a wide range of odds only when the outcome is vivid, that is probability neglect.",
+  "test": {
+    "q": "A lottery player says the odds of 1 in 45 million and 1 in 14 million make no difference to her, because she pictures the win either way. Which effect fits?",
+    "a": "Probability neglect. No outcome here is certain; a vivid hoped-for prize is crowding out a threefold difference in odds."
+  },
+  "faqs": [
+    {
+      "q": "Is wanting a risk reduced to zero the certainty effect or probability neglect?",
+      "a": "Mostly the certainty effect. Sunstein links the extra value people place on the last step to zero risk with the certainty effect in prospect theory. Probability neglect would add to it when the risk is frightening, by making the steps before zero matter little."
+    },
+    {
+      "q": "Does probability neglect apply to good outcomes as well as bad ones?",
+      "a": "Sunstein says it applies to hope as well as fear, and points to lotteries. Rottenstreich and Hsee's kiss study used a prize, though that study failed to replicate in Many Labs 2."
+    },
+    {
+      "q": "Is it irrational to ignore a tiny risk?",
+      "a": "Not always. Sunstein argues that for an individual with poor information, treating a tiny probability as zero can be sensible. He adds that regulators should do better, because a risk of 1 in 500,000 matters when 200 million people face it."
+    }
+  ],
+  "sources": [
+    {
+      "id": "kahneman-tversky-1979",
+      "text": "Kahneman, D., & Tversky, A. (1979). Prospect theory: An analysis of decision under risk. Econometrica, 47(2), 263-291. Read from the published abstract on the Casualty Actuarial Society's abstract page, which links the JSTOR record.",
+      "url": "https://casact.org/abstract/prospect-theory-analysis-decision-under-risk",
+      "supports": "People underweight outcomes that are merely probable in comparison with outcomes obtained with certainty; this certainty effect contributes to risk aversion in choices involving sure gains and risk seeking in choices involving sure losses; probabilities are replaced by decision weights.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "sunstein-2002",
+      "text": "Sunstein, C. R. (2002). Probability neglect: Emotions, worst cases, and law. The Yale Law Journal, 112(1), 61-107. Read from the journal's own PDF.",
+      "url": "https://yalelawjournal.org/pdf/458_4zynzbtr.pdf",
+      "supports": "Pages 75-76: links safe and unsafe thresholds to the certainty effect (people pay far more for the last increment that removes a risk), then turns from the general neglect of low-probability differences to the claim that with strong emotions large variations in probability matter little; applies to hope as well as fear, with lotteries as an example; for individuals, disregarding low-level risks is far from irrational, but a 1 in 500,000 risk deserves attention when faced by 200 million people.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "rottenstreich-hsee-2001",
+      "text": "Rottenstreich, Y., & Hsee, C. K. (2001). Money, kisses, and electric shocks: On the affective psychology of risk. Psychological Science, 12(3), 185-190. Read in full from the scanned reprint on a Caltech faculty page.",
+      "url": "http://www.its.caltech.edu/~squartz/files/rottenstreich.pdf",
+      "supports": "Proposes that weighting functions are more S-shaped for affect-rich than affect-poor outcomes, with larger jumps at impossibility and certainty and less sensitivity to intermediate probabilities; Experiment 1 (40 students) found cash preferred to a kiss under certainty and the kiss lottery preferred at 1%.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "suter-2016",
+      "text": "Suter, R. S., Pachur, T., & Hertwig, R. (2016). How affect shapes risky choice: Distorted probability weighting versus probability neglect. Journal of Behavioral Decision Making, 29(4), 437-449. Read in full from the Max Planck Society repository copy of the published article.",
+      "url": "https://pure.mpg.de/rest/items/item_2350314/component/file_2350905/content",
+      "supports": "82 University of Basel students; in affect-poor (monetary loss) problems 95% were best described by cumulative prospect theory and none by the minimax rule; in affect-rich (side effect) problems 31% by minimax, 29% by prospect theory and 40% unclassified; the gap persisted when numerical information was added.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "many-labs-2-2018",
+      "text": "Klein, R. A., Vianello, M., Hasselman, F., et al. (2018). Many Labs 2: Investigating variation in replicability across samples and settings. Advances in Methods and Practices in Psychological Science, 1(4), 443-490. Read from the accepted manuscript in the LSE repository.",
+      "url": "https://eprints.lse.ac.uk/91159/1/Kappes_Many-labs-2.pdf",
+      "supports": "Replication of Rottenstreich and Hsee (2001) Study 1 with 7,218 participants: 47% preferred the kiss when unlikely and 51% when certain, d = -0.08, 95% CI [-0.13, -0.03], against an original d = 0.74; one of three effects whose pooled estimate ran in the opposite direction at p < 0.05.",
+      "checked": "2026-12-08"
+    }
+  ],
+  "writtenAt": "2026-12-08",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

@@ -1,0 +1,50 @@
+{
+  "answer": "Affective forecasting research is about predicting feelings: people expect a future event to hit them harder and for longer than it does. Projection bias is about predicting tastes: people assume future wants will match present ones, so today's hunger, cold or mood leaks into choices for later. One is anchored on the event, the other on the current state.",
+  "difference": [
+    "The impact bias, the main finding of affective forecasting, says people overestimate the intensity and duration of their emotional reactions to events such as a breakup, a tenure decision or a dormitory assignment. Wilson and Gilbert give two causes. Focalism means forecasters picture the event and forget everything else that will fill their days. Immune neglect means they fail to foresee how quickly they will explain the event away and recover. Neither cause depends on how the forecaster feels while making the forecast.",
+    "Projection bias, as Loewenstein, O'Donoghue and Rabin define it, says people know which way their tastes will change but underestimate how far. Their model treats predicted utility as a weighted average of true future utility and utility in the current state. The current state is the whole engine. The model has no special interest in emotional events: it covers hunger, ownership of a mug, adaptation to illness, any taste that shifts. Because it is pinned to the present state, it can predict underestimation as well as overestimation, depending on which state the person is in now.",
+    "The two meet on adaptation. Loewenstein and colleagues cite Gilbert and colleagues' tenure forecasts as evidence that people underappreciate adaptation, which they file under projection bias. Wilson and Gilbert file the same kind of result under focalism and sense making. So the line falls at the cause and the scope: one names a pull from the present state on any prediction of tastes, the other names an overestimate of how much an event will matter. On this site projection bias is marked replicated, through field data on cars, cinema tickets and catalogue returns, though no field study has separated it from salience. Affective forecasting is marked mixed, because the size of the overestimate depends on how the later feelings question is worded."
+  ],
+  "case": "Read and van Leeuwen asked office workers to choose a snack, healthy or unhealthy, to be delivered a week later, either just after lunch or late in the afternoon. They chose either when hungry or when full. As reported by Loewenstein and colleagues, 78% of people hungry now and expecting hunger picked the unhealthy snack, against 42% of hungry people expecting to be full, 56% of full people expecting hunger and 26% of full people expecting to be full. Projection bias predicts this pattern: current hunger moved the choice for next week. An impact bias account has nothing to say here. There is no emotional event to overestimate, and the full people expecting hunger erred towards wanting too little, not too much.",
+  "study": {
+    "text": "Wilson and Gilbert (2005) draw the boundary themselves. They write that people occasionally underestimate future emotional reactions, for example when they are in a cold state imagining a hot one, citing satiated shoppers who underestimate how much they will want ice cream later and Loewenstein, O'Donoghue and Rabin's projection bias paper. They then define the impact bias as the more common error: overestimating the intensity and duration of reactions to future events even when people are not in a particularly hot or cold state at the time of the forecast.",
+    "source": "wilson-gilbert-2005"
+  },
+  "confusion": "They are confused because both describe a mistaken forecast of one's own future, both took shape in the late 1990s and early 2000s, and each literature cites the other's data. Tenure forecasts and predictions about illness appear in both. Projection bias is also often explained with emotional language, such as feeling hungry or feeling cold, which makes it sound like a forecast of feelings. The useful question is what the error is anchored on. If it tracks how the person feels at the moment of choosing, it is projection bias. If it is an overestimate of how much an event will matter, whatever the person's current state, it is the impact bias.",
+  "test": {
+    "q": "Priya does her weekly food shop straight after a large Sunday lunch, buys little, and by Wednesday evening the fridge is empty. Which bias fits best?",
+    "a": "Projection bias. Her full stomach at the time of choosing set her estimate of next week's appetite, and no emotional event was involved."
+  },
+  "faqs": [
+    {
+      "q": "Do people always overestimate how they will feel?",
+      "a": "No. Wilson and Gilbert say overestimating intensity and duration is the more common pattern, but people sometimes underestimate future reactions, especially when they are in a calm or satisfied state and trying to imagine craving or distress. That second pattern is the one projection bias describes."
+    },
+    {
+      "q": "Can these errors be corrected?",
+      "a": "Different fixes target each one. Wilson and Gilbert report that asking football fans to think about the other events in their coming week tempered their predictions, which addresses focalism. Loewenstein and colleagues report work by Ubel and co-authors in which prompting people to think about adaptation brought predictions of patients' quality of life closer to patients' own reports, while defocusing interventions moved them further away."
+    },
+    {
+      "q": "Is the hot-cold empathy gap the same as projection bias?",
+      "a": "They are close relatives. The empathy gap concerns visceral states such as hunger, pain and craving. Projection bias is the broader model, covering any change in tastes, including slow adaptation. Wilson and Gilbert treat hot and cold state errors as separate from the impact bias."
+    }
+  ],
+  "sources": [
+    {
+      "id": "loewenstein-2003",
+      "text": "Loewenstein, G., O'Donoghue, T., & Rabin, M. (2003). Projection bias in predicting future utility. The Quarterly Journal of Economics, 118(4), 1209-1248. Read in full from the author copy hosted at Carnegie Mellon.",
+      "url": "https://www.cmu.edu/dietrich/sds/docs/loewenstein/projectionbias.pdf",
+      "supports": "Defines projection bias as people exaggerating how far future tastes will resemble current tastes while understanding the direction of change; models simple projection bias with a weight between 0 and 1 on current-state utility; cites Gilbert et al. (1998) tenure forecasts as evidence of underappreciated adaptation; reports Read and van Leeuwen's snack choices (78%, 42%, 56%, 26%) in Table I; reports that Ubel, Loewenstein and Jepson (2003) brought predictions closer to patients' reports by prompting thought about adaptation, while defocusing interventions decreased estimates of patients' quality of life.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "wilson-gilbert-2005",
+      "text": "Wilson, T. D., & Gilbert, D. T. (2005). Affective forecasting: Knowing what to want. Current Directions in Psychological Science, 14(3), 131-134. Read in full from a copy hosted by a UCLA laboratory.",
+      "url": "https://sites.lifesci.ucla.edu/psych-sanlab/wp-content/uploads/sites/31/2016/03/Wilson-Gilbert-2005-CDPsychSci.pdf",
+      "supports": "Defines the impact bias as overestimating the intensity and duration of emotional reactions to future events, even when people are not in a particularly hot or cold state; says people occasionally underestimate reactions when in a cold state imagining a hot one, citing satiated shoppers and Loewenstein, O'Donoghue and Rabin (2003); names focalism and failure to anticipate sense making as causes; reports that thinking about other future events tempered football fans' predictions.",
+      "checked": "2026-12-08"
+    }
+  ],
+  "writtenAt": "2026-12-08",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

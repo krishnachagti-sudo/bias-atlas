@@ -1,0 +1,72 @@
+{
+  "answer": "Confirmation bias is a general tendency to seek and weigh evidence in favour of a belief you already hold. The frequency illusion is a narrower claim: after you first notice something, you think it is suddenly common. The first is well tested. The second is a named observation, and its own coiner explained it partly by the first.",
+  "difference": [
+    "Confirmation bias starts with a hypothesis. Nickerson's 1998 review defines it as seeking or interpreting evidence in ways that are partial to existing beliefs, expectations or a hypothesis in hand. It covers many guises: asking only questions that could confirm, giving more weight to agreeable evidence, and seeing patterns one expects to see. Hart and colleagues pooled studies of information choice in 2009 and found a moderate preference for congenial over uncongenial material, d = 0.36. That preference shrank or reversed under some conditions, for example when the challenging material was useful for a current goal.",
+    "The frequency illusion starts with a first encounter. Arnold Zwicky named it on Language Log in August 2005: once you have noticed a phenomenon, you think it happens a whole lot, even all the time. His target was beliefs about language, such as the idea that some young people say quotative 'all' constantly. It is a claim about a frequency estimate after a change in attention, not about defending a view you care about.",
+    "The line between them is one of scope and order. Zwicky's 2006 abstract says the frequency illusion results from two processes: selective attention, which picks out what is salient, and confirmation bias, which looks for support and disregards counterevidence. So on his own account the frequency illusion is not a rival to confirmation bias. It is a case in which noticing comes first, a belief that the thing is common follows, and confirmation bias then helps keep that belief going.",
+    "The evidence is not level. Our confirmation bias entry is marked replicated on the strength of the 2009 meta-analysis. Our frequency illusion entry is marked none-located. No study was found that measured a person's estimate of how common something is against its real rate, before and after first noticing it. The frequency illusion should be read as a plausible description with a proposed mechanism, not as a measured effect."
+  ],
+  "case": "Zwicky's own example shows how the two come apart. In his 2005 post he described student researchers whose friends said they heard quotative 'all', as in 'she was all, \"no way\"', all the time. When they recorded and transcribed long conversations, the form turned out to be rare. Rickford, Wasow, Zwicky and Buchstaller later reported 23 tokens of quotative 'all' among 544 quotatives in a 2005 Stanford corpus, 4.2%. The frequency illusion explains the gap as a side effect of noticing a new and salient form. Confirmation bias adds something only if the listeners already held a view, for instance that young people speak carelessly, and then attended to the cases that fitted it.",
+  "study": {
+    "text": "No study tests the two against each other. The closest separating source is Zwicky's 2006 abstract 'Why are we so illuded?', which defines the frequency illusion and states that it results from selective attention and confirmation bias. That places confirmation bias as one ingredient of the illusion, with salience as the other. The abstract reports no measurements; it is a proposed explanation, not a finding.",
+    "source": "zwicky-2006"
+  },
+  "confusion": "Both describe a mind that finds what it is primed to find, and the frequency illusion was explained partly through confirmation bias from the start, by Zwicky himself. The step that gets lost is where the prior belief comes from. In confirmation bias it is already there: a theory, a hope or a suspicion. In the frequency illusion it is produced by the first noticing itself. Nickerson draws a similar line for illusory correlations. One explanation is that distinctive behaviour is more salient and easier to remember. Another is that once a person believes a group behaves a certain way, they seek and find evidence for it. The first is a story about attention. The second is confirmation bias.",
+  "test": {
+    "q": "Sam has never thought about hearing aids. A week after his father gets one, he starts spotting them on strangers and decides more people must be wearing them this year. He has no theory about why. Which label fits better?",
+    "a": "The frequency illusion. The sense that hearing aids are common follows a change in what he notices, and he held no prior belief for confirmation bias to defend."
+  },
+  "faqs": [
+    {
+      "q": "Is the frequency illusion the same as the Baader-Meinhof phenomenon?",
+      "a": "They name the same experience. Baader-Meinhof is the popular name. Frequency illusion is the term Zwicky coined on Language Log in 2005, in a post about claims that 'between you and I' is a recent error."
+    },
+    {
+      "q": "How is the frequency illusion different from the recency illusion?",
+      "a": "Zwicky paired them. The recency illusion is believing that something you noticed only recently is itself recent. The frequency illusion is believing it is common. Rickford and colleagues used the recency illusion to describe claims that intensifier 'all' is new, when it dates back to Old English."
+    },
+    {
+      "q": "Does confirmation bias always lead to error?",
+      "a": "Not always. Hart and colleagues found that the preference for agreeable information grew or shrank with motives. It was weaker when the agreeable material was low in quality, and it reversed when the challenging material was relevant to accomplishing a current goal."
+    }
+  ],
+  "sources": [
+    {
+      "id": "zwicky-2005",
+      "text": "Zwicky, A. (2005). Just between Dr. Language and I. Language Log, 7 August 2005. A blog post, not a peer-reviewed venue.",
+      "url": "https://languagelog.ldc.upenn.edu/myl/languagelog/archives/002386.html",
+      "supports": "Defines the Recency Illusion as the belief that things you have noticed only recently are in fact recent; names the Frequency Illusion as another selective attention effect: once you've noticed a phenomenon, you think it happens a whole lot, even all the time; describes student researchers whose friends reported quotative 'all' all the time but whose transcribed conversations showed it was infrequent.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "zwicky-2006",
+      "text": "Zwicky, A. M. (2006). Why are we so illuded? Abstract dated September 2006, Stanford University (LSA07illude.abst.pdf). Read in full.",
+      "url": "https://web.stanford.edu/~zwicky/LSA07illude.abst.pdf",
+      "supports": "Frequency Illusion: once you notice a phenomenon, you believe it happens a whole lot (example: quotative 'all'); it is a result of selective attention (noticing things that are salient) and confirmation bias (looking for things that support our hypotheses, disregarding potential counterevidence); Recency Illusion: if you have noticed something only recently, you believe it originated recently.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "nickerson-1998",
+      "text": "Nickerson, R. S. (1998). Confirmation bias: A ubiquitous phenomenon in many guises. Review of General Psychology, 2(2), 175-220. Full text read from the copy hosted at UC San Diego.",
+      "url": "https://pages.ucsd.edu/~mckenzie/nickersonConfirmationBias.pdf",
+      "supports": "Confirmation bias connotes the seeking or interpreting of evidence in ways that are partial to existing beliefs, expectations, or a hypothesis in hand; section 'Seeing what one is looking for'; for illusory correlations, one explanation is that unusual behaviour by distinctive groups is more salient and easily remembered, another is that once convinced a group behaves a certain way a person is more likely to seek and find supporting evidence.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "hart-2009",
+      "text": "Hart, W., Albarracín, D., Eagly, A. H., Brechan, I., Lindberg, M. J., & Merrill, L. (2009). Feeling validated versus being correct: A meta-analysis of selective exposure to information. Psychological Bulletin, 135(4), 555-588. Read as its abstract at Europe PMC (PMID 19586162).",
+      "url": "https://doi.org/10.1037/a0015701",
+      "supports": "Moderate preference for congenial over uncongenial information (d = 0.36); the congeniality bias was weaker when available information was low in quality, among other moderators; an uncongeniality bias emerged when uncongenial information was relevant to accomplishing a current goal.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "rickford-2007",
+      "text": "Rickford, J. R., Wasow, T., Zwicky, A., & Buchstaller, I. (2007). Intensive and quotative all: Something old, something new. American Speech, 82(1), 3-31. Read in full from the copy on Thomas Wasow's Stanford page.",
+      "url": "https://web.stanford.edu/~wasow/AmSp.pdf",
+      "supports": "Only 23, or 4.2%, of the 544 quotatives in the 2005 corpus were 'all'; intensifier 'all' has been in use since Old English, and a claim that it is new is attributed to what Zwicky dubbed the recency illusion.",
+      "checked": "2026-12-08"
+    }
+  ],
+  "writtenAt": "2026-12-08",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

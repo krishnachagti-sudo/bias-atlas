@@ -1,0 +1,64 @@
+{
+  "answer": "The historian's fallacy is about a person: crediting someone in the past with knowledge that only the later observer has. The historical fallacy is about an explanation: describing a process in terms that are true only of its finished result. The first misplaces what was known. The second misplaces what existed. The names are close, but the errors are different.",
+  "difference": [
+    "David Hackett Fischer named the historian's fallacy in 1970. He built it by transposing William James's psychologists' fallacy onto historical experience. The error is to assume that a person living through an event knew it, at the time, as fully as a historian knows it with hindsight. Fischer's commonest form is forgetting that the people being written about did not know what was coming next. The fault lies in the knowledge attributed to a mind.",
+    "John Dewey's historical fallacy comes from an 1896 paper on the reflex arc, a piece of psychological theory rather than history. Dewey's charge is that considerations which hold only for a completed process get read into the process that produced it. His target was the habit of splitting a coordinated act into a stimulus and a response, labels he said describe an organisation already reached. Nobody's foreknowledge is at stake. The fault lies in how an account of a process is built.",
+    "So the line falls between a claim about what someone knew and a claim about what was present. A writer can commit Fischer's error without describing any process, as in a letter dated 1337 that announces the start of the Hundred Years' War. A writer can commit Dewey's error without mentioning any person's state of mind, by describing how a skill develops in the terms of the finished skill. Neither has been measured. Both entries on this site record no replication located, and nothing here should be read as evidence that either error occurs at a known rate."
+  ],
+  "case": "Hypothetical: a company history says that in its first year the founders \"launched a photo app as the first step towards the messaging service it became\". It also says the product's tidy three-part design \"was the method the team used to work out what to build\". Fischer's charge applies to the first sentence, which credits the founders with knowing where the app would end up. Dewey's charge applies to the second, which takes a feature of the finished product and presents it as the process that made it. An editor who rewrites the first sentence to say the founders had no idea what came next has fixed the historian's fallacy. The second sentence still commits the historical fallacy.",
+  "study": {
+    "text": "No study tests either fallacy, so the separation comes from the two defining texts. Fischer (1970, pp. 209-10) defines his error as assuming that a person who has a historical experience knows it, when he has it, to be all that a historian would know it to be, and says it is suggested by James's psychologists' fallacy. Dewey (1896) defines his as reading a set of considerations that hold only because of a completed process into the content of the process. His test is that if the outcome had already existed, the process would not have been needed. One text is about a knower and the other is about a description of a process.",
+    "source": "fischer-1970"
+  },
+  "confusion": "The names are almost identical and both use history as shorthand for looking back. James also sits near both. Fischer cites James's psychologists' fallacy directly. Dewey, in a paper that takes its main example from James, writes \"the psychological or historical fallacy\" as if the two names were one, without citing anyone for either. A further trap sits inside Fischer's own book. His fallacy of presentism, defined much earlier, is the error in which the antecedent in a narrative is interpreted in terms of the consequent. That is closer to Dewey's complaint than the historian's fallacy is, so a reader who meets presentism and the historian's fallacy in the same book can easily merge both into Dewey's term.",
+  "test": {
+    "q": "A biography says a nineteenth-century general \"marched north knowing the campaign would end the war\". Which fallacy is the better fit?",
+    "a": "The historian's fallacy. The sentence credits the general with the knowledge of how things turned out, which only the biographer has; it does not describe a process in terms of its result."
+  },
+  "faqs": [
+    {
+      "q": "Did William James coin either term?",
+      "a": "No. James named the psychologist's fallacy in 1890: the psychologist confusing his own standpoint with that of the mental state he reports on. Fischer says his fallacy is suggested by it. Dewey's 1896 paper cites James only for the example of the child and the candle, not for the fallacy."
+    },
+    {
+      "q": "Is Dewey's historical fallacy the same as Fischer's fallacy of presentism?",
+      "a": "They are close relatives, not the same. Fischer's presentism is about a historical narrative, where an earlier event is defined by what followed it. Dewey's fallacy is about any process, including a reflex or the learning of a skill, and his examples come from psychology."
+    },
+    {
+      "q": "Which term fits the complaint that someone should have seen a disaster coming?",
+      "a": "The historian's fallacy, because the complaint is about what the person could have known. Fischer's own example is Pearl Harbor, where the warning signals that look clear now were mixed at the time with many pointing the other way."
+    }
+  ],
+  "sources": [
+    {
+      "id": "fischer-1970",
+      "text": "Fischer, D. H. (1970). Historians' Fallacies: Toward a Logic of Historical Thought. New York: Harper & Row. Read as the Internet Archive scan text, pages 135 and 209 to 213.",
+      "url": "https://archive.org/details/HistoriansFallaciesTowardALogicOfHistoricalThought",
+      "supports": "The historian's fallacy is suggested by James's psychologists' fallacy and is the error of assuming that a man who has a given historical experience knows it, when he has it, to be all that a historian would know it to be; its common form is forgetting that subjects did not know what was coming next; the 1337 Hundred Years' War letter; the Pearl Harbor signals mixed with contradictory ones; presentism defined as a complex anachronism in which the antecedent in a narrative series is interpreted in terms of the consequent.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "dewey-1896",
+      "text": "Dewey, J. (1896). The reflex arc concept in psychology. Psychological Review, 3(4), 357-370. Read in full in Christopher Green's Classics in the History of Psychology transcription.",
+      "url": "https://psychclassics.yorku.ca/Dewey/reflex.htm",
+      "supports": "Names \"the psychological or historical fallacy\": a set of considerations which hold good only because of a completed process is read into the content of the process; if the outcome had already been in existence there would have been no necessity for the process; the context is the division of a coordination into stimulus and response; James is cited only for the child-candle example.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "james-1890",
+      "text": "James, W. (1890). The Principles of Psychology, volume I, chapter VII, pages 196 to 197. Read in Christopher Green's Classics in the History of Psychology transcription.",
+      "url": "https://psychclassics.yorku.ca/James/Principles/prin7.htm",
+      "supports": "The psychologist's fallacy par excellence is the confusion of the psychologist's own standpoint with that of the mental fact about which he is making his report.",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "apa-historical-fallacy",
+      "text": "APA Dictionary of Psychology, entry \"historical fallacy\", updated 19 April 2018. Read in full.",
+      "url": "https://dictionary.apa.org/historical-fallacy",
+      "supports": "Defines the historical fallacy as reading into a process, as a cause or essential element, what only comes about as the result of the process, and attributes the term to Dewey's 1896 reflex arc paper.",
+      "checked": "2026-12-08"
+    }
+  ],
+  "writtenAt": "2026-12-08",
+  "author": "Krishna Chagti, The Bias Atlas"
+}
