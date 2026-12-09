@@ -1,0 +1,58 @@
+{
+  "answer": "Hindsight bias is a measured shift in a person's own judgement: once you know how something ended, that ending seems to have been likelier all along, and your earlier view cannot be recovered. The historian's fallacy is a charge against a piece of writing that credits people in the past with knowledge only the writer has.",
+  "difference": [
+    "Hindsight bias is a claim about minds, tested in the laboratory. Fischhoff gave students short accounts of real events, each with four possible endings. Telling a group which ending had happened raised the probability they gave it and changed which facts in the passage they thought mattered. Asked to answer as if they had not been told, they still could not undo the shift. The effect has a measure, a size and, on this site's reading, a close replication that found it smaller than the original but clearly present.",
+    "The historian's fallacy is a claim about arguments. David Hackett Fischer named it in 1970, in a book on the logic of historical writing, and modelled it on William James's psychologists' fallacy. It is the error of assuming that someone living through an event understood it as a historian with hindsight understands it. Its common form, Fischer wrote, is forgetting that the people being written about did not know what was coming next. He supported it with specimens from published histories, not with data, and no study has measured how often historians commit it.",
+    "The line falls between a judgement and an attribution. Hindsight bias concerns what the judge now believes was likely. The historian's fallacy concerns what the writer says other people knew or should have seen. The bias is one obvious route to the fallacy, but not the only one. One of Fischer's specimens is a history of Roman Egypt that, in a reviewer's words, credited ordinary people with an awareness of their own culture that only a modern curator has. No outcome is involved there, only a scholar's knowledge projected backwards. The fallacy can also flatter: Fischer notes accounts that praise founders for a clarity about the future that only later readers possess.",
+    "On evidence, hindsight bias is the better supported of the two because it is the only one that has been tested. The historian's fallacy is a useful diagnostic label for criticising a text. It should not be quoted as if it carried an effect size of its own."
+  ],
+  "case": "Pearl Harbor is the documented case both literatures use. Before the attack on 7 December 1941 there were warnings that look plain today. Roberta Wohlstetter argued that they arrived mixed with contradictory and irrelevant signals. Hindsight bias predicts something about any reader of that record: knowing the attack came, they will rate it as more foreseeable and judge the true warnings as more relevant than they seemed at the time. The historian's fallacy is a charge that applies only if an account then writes as though commanders could see the signals as the historian sees them. A historian can feel the first and still avoid the second, by doing what Wohlstetter did and reconstructing the noise as well as the signals.",
+  "study": {
+    "text": "Fischhoff (1975), Experiment 3, is the nearest thing to a laboratory version of the historian's fallacy. He asked 94 statistics students at the University of the Negev to guess how other students, who had not been told the outcome, had rated each possible ending. Those given an outcome attributed a higher probability to it in 14 of 16 cases, a mean gap of 8.7 points. They also expected the uninformed students to have seen the same facts as relevant that the outcome had made relevant to them. Fischhoff wrote that how well people reconstruct the perceptions others had before an event is a crucial question for historians. The study still measures students guessing about students, not historians writing books.",
+    "source": "fischhoff-1975"
+  },
+  "confusion": "Both terms describe the past seen from after the fact, and they share sources. Fischhoff's paper quotes historians, including R. H. Tawney and Wohlstetter, as having noticed the effect he set out to measure, and Fischer's chapter uses the same Pearl Harbor material. Popular lists then treat the two names as synonyms. A third term adds to the muddle. Mukharji and Zeckhauser propose explanation bias, which they separate from hindsight bias: the first is inflated confidence in one explanation of a past outcome, the second is inflated confidence that one had foreseen it. Keeping the three apart is easier if you ask what is being judged: your own past forecast, a causal story, or what someone else knew at the time.",
+  "test": {
+    "q": "A biography of a 1920s banker says he must have seen the 1929 crash coming, because the warning signs are plain in his letters. What names the problem with the biography?",
+    "a": "The historian's fallacy. The book credits its subject with the writer's knowledge of the outcome; hindsight bias would name the writer's own inflated sense that the crash was predictable."
+  },
+  "faqs": [
+    {
+      "q": "Is the historian's fallacy the same as presentism?",
+      "a": "Not in Fischer's book. He defines presentism in a separate chapter as interpreting an earlier event in a narrative in terms of what it led to. The historian's fallacy sits in his chapter on motivation and is about what historical actors are assumed to have known."
+    },
+    {
+      "q": "Can you avoid hindsight bias by deciding to ignore the outcome?",
+      "a": "Mostly not. In Fischhoff's Experiment 2, students told to answer as if they did not know the outcome still showed a gap of 9.2 points, close to the 10.8 points of those not asked to ignore it. Fischer also warned against the opposite move: telling readers no more than the subject knew, which he called a counterfallacy."
+    },
+    {
+      "q": "Who coined the term historian's fallacy?",
+      "a": "David Hackett Fischer, in Historians' Fallacies (1970). He says the idea is suggested by William James's psychologists' fallacy, from The Principles of Psychology."
+    }
+  ],
+  "sources": [
+    {
+      "id": "fischhoff-1975",
+      "text": "Fischhoff, B. (1975). Hindsight is not equal to foresight: The effect of outcome knowledge on judgment under uncertainty. Journal of Experimental Psychology: Human Perception and Performance, 1(3), 288-299. Read in full as the PDF hosted at MIT.",
+      "url": "https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Behavioral_Decision_Theory/Fischhoff_1975_Hindsight_is_not_equal_to_foresight.pdf",
+      "supports": "Outcome knowledge raised the postdicted likelihood of reported outcomes and changed perceived relevance of data; Experiment 2 After (ignore) gap of 9.2% against 10.8% in Experiment 1; Experiment 3 with 94 University of the Negev statistics students guessing outcome-ignorant others' judgements, higher probabilities for 14 of 16 reported outcomes, mean gap 8.7%, and outcome-dependent relevance judgements attributed to others; states that reconstructing others' pre-outcome perceptions is a crucial question for historians; quotes Tawney and Wohlstetter (1962) on historians and after-the-event sorting of signals.",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "fischer-1970",
+      "text": "Fischer, D. H. (1970). Historians' Fallacies: Toward a Logic of Historical Thought. New York: Harper & Row. Pages 209 to 213 and the presentism definition at page 135 read in the Internet Archive full-text scan.",
+      "url": "https://archive.org/details/HistoriansFallaciesTowardALogicOfHistoricalThought",
+      "supports": "Defines the historian's fallacy on James's model as assuming a man who has a historical experience knows it to be all a historian would know it to be; names forgetting that subjects did not know what was coming next as a common form; uses Pearl Harbor and Wohlstetter's account of signals mixed with contradictory ones; quotes a review faulting a book on Roman Egypt for crediting people with a curator's awareness of their culture; notes historians who credit the Founders with retrospective clarity; calls the fog-of-war technique a counterfallacy; defines presentism separately as interpreting the antecedent in terms of the consequent.",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "mukharji-zeckhauser-2019",
+      "text": "Mukharji, A., & Zeckhauser, R. (2019). Bound to happen: Explanation bias in historical analysis. Journal of Applied History, 1(1-2), 5-27. Read in full as Harvard Kennedy School working paper RWP19-032.",
+      "url": "https://appext.hks.harvard.edu/publications/getFile.aspx?Id=3844",
+      "supports": "Distinguishes hindsight bias, an inflated confidence that one had foreseen a past outcome, from explanation bias, an inflated confidence in a particular explanation for a past outcome after the fact.",
+      "checked": "2026-12-09"
+    }
+  ],
+  "writtenAt": "2026-12-09",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

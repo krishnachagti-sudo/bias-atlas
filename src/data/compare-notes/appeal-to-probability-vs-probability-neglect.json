@@ -1,0 +1,79 @@
+{
+  "answer": "The appeal to probability treats a likely claim as certain, so the less likely possibility drops out of the next step of reasoning. Probability neglect is the reverse problem in a way: when an outcome stirs strong feeling, people barely track how likely it is, so a 1% chance and a 99% chance get similar weight.",
+  "difference": [
+    "The appeal to probability is a label from informal logic for an argument that moves from probably P to P. There is no founding paper under that name. The nearest experimental work is on belief digitization. Johnson, Merchant and Keil found across eight studies that people agreed a less plausible hypothesis had some chance of being true, then ignored it when making predictions. The error is about inference: an uncertain premise is used as if it were settled.",
+    "Probability neglect is a claim about valuation. Sunstein describes people focusing on how good or bad an outcome would be and paying too little attention to how likely it is, most of all when the outcome is vivid or frightening. Rottenstreich and Hsee proposed that affect-rich outcomes make people sensitive to whether something is possible or certain, but much less sensitive to the steps between.",
+    "So the line falls at what happens to a small probability. Under the appeal to probability, a 20% alternative is rounded down to nothing. Under probability neglect, a 1% chance of a dreadful outcome is not rounded down at all: it gets far more weight than its size warrants. One error makes the unlikely vanish. The other makes it loom. They can even pull against each other, as the study below shows.",
+    "Both are recorded here as mixed. The digitization pattern turns up in an independent laboratory but only in about a third of participants, and it fades when the downstream probabilities are spelt out as numbers. For probability neglect, the original kiss study came out reversed in a large replication, while later work on affect-rich risky choice still finds lower sensitivity to probability."
+  ],
+  "case": "Hypothetical: a doctor tells a patient that her persistent headache is most likely tension, with a small chance of something serious. The appeal to probability predicts that when she plans her week she reasons only from tension: no follow-up, no change of plans, as though the serious option had been ruled out. Probability neglect predicts the opposite if the serious option is frightening: she fixes on it, and would pay nearly as much to rule it out whether the doctor had said one in a hundred or one in ten. Which happens depends on whether the unlikely option carries emotional weight.",
+  "study": {
+    "text": "Zhu and Murphy (2013) put the two side by side. Participants read stories where an item most likely belonged to one category but might belong to another. In one, a doctor says Brian most likely has a throat infection but might have a cold, or in another version, throat cancer. When the alternative was neutral, people predicted from the likely category alone, the pattern behind the appeal to probability. When the alternative was dangerous, they took it into account, rating surgery as more likely. In a second experiment, where the dangerous category was the likely one, some people denied that it was the most likely, an avoidance effect.",
+    "source": "zhu-murphy-2013"
+  },
+  "confusion": "Both names contain the word probability and both describe people mishandling it, so they sound like the same complaint. They also share a cause in some accounts: people find it hard to hold several weighted possibilities in mind at once. Johnson and colleagues suggest digitization happens because simulating outcomes in hypothetical worlds is costly, and Sunstein argues that strong emotion crowds out attention to likelihood. The labels come from different fields too, which keeps them apart in the literature but not in readers' minds. The appeal to probability belongs to lists of fallacies. Probability neglect belongs to law and decision research.",
+  "test": {
+    "q": "A parent reads that a playground has a one in a million injury rate and a one in a hundred thousand rate for another, and says both are too dangerous to visit, by the same amount. Which is it?",
+    "a": "Probability neglect. The feared outcome drives the response and a tenfold difference in likelihood barely registers. Nothing likely is being treated as certain."
+  },
+  "faqs": [
+    {
+      "q": "Is the appeal to probability a recognised fallacy?",
+      "a": "It appears in popular fallacy lists, but not under that name in the Stanford Encyclopedia of Philosophy or the Internet Encyclopedia of Philosophy entries on fallacies. The behaviour it names has been studied as belief digitization and single-category induction."
+    },
+    {
+      "q": "Who coined the term probability neglect?",
+      "a": "Cass Sunstein used it in a 2002 Yale Law Journal article, drawing on Rottenstreich and Hsee's experiments and his own study of willingness to pay to reduce arsenic in drinking water."
+    },
+    {
+      "q": "How can you reduce the appeal to probability in your own reasoning?",
+      "a": "Ask what follows if the less likely option is true, and put a number on it. Johnson and colleagues found that giving people explicit probabilities for what each hypothesis predicts restored attention to the less likely one, while giving probabilities for the hypotheses themselves did not."
+    }
+  ],
+  "sources": [
+    {
+      "id": "johnson-2020",
+      "text": "Johnson, S. G. B., Merchant, T., & Keil, F. C. (2020). Belief digitization: Do we treat uncertainty as probabilities or as bits? Journal of Experimental Psychology: General, 149(8), 1417-1434. Read from the accepted manuscript at UCL Discovery.",
+      "url": "https://discovery.ucl.ac.uk/10108033/1/Belief%20Digitization%20Final.pdf",
+      "supports": "Across 8 studies people acknowledged the less plausible hypothesis had positive probability but ignored it when making predictions; digitization proposed to avoid bottlenecks in simulating outcomes in hypothetical worlds; pooled analysis found explicit predictive probabilities restored attention to the less likely hypothesis (z = 4.82) while explicit hypothesis probabilities did not (z = 0.49); cites Zhu and Murphy (2013) on more multiple-category use when one category is dangerous.",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "sunstein-2002",
+      "text": "Sunstein, C. R. (2002). Probability neglect: Emotions, worst cases, and law. The Yale Law Journal, 112(1), 61-107. Read from the journal's PDF.",
+      "url": "https://yalelawjournal.org/pdf/458_4zynzbtr.pdf",
+      "supports": "Defines probability neglect as focusing on the desirability of an outcome and paying too little attention to its probability, larger under strong emotion or worst-case focus; reports Rottenstreich and Hsee's shock figures ($7 versus $10 against $1 versus $18); describes an arsenic willingness-to-pay experiment with 83 law students.",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "rottenstreich-hsee-2001",
+      "text": "Rottenstreich, Y., & Hsee, C. K. (2001). Money, kisses, and electric shocks: On the affective psychology of risk. Psychological Science, 12(3), 185-190. Read from the reprint hosted at Caltech.",
+      "url": "http://www.its.caltech.edu/~squartz/files/rottenstreich.pdf",
+      "supports": "Proposes that affect-rich outcomes yield weighting functions more sensitive to departures from impossibility and certainty and less sensitive to intermediate probabilities; Experiment 3 median payments to avoid a 1% or 99% chance were $7 and $10 for a shock against $1 and $18 for a $20 penalty.",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "zhu-murphy-2013",
+      "text": "Zhu, J., & Murphy, G. L. (2013). Influence of emotionally charged information on category-based induction. PLoS ONE, 8(1), e54286.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3553127",
+      "supports": "People often use only the most likely category for inductions; in Experiment 1 they used multiple categories when the less likely category was dangerous but not when all were neutral (throat infection versus cold or throat cancer story); in Experiment 2, with the dangerous category most likely, they used multiple categories but some denied the dangerous category was most likely.",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "hansen-sep",
+      "text": "Hansen, H. Fallacies. Stanford Encyclopedia of Philosophy (Summer 2024 onward edition). Page searched in full.",
+      "url": "https://plato.stanford.edu/entries/fallacies/",
+      "supports": "The entry contains no occurrence of the phrase appeal to probability.",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "dowden-iep",
+      "text": "Dowden, B. Fallacies. Internet Encyclopedia of Philosophy. Page searched in full.",
+      "url": "https://iep.utm.edu/fallacy/",
+      "supports": "The alphabetical list of fallacies has many appeal to headings but no appeal to probability.",
+      "checked": "2026-12-09"
+    }
+  ],
+  "writtenAt": "2026-12-09",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

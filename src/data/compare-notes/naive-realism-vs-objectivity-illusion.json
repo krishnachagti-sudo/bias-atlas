@@ -1,0 +1,51 @@
+{
+  "answer": "Naive realism is a broad framework: people feel they see the world as it is, expect reasonable others to agree, and blame disagreement on something wrong with the dissenter. The objectivity illusion is one measured piece of it: partisans credit their own side's views to facts and the other side's to bias. It is naive realism's third step, scored.",
+  "difference": [
+    "Naive realism describes a stance, not a single result. Pronin, Gilovich and Ross set out its core as the conviction that one perceives objects and events as they are. Two further convictions follow from it. Other reasonable people with the same information should see things the same way. Those who do not must be uninformed, biased or under some personal influence. Much follows from that stance, from seeing neutral news as hostile to overestimating how far apart two sides are.",
+    "The objectivity illusion takes the third conviction and turns it into a scale. Schwalbe, Cohen and Ross named it in 2020 as the belief that the views of one's own side are objective while the views of the opposing side come from bias. Participants rate how far each side's supporters were moved by sound considerations, such as knowledge of facts, and by distorting ones, such as misinformation. The illusion is the gap between those ratings for allies and for adversaries.",
+    "So the line falls between a framework and one of its measured predictions. Naive realism also predicts things the objectivity illusion does not test: that partisans read the same coverage as slanted against them, and that they overstate how extreme the other side is. The objectivity illusion adds two things of its own. It is about groups rather than single opponents, and it is scored on why people believe what they believe rather than on what they are like.",
+    "Both entries are marked replicated, but on different grounds. The naive realism entry rests on its predictions, such as preregistered hostile media studies, because the framework itself is not tested directly. The objectivity illusion rests on a newer and narrower base. Its measure predicted a fresh partisan bias in a later preregistered sample, but neither 2016 study has been repeated directly. The framework has more independent support; the named measure is more precise."
+  ],
+  "case": "Hypothetical: two neighbours watch the same televised debate on a local housing plan. One supports the plan and one opposes it. Naive realism predicts several things at once. Each will think the moderator leaned towards the other side, each will expect fair-minded viewers to agree with them, and each will guess that the other neighbour's camp is more extreme than it is. The objectivity illusion predicts one specific thing: asked why each camp holds its view, each neighbour will rate their own camp as moved by facts and the other camp as moved by misinformation and self-interest. If they agreed the moderator was fair, naive realism would have missed a prediction while the objectivity illusion could still show up in full.",
+  "study": {
+    "text": "Schwalbe, Cohen and Ross (2020) drew the boundary themselves. They name naive realism as their starting point, then describe their contribution as a version of us-and-them thinking that concerns not the traits partisans see in each other but the reasons they give for why each side believes what it does. In a three-stage study around the 2016 United States presidential debates, supporters of both candidates rated their allies as more swayed by normative considerations and less by bias than their adversaries. The size of that gap at the outset predicted later bias in judging debate performance and a strengthening of partisanship over time.",
+    "source": "schwalbe-2020"
+  },
+  "confusion": "The two come from the same research group and the same line of work, so the newer name is often read as a synonym for the older one. Schwalbe and colleagues cite naive realism as their foundation, and both rest on the same claim that perception is never an unmediated copy of reality. The word illusion adds to the mix-up, because it suggests that one side must be wrong. The 2020 authors say explicitly that they use the term not because the raters' assessments are necessarily wrong, or equally wrong, but because no one's beliefs are free of the lenses they bring. Naive realism makes the same point about everyone, which is why the two sound identical.",
+  "test": {
+    "q": "Fans of two football clubs watch the same replay of a disputed penalty. Each group is sure the referee favoured the other club. No one is asked why the other fans think as they do. Which idea does this show?",
+    "a": "Naive realism. Each side treats its reading of the same event as the plain truth, but nothing here measures the attributions about why the other side believes what it does, which the objectivity illusion scores."
+  },
+  "faqs": [
+    {
+      "q": "Who coined naive realism in psychology?",
+      "a": "The term was set out for social psychology by Lee Ross and Andrew Ward in chapters from 1995 and 1996, and Robinson, Keltner, Ward and Ross used it in the title of a 1995 article on intergroup conflict. Pronin, Gilovich and Ross cite the Ross and Ward chapters as its source."
+    },
+    {
+      "q": "What is false polarisation?",
+      "a": "Pronin, Gilovich and Ross describe it as perceiving a greater gap between opponents than actually exists. They trace it to naive realism: if the other side's views come from bias rather than the facts, those views are assumed to be more one-sided than one's own."
+    },
+    {
+      "q": "Does the objectivity illusion mean both sides are equally wrong?",
+      "a": "No. Schwalbe and colleagues note that in many disagreements one party's views are better supported by facts and argument. The illusion is the belief that one's own side alone is free of bias."
+    }
+  ],
+  "sources": [
+    {
+      "id": "schwalbe-2020",
+      "text": "Schwalbe, M. C., Cohen, G. L., & Ross, L. D. (2020). The objectivity illusion and voter polarization in the 2016 presidential election. Proceedings of the National Academy of Sciences, 117(35), 21218-21229. Open-access full text read through Europe PMC.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7474588/",
+      "supports": "Defines the objectivity illusion as the belief that one's own side's views are objective while the other side's come from bias; names naive realism as its starting point; describes its contribution as concerning attributions about why partisans believe what they do rather than traits; reports that the illusion at baseline predicted bias in judging debate performance and growing partisanship; states the term does not imply assessments are necessarily wrong or equally wrong, and that one party may hold better-supported views.",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "pronin-gilovich-ross-2004",
+      "text": "Pronin, E., Gilovich, T., & Ross, L. (2004). Objectivity in the eye of the beholder: Divergent perceptions of bias in self versus others. Psychological Review, 111(3), 781-799. Full text read from an open copy.",
+      "url": "https://www.overcominghateportal.org/uploads/5/4/1/5/5415260/objectivity_in_eye_of_beholder.pdf",
+      "supports": "Sets out naive realism's core conviction that one perceives events as they are, the expectation that reasonable others will agree, and the inference that those who disagree are uninformed, biased or under idiosyncratic influence; cites Ross and Ward (1995, 1996) as its source; links naive realism to the hostile media phenomenon and to false polarisation as described by Robinson and colleagues (1995).",
+      "checked": "2026-12-09"
+    }
+  ],
+  "writtenAt": "2026-12-09",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

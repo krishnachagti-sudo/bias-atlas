@@ -1,0 +1,65 @@
+{
+  "answer": "The framing effect changes how one outcome is described while arithmetic guarantees the facts are identical, as with 200 saved against 400 dead out of 600. A loaded label changes the name given to a policy or thing, as with welfare against assistance to the poor. With labels, whether both names point to the same thing is open to doubt.",
+  "difference": [
+    "The framing effect, in Tversky and Kahneman's 1981 paper, is about the decision frame: how a person pictures the acts, outcomes and chances in a choice. Part of that picture is set by how the problem is worded. In their disease problem, 72% of 152 respondents took the certain option when it was described as 200 people saved. When the same option was described as 400 people dying, 78% of 155 respondents chose the gamble instead. The two versions are equal by construction, so a shift between them cannot be explained by people believing different things about the world. On this site's reading the effect replicates, at about half the size first reported.",
+    "A loaded label works through a name. The General Social Survey has asked random halves of its sample since 1984 whether the country spends too much or too little on a list of areas, with one half given standard wordings and the other given shorter variants. Tom Smith pooled 15 surveys from 1984 to 2004, about 29,300 cases. The share saying too little was spent on welfare was 43.7 points lower than the share saying the same of assistance to the poor. Other pairs barely moved: the space programme differed by 0.1 points. This site rates the loaded label evidence as mixed.",
+    "The line falls at equivalence. Druckman calls the disease problem an equivalency framing effect: logically equivalent words or phrases that change preferences. He accepts that survey wording effects can belong in the same family, but only if it can be clearly established that the alternative wordings are objectively or logically equivalent, and that it is not a matter of asking different questions. In the disease problem the numbers settle that. With labels, nothing does. Welfare and assistance to the poor may call up different programmes, in which case people who answer differently may simply be answering different questions.",
+    "So the framing effect is the better tested claim of the two, because its design rules out the main alternative explanation. A loaded label gap can be large and stable and still leave open how much of it belongs to the word and how much to what the word is taken to mean."
+  ],
+  "case": "Hypothetical: a health board consults residents on moving stroke care to one specialist centre. One version of the leaflet says that of 100 patients, 30 more will survive under the plan. Another says that 70 will still die. That is framing: the figures are the same, and anyone who reads both can check it. A second test changes only the name. Half the residents read about a specialist stroke centre and half about a service rationalisation. Some who read rationalisation may picture closures and cuts that the plan does not contain. Framing predicts a shift even among people who understand both versions identically. A loaded label predicts a shift that may partly come from residents believing the two names describe different plans.",
+  "study": {
+    "text": "Huber and Paris (2013) tested the assumption that the welfare experiment depends on. Readings of the gap as proof that the word alone depresses support require that welfare and assistance to the poor describe the same core programmes and differ only in what they bring to mind. They call this programmatic equivalence. With new experimental data they found basic differences in which programmes Americans consider to be welfare and which they consider to be assistance to the poor. That is the property that separates a loaded label from a framing effect: in the disease problem equivalence is built in, while for the welfare pair it turned out to be in question.",
+    "source": "huber-paris-2013"
+  },
+  "confusion": "Both are changes of wording that move answers, and researchers themselves group them. Druckman notes that some scholars treat survey wording effects as framing, and political writing uses framing for almost any choice of words. Both also attract the same worry about manipulation, since whoever writes the question or the leaflet chooses the words. The difference is in the design. A framing experiment holds the facts fixed by arithmetic and varies the description. A label experiment varies the name, and whether the referent stays fixed is something to be shown rather than assumed. Calling a label gap a framing effect quietly assumes the hardest part.",
+  "test": {
+    "q": "A survey asks half its sample about a 90% employment rate and half about a 10% unemployment rate, and support for the government's economic record differs. Framing effect or loaded label?",
+    "a": "Framing effect. The two figures describe the same labour market by arithmetic; only the description changed, not the name of a policy."
+  },
+  "faqs": [
+    {
+      "q": "Is question wording bias the same as the framing effect?",
+      "a": "Sometimes. Druckman's condition is that the two wordings must be logically equivalent. An example he cites is not allowing against forbidding a Communist to give a speech, which drew different levels of support in the 1970s, though most people would accept the two mean the same thing."
+    },
+    {
+      "q": "Do all loaded labels move opinion?",
+      "a": "No. In Smith's pooled General Social Survey data several pairs showed small or no differences, such as the space programme at 0.1 points and defence at minus 0.7, while welfare showed 43.7. The size depends on the particular words."
+    },
+    {
+      "q": "Why does the gain and loss wording matter in the disease problem?",
+      "a": "Tversky and Kahneman explained it with prospect theory: people tend to avoid risk when choosing between gains and to accept risk when choosing between losses, so the frame sets which side of the reference point the choice sits on."
+    }
+  ],
+  "sources": [
+    {
+      "id": "tversky-kahneman-1981",
+      "text": "Tversky, A., & Kahneman, D. (1981). The framing of decisions and the psychology of choice. Science, 211(4481), 453-458. Read as the course copy hosted at North Carolina State University.",
+      "url": "https://www.csc2.ncsu.edu/faculty/mpsingh/local/Social/f24/wrap/readings/Tversky+Kahneman-framing-1981.pdf",
+      "supports": "Defines the decision frame as the decision-maker's conception of acts, outcomes and contingencies, controlled partly by the formulation of the problem; Problem 1 (N = 152) 72% chose the certain 200 saved; Problem 2 (N = 155) 78% chose the gamble when outcomes were stated as deaths; risk aversion for gains and risk seeking for losses under prospect theory.",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "druckman-2001",
+      "text": "Druckman, J. N. (2001). The implications of framing effects for citizen competence. Political Behavior, 23(3), 225-256. Read in full as the copy on the author's Northwestern faculty page.",
+      "url": "https://faculty.wcas.northwestern.edu/jnd260/pub/Druckman%20Political%20Behavior%202001.pdf",
+      "supports": "Defines equivalency framing effects as logically equivalent words or phrases altering preferences; notes some scholars equate this with survey question wording effects; accepts wording effects as equivalency framing only if the wordings are clearly objectively or logically equivalent and it is not a matter of asking different questions; cites the not allow versus forbid Communist speech example (44 to 48% against about 22%).",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "smith-2006",
+      "text": "Smith, T. W. (2006). Wording effects on the national spending priority items across time, 1984-2004. GSS Methodological Report No. 107. Chicago: NORC. Read in full.",
+      "url": "https://gss.norc.org/content/dam/gss/get-documentation/pdf/reports/methodological-reports/MR107.pdf",
+      "supports": "Split-ballot experiments on GSS spending items since 1984; 15 surveys 1984-2004, about 29,300 cases; welfare against assistance to the poor -43.7 points in the share saying too little; space exploration 0.1 points and defence -0.7 points, not significant.",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "huber-paris-2013",
+      "text": "Huber, G. A., & Paris, C. (2013). Assessing the programmatic equivalence assumption in question wording experiments: Understanding why Americans like assistance to the poor more than welfare. Public Opinion Quarterly, 77(1), 385-397. Abstract read at Yale ISPS and confirmed against the OpenAlex record; full text not obtained.",
+      "url": "https://isps.yale.edu/research/publications/isps13-010",
+      "supports": "The welfare versus assistance to the poor gap has been read as showing that describing the same core programmes as welfare depresses support; that reading rests on programmatic equivalence; novel experimental data show basic differences in which programmes Americans consider welfare and which assistance to the poor.",
+      "checked": "2026-12-09"
+    }
+  ],
+  "writtenAt": "2026-12-09",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

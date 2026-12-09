@@ -1,0 +1,65 @@
+{
+  "answer": "Survivorship bias is a sampling problem: conclusions are drawn from cases that passed a filter while the failures are missing from the data. Failure bias has two unrelated meanings. In research it is a measured habit of switching sides after an error in a perceptual task. In popular lists it means survivorship bias reversed, where only failures are visible.",
+  "difference": [
+    "Survivorship bias belongs to the data, not to the person reading it. Something has already removed cases, and the removal is linked to the outcome being studied. Mutual funds give the cleanest measurement. Carhart, Carpenter, Lynch and Musto note that many commercial datasets include only funds still in operation, and that conditioning on survival biases results. In their data the bias in annual performance rose from 0.07% for one-year samples to about 1% for samples longer than fifteen years. Denrell made the same argument about firms: the organisations we can observe are the survivors of a process that removed many others, so risky practices can look linked to success among survivors even when they are not linked to it in the full population.",
+    "Failure bias, in the only research sense we could find, is about choices in sequence. Abrahamyan and colleagues asked people to report whether a faint stimulus appeared left or right of fixation, with trial order randomised. Their model gave each person a weight for the effect of the previous trial after a success and another after a failure. A negative failure weight means switching sides after an error, and that was the typical pattern. Nothing is filtered out of any sample. The question is how one outcome shapes the next guess.",
+    "The popular sense is the one usually set beside survivorship bias. A Wikipedia article defines failure bias as attending to the cases that failed a selection process while those that passed stay unseen. That is the same selection logic as survivorship bias with the visible side swapped, and this site found no research literature using the term in that way. So the pair is either two names for one structural error, or two ideas that share a word and nothing else.",
+    "On evidence, the two are not comparable. The distortion survivorship bias causes has been measured in fund data. Experiments on whether people allow for a sample they know was selected find the neglect repeatedly, and disagree about whether telling people about the selection fixes it. The psychophysics finding is mixed too: across six later datasets, most observers repeated their previous choice whatever its outcome, so switching after failure was a minority pattern."
+  ],
+  "case": "Hypothetical: two people try to learn what makes a start-up succeed. One reads only founder success stories and notices that many winners took on heavy debt early. Survivorship bias predicts the debt will look like a recipe, because the firms that borrowed heavily and died are not in the books. The other reads only failure post-mortems and notices the same debt. The popular sense of failure bias predicts the opposite mistake: debt looks like a cause of collapse, because the borrowers who thrived are missing. The research sense of failure bias predicts nothing here at all. It concerns a person in a timed task who, after one wrong answer, leans towards the other side on the next trial.",
+  "study": {
+    "text": "Abrahamyan and colleagues (2016) tested 36 people in three laboratories on a detection task in which faint stimuli appeared to the left or right of fixation. Because trial order was random, they note, adopting any choice history strategy was suboptimal. Even so, the typical subject switched sides after a failure, and 24 of the 36 had a statistically significant loss of sensitivity from these history biases, with a mean loss of 4.7%. The study shows what failure bias names in the research literature: a trial-to-trial habit of choice, measured by a model weight. It involves no selected sample, which is the one thing survivorship bias requires.",
+    "source": "abrahamyan-2016"
+  },
+  "confusion": "The names invite the pairing. Survivorship and failure sound like opposites, so readers expect failure bias to be survivorship bias run backwards, and the popular definition gives them exactly that. The research meaning then gets attached by citation. In the revision this site checked, the Wikipedia article's only reference is the Abrahamyan paper, which matches the term but says nothing about selection processes. A reader who follows the link finds a study of perceptual choices and may assume it supports the popular definition. There is also a real neighbouring idea that adds to the mix: the claim in management research that organisations learn more from failures than from successes. That literature does not use the label either.",
+  "test": {
+    "q": "A historian studies only the medieval bridges still standing and concludes medieval builders rarely made structural mistakes. Which bias is at work?",
+    "a": "Survivorship bias. The bridges that collapsed are missing from the sample, and nothing about trial-by-trial switching after an error is involved."
+  },
+  "faqs": [
+    {
+      "q": "Is failure bias the opposite of survivorship bias?",
+      "a": "In the popular sense, it is the same error with the other side of the filter in view. The selection logic does not change. In the research sense, it is not related to survivorship bias at all."
+    },
+    {
+      "q": "What is an example of survivorship bias in investing?",
+      "a": "Fund databases that list only funds still trading leave out the ones that closed, and past performance predicts which funds survive. Carhart and colleagues found this inflates average performance more the longer the period studied, and that conditioning on survival weakens the evidence that good performance persists."
+    },
+    {
+      "q": "Do people switch strategy after a mistake?",
+      "a": "In Abrahamyan's sample the average person did. Urai and colleagues, pooling six datasets, found most observers were pulled by their previous choice rather than its outcome, with 95 classed as stayers against 30 switchers, and found that even errors pushed the next decision in the same direction."
+    }
+  ],
+  "sources": [
+    {
+      "id": "abrahamyan-2016",
+      "text": "Abrahamyan, A., Silva, L. L., Dakin, S. C., Carandini, M., & Gardner, J. L. (2016). Adaptable history biases in human perceptual decisions. Proceedings of the National Academy of Sciences, 113(25), E3548-E3557. Read in full at PubMed Central.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4922170/",
+      "supports": "Subjects detected faint stimuli presented left or right of fixation; model weights for success and failure history, with negative weights meaning a preference to switch sides; the typical bias made subjects switch after a failure; adopting any choice history strategy was suboptimal for the randomised task; 24 of 36 subjects had significant sensitivity loss, mean 4.7%.",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "carhart-2002",
+      "text": "Carhart, M. M., Carpenter, J. N., Lynch, A. W., & Musto, D. K. (2002). Mutual fund survivorship. The Review of Financial Studies, 15(5), 1439-1463. Read from the copy on Jennifer Carpenter's NYU Stern page.",
+      "url": "https://pages.stern.nyu.edu/~jcarpen0/pdfs/CarhartCarpenterLynchMusto.pdf",
+      "supports": "Many commercial datasets include only funds currently in operation and survivor-only conditioning can bias results; the annual bias in average performance rises from 0.07% for one-year samples to 1% for samples longer than 15 years; survivor conditioning weakens evidence of performance persistence; cites evidence that lagged performance predicts survival of US mutual funds.",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "urai-2019",
+      "text": "Urai, A. E., de Gee, J. W., Tsetsos, K., & Donner, T. H. (2019). Choice history biases subsequent evidence accumulation. eLife, 8, e46331. Read at PubMed Central.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6606080/",
+      "supports": "Across six datasets most participants were predominantly biased by their previous choice (95 stay, 30 switch) rather than its outcome; even erroneous choices bias evidence accumulation on the next trial in the same direction as correct choices.",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "denrell-2003",
+      "text": "Denrell, J. (2003). Vicarious learning, undersampling of failure, and the myths of management. Organization Science, 14(3), 227-243. Read as the publisher abstract via Crossref.",
+      "url": "https://doi.org/10.1287/orsc.14.2.227.15164",
+      "supports": "Observable organisations are the survivors of a selective process that eliminated a large fraction of the population, so available samples undersample failure; risky practices unrelated to performance in the full population may seem positively related to performance in a sample of survivors.",
+      "checked": "2026-12-09"
+    }
+  ],
+  "writtenAt": "2026-12-09",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

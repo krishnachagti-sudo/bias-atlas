@@ -1,0 +1,65 @@
+{
+  "answer": "The disposition effect is a pattern in trading records: investors sell shares that are up more readily than shares that are down. Mental accounting is a wider theory of how people keep separate books for their money. It is one proposed explanation for the disposition effect, not the same thing. The pattern is well replicated; the theory is mixed.",
+  "difference": [
+    "The disposition effect is a claim about behaviour that anyone with brokerage data can check. Odean measured it in 1998 on the records of 10,000 accounts at a discount broker and found a strong preference for realising winners over losers. It did not go away when he controlled for rebalancing or for the higher trading costs of cheap shares. The losers people kept did worse afterwards than the winners they sold. The claim needs no theory of why. It is a fact about what investors did.",
+    "Mental accounting is a theory about how people code and track money. Thaler's 1999 review treats each purchase of a share as an account that is opened and later closed. A paper loss stays open. Selling turns it into a realised loss that has to be declared to the tax authorities and to oneself. Thaler argues that closing an account at a loss is painful, so mental accounting predicts that people will hold falling shares. He then cites Odean's result as strong support for that prediction.",
+    "So the relation runs one way. Mental accounting is a candidate cause, and the disposition effect is one of many things it is used to explain, next to theatre tickets, house money and labelled budgets. The disposition effect can be true while mental accounting is not its cause. Odean himself says most of his analysis cannot tell a prospect theory story apart from a mistaken belief that losers will bounce back. Some of his own findings fit neither: investors sold large gains more slowly than small ones, which he notes prospect theory does not predict.",
+    "On the evidence the two stand in different places. The disposition effect is marked replicated on this site, on administrative trading records from several countries. Mental accounting is marked mixed. A registered replication by Li and Feldman supported 11 of the 17 problems in Thaler's review, with mixed support for three and none for three. A strong pattern does not prove the theory offered to explain it."
+  ],
+  "case": "Hypothetical: an investor needs to raise money for a car. She holds two shares. One has risen since she bought it; the other has fallen by a similar amount. Both are taxable, and she has no special view on which will do better next year. The disposition effect, as a pattern, predicts only that she is more likely to sell the riser. Mental accounting gives a reason: selling the faller closes that account in the red. Now change one detail. She is told the faller has bad news ahead and fully believes it. A belief-based account now predicts she sells the faller. A pure mental accounting account predicts she still feels the pull to hold it.",
+  "study": {
+    "text": "Odean (1998) separated the pattern from its explanations. He found that investors in 10,000 brokerage accounts realised gains far more readily than losses, and that this was not explained by rebalancing or trading costs. He then tested whether the losers investors held went on to beat the winners they sold, as a mean-reversion belief would require. Over the next year, the winners sold earned an average excess return 3.4 percent higher than the losers kept. He states that most of his analysis cannot distinguish prospect theory from a belief in mean reversion as the cause, so the pattern is established while its mechanism is left open.",
+    "source": "odean-1998"
+  },
+  "confusion": "The two are tied together from the start. Shefrin and Statman, who named the disposition effect in 1985, built mental accounting into their explanation, and Thaler's review presents Odean's data as a confirmed prediction of mental accounting. Textbooks then list the disposition effect as an example of mental accounting, and readers take the example for the definition. The cost of the confusion is that evidence gets passed in the wrong direction. Strong trading data are read as support for the whole theory, and doubts about parts of mental accounting are read as doubts about whether the pattern exists. Neither inference holds.",
+  "test": {
+    "q": "A fund manager with no personal stake in past purchase prices sells stocks that have risen at a higher rate than stocks that have fallen. Is that the disposition effect, mental accounting, or both?",
+    "a": "It is the disposition effect, because that label only describes the selling pattern. Whether mental accounting caused it is a separate question that the pattern alone cannot answer."
+  },
+  "faqs": [
+    {
+      "q": "Is the disposition effect irrational?",
+      "a": "For taxable investments Odean found it lowers after-tax returns, since selling losers would give a tax deduction and holding winners would defer tax. Selling winners would only make sense if the losers later did better, and in his data they did not."
+    },
+    {
+      "q": "Why do investors sell more losers in December?",
+      "a": "Odean found tax-motivated selling most evident in December. Shefrin and Statman proposed that investors use the year-end tax deadline as a self-control device to force themselves to realise losses they would otherwise avoid."
+    },
+    {
+      "q": "What else does mental accounting try to explain?",
+      "a": "Spending choices that treat money as non-fungible: whether a lost ticket feels different from lost cash, whether winnings are spent more freely, and whether a labelled budget changes what people buy. Some of these held in replication and some did not."
+    }
+  ],
+  "sources": [
+    {
+      "id": "odean-1998",
+      "text": "Odean, T. (1998). Are investors reluctant to realize their losses? The Journal of Finance, 53(5), 1775-1798. Read in full from the author's copy at UC Berkeley Haas.",
+      "url": "https://faculty.haas.berkeley.edu/odean/papers%20current%20versions/areinvestorsreluctant.pdf",
+      "supports": "Investors in 10,000 discount-brokerage accounts preferred realising winners to losers; this was not explained by rebalancing or trading costs; winners sold beat losers kept by 3.4 percent in excess return over the following year; most of the analysis cannot distinguish prospect theory from a belief in mean reversion; tax-motivated selling is most evident in December; Shefrin and Statman's December self-control proposal.",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "thaler-1999",
+      "text": "Thaler, R. H. (1999). Mental accounting matters. Journal of Behavioral Decision Making, 12(3), 183-206. Read from a scan of the published article.",
+      "url": "http://w.andreisimonov.com/Microstr_PhD/MentalAccounting.pdf",
+      "supports": "A realised loss is more painful than a paper loss, so mental accounting predicts reluctance to sell securities that have fallen; Odean (1998) is cited as strong support for that prediction.",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "shefrin-statman-1985",
+      "text": "Shefrin, H., & Statman, M. (1985). The disposition to sell winners too early and ride losers too long: Theory and evidence. The Journal of Finance, 40(3), 777-790. Abstract read through the Crossref record.",
+      "url": "https://doi.org/10.1111/j.1540-6261.1985.tb05002.x",
+      "supports": "The paper places Kahneman and Tversky's loss aversion inside a wider framework that includes mental accounting, regret aversion, self-control and tax considerations, and argues taxes alone do not explain the selling patterns.",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "li-feldman-2025",
+      "text": "Li, M., & Feldman, G. (2025). Revisiting mental accounting classic paradigms: Replication Registered Report of the problems reviewed in Thaler (1999). Royal Society Open Science, 12(9), 250979. Open-access full text read through Europe PMC.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12445221/",
+      "supports": "Of 17 problems in Thaler (1999), the registered replication found support for 11, mixed support for three and no support for three.",
+      "checked": "2026-12-09"
+    }
+  ],
+  "writtenAt": "2026-12-09",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

@@ -1,0 +1,57 @@
+{
+  "answer": "Egocentric bias is about shares: each member of a group claims more of a joint effort than the others grant, so the claims add up to more than the whole. Self-serving bias is about direction: people credit themselves for success and outside causes for failure. Egocentric over-claiming extends to blame for bad outcomes, which self-serving bias does not predict.",
+  "difference": [
+    "Self-serving bias is an asymmetry between good and bad outcomes. Miller and Ross set out the claim in 1975 and split it in two. They found some support for people taking credit after success and only minimal evidence that people deflect blame after failure. They also argued that the success half need not be motivated at all, since people expect to succeed and find it easier to see their own hand in improving results. Later work found the asymmetry large: Mezulis and colleagues pooled 266 studies and put the average gap at d = 0.96.",
+    "Egocentric bias is a problem of addition. Four years later Michael Ross, with Fiore Sicoly, asked married couples to divide responsibility for 20 household activities. Each spouse marked a line privately, and the two marks summed to more than the whole on 16 of the 20 items on average. That included causing arguments, which nobody would claim to look good. Their proposed mechanism was memory: your own contributions come to mind more easily than anyone else's, and the share you claim follows what you can recall. They were clear that they had no definitive evidence that the recall bias causes the responsibility bias.",
+    "So the two predict different things for bad outcomes. Self-serving bias says people claim less of a failure than of a success. Egocentric bias says people claim more than their share of whatever they took part in, good or bad, because their own part is what they saw. Ross and Sicoly found both at once in one experiment, which is the best reason to keep the labels apart: one does not reduce to the other. Both entries on this site are rated replicated. The self-serving literature is far larger, while the egocentric excess in the couples study was small, 4.67 units on a 150-unit scale."
+  ],
+  "case": "Ross and Sicoly's basketball study is a documented case. They asked 158 players from 12 intercollegiate teams why their team had won or lost its last game, and what the turning point had been. Self-serving bias predicts that players on losing teams will point to the opposition, the referee or bad luck. They did not. On average players gave 1.79 reasons involving their own team and 0.09 involving the opponents, and the lean towards their own team was no smaller after a loss than after a win. Players on losing teams also described the turning point in terms of their teammates' actions. That is what egocentric bias predicts: people explain events through the actions they saw and remember. The authors note that the wording of the why question may have pushed players towards their own team, while the turning point question was neutral.",
+  "study": {
+    "text": "Ross and Sicoly (1979), Experiment 2, set the two accounts against each other. Pairs discussed a case and were later told their group had done well or badly. After success, people attributed a larger share of the statements they recalled to themselves than after failure, and they rated their partner's comments lower after failure. That fits a self-serving account. But in both conditions people attributed more of the recalled statements to themselves than chance would predict. In the authors' words, contrary to the self-esteem interpretation, recall was egocentric even in the failure condition. Self-serving motives tilted the result; they did not create it.",
+    "source": "ross-sicoly-1979"
+  },
+  "confusion": "In everyday life the two often produce the same behaviour. A colleague who claims most of the credit for a successful report fits both labels, and only bad outcomes or a full tally of everyone's claims tell them apart. The word egocentric also suggests selfishness, when the original claim is about where your attention and memory sit. The research history adds to it: Michael Ross is an author on both founding papers, written four years apart at the same university, and both deal with how people assign responsibility. The test that separates them is simple to state. Ask whether people over-claim the blame as well as the credit. If they do, self-serving bias cannot be the whole story.",
+  "test": {
+    "q": "Three flatmates are each asked what share of the arguments in the flat they start. Their answers add up to 150%. Which bias fits better?",
+    "a": "Egocentric bias. Starting arguments is not flattering, so self-serving bias would predict under-claiming; over-claiming blame fits people recalling their own part more readily."
+  },
+  "faqs": [
+    {
+      "q": "Does asking people to think about others' contributions reduce egocentric bias?",
+      "a": "It can. In Ross and Sicoly's Experiment 5, graduate students asked about their supervisor's contributions gave the supervisor 33.3% of the responsibility for their thesis, against 16.5% when asked about their own. A gentler nudge in Experiment 4, taking notes on the partner's comments, changed nothing."
+    },
+    {
+      "q": "Is the self-serving bias the same in every culture?",
+      "a": "It appears in nearly all samples but varies in size. Mezulis and colleagues report d = 0.30 in Asian samples against 1.05 in US samples, and a smaller bias in people with depression, d = 0.21."
+    },
+    {
+      "q": "Is self-serving bias always about protecting self-esteem?",
+      "a": "That has not been settled. Miller and Ross proposed non-motivational routes to the success half: people expect success, see the link between effort and outcome more easily when results improve, and misread what contingency means."
+    }
+  ],
+  "sources": [
+    {
+      "id": "ross-sicoly-1979",
+      "text": "Ross, M., & Sicoly, F. (1979). Egocentric biases in availability and attribution. Journal of Personality and Social Psychology, 37(3), 322-336. Read in full from a scan of the published article.",
+      "url": "https://doi.org/10.1037/0022-3514.37.3.322",
+      "supports": "Married couples over-estimated on 16 of 20 items including causing arguments, mean excess 4.67 on a 150-unit scale; availability of own contributions proposed as mechanism, with no definitive evidence of causation; Experiment 2 success-failure effect on self-attributed recall (F(1, 20) = 7.10) and lower ratings of partner after failure, but recall egocentric even in the failure condition; Experiment 3 with 158 players on 12 teams, 1.79 own-team versus 0.09 opposing-team reasons, no greater own-team lean after a win, losing players recalled turning points via teammates, and the authors' caveat about question wording; Experiment 4 note-taking had no effect; Experiment 5 supervisor-focus 33.3% versus self-focus 16.5%.",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "miller-ross-1975",
+      "text": "Miller, D. T., & Ross, M. (1975). Self-serving biases in the attribution of causality: Fact or fiction? Psychological Bulletin, 82(2), 213-225. Read as the copy hosted at MIT.",
+      "url": "https://web.mit.edu/curhan/www/docs/Articles/biases/82_Psychological_Bulletin_213_(Miller).pdf",
+      "supports": "Some support for self-enhancing attributions after success, only minimal evidence for self-protective attributions after failure; proposes that the self-enhancing effect may arise from expecting success, seeing closer covariation with increasing success, and misconstruing contingency.",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "mezulis-2004",
+      "text": "Mezulis, A. H., Abramson, L. Y., Hyde, J. S., & Hankin, B. L. (2004). Is there a universal positivity bias in attributions? A meta-analytic review of individual, developmental, and cultural differences in the self-serving attributional bias. Psychological Bulletin, 130(5), 711-747. Abstract read at PubMed.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15367078/",
+      "supports": "266 studies, 503 effect sizes, average d = 0.96; bias present in nearly all samples; Asian samples d = 0.30 against US d = 1.05; depression d = 0.21.",
+      "checked": "2026-12-09"
+    }
+  ],
+  "writtenAt": "2026-12-09",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

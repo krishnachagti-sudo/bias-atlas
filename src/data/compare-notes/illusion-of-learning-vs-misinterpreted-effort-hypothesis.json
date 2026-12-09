@@ -1,0 +1,65 @@
+{
+  "answer": "The illusion of learning is the broad finding that learners misjudge how well a method works, because ease, fluency and familiarity feel like progress. The misinterpreted-effort hypothesis is one proposed route into that error: effort lowers perceived learning, and that judgment then steers which strategy a learner picks. One names the miscalibration; the other models a cause.",
+  "difference": [
+    "The illusion of learning is a description of a gap. A learner's sense of how much a session taught them comes apart from what a delayed test shows. Bjork, Dunlosky and Kornell put the problem plainly in their 2013 review: current performance, retrieval fluency and the sense of familiarity can all reflect things other than learning, such as recency, priming and cues that will not be there at test. Many cues feed the error. A smooth lecturer, a second reading and a block of similar problems can each raise the feeling of knowing without raising what is retained.",
+    "The misinterpreted-effort hypothesis is narrower and makes a causal claim. Kirk-Johnson, Galla and Fraundorf proposed it in 2019. Their abstract describes a chain: learners who found a strategy more effortful rated it as less effective, and through that rating were less likely to choose it. Effort is the single cue in the model, and choice is the outcome it is built to explain. The hypothesis says nothing about why a fluent lecturer feels instructive when the learner chooses nothing.",
+    "So the line falls in two places. First, the illusion can come from many cues, while the hypothesis isolates effort. Second, the illusion is about judgment, while the hypothesis carries the judgment through to a decision. Macaluso, Beuford and Fraundorf showed that effort is not the only route even inside the hypothesis's own paradigm: how familiar a strategy felt also predicted choice, and that path also ran through perceived learning.",
+    "On the evidence, the narrow claim holds up better than the broad label. The hypothesis has reproduced its mediation in fresh samples, which is why its entry is marked replicated. The illusion of learning is marked mixed, because the strategy findings repeat while classroom and instructor-fluency results have gone both ways. That is not a contradiction. A precise chain tested in one paradigm is easier to repeat than a family of effects spread over lectures, lessons and lab tasks."
+  ],
+  "case": "Carpenter, Wilford, Kornell and Mullaney (2013) showed students one of two short videos of the same science explanation. In one the instructor stood upright, kept eye contact and spoke without notes. In the other she slumped, looked away and read haltingly from notes. Students who saw the fluent version predicted they would recall more, yet scored no better. This is a textbook instance of the illusion of learning. The misinterpreted-effort hypothesis does not cleanly explain it. The students did not pick a strategy, and the content was the same. In their second experiment, students given a script to study after the video did not change their study time with lecture fluency, so the judgment moved without a measurable change in what they did next.",
+  "study": {
+    "text": "Macaluso, Beuford and Fraundorf (2022) ran the misinterpreted-effort paradigm with bird families taught under blocked and interleaved schedules, and added a new measure of how familiar each schedule felt. In both experiments, the more effortful interleaving felt, the less learners felt they had learned and the less likely they were to choose it. Familiarity also predicted choice, and that effect too was mediated by perceived learning. In their second study the less familiar interleaved schedule produced better learning. The result separates the two ideas: the illusion of learning was present, and effort accounted for only part of it.",
+    "source": "macaluso-2022"
+  },
+  "confusion": "The two are easy to merge because they describe the same scene. A student finds interleaved practice harder, feels it is teaching less, and goes back to blocking. Read one way, that is an illusion of learning. Read another way, it is effort being misread. The 2019 paper also frames its hypothesis as an account of metacognitive illusions, and both literatures lean on the same idea of desirable difficulties from Bjork. The difference is one of scope. Every case of misinterpreted effort is a case of the illusion, but many cases of the illusion involve no effort at all, only fluency, familiarity or a confident speaker.",
+  "test": {
+    "q": "Two groups read the same passage. One gets it in a clear font, the other in a blurred one. The clear-font group rates its learning higher, but both score the same a week later. Nobody chooses a study method. Which idea fits?",
+    "a": "Illusion of learning. Processing ease raised the judgment without raising retention, and with no strategy choice to explain, the misinterpreted-effort chain has nothing to act on."
+  },
+  "faqs": [
+    {
+      "q": "Does this mean hard study is always better?",
+      "a": "No. The claim behind both ideas is that some difficulties help long-term retention, not that difficulty is good in itself. Bjork's term is desirable difficulties, and a task the learner cannot manage stops helping."
+    },
+    {
+      "q": "Can telling students that effort is useful fix the problem?",
+      "a": "Not reliably so far. The misinterpreted-effort entry reports a reframing study by Fralick and Yan in which reframing effort changed how effort related to perceived learning, yet the share of students choosing to interleave stayed low."
+    },
+    {
+      "q": "Is rereading an example of the illusion of learning?",
+      "a": "It is the most cited one. The 2013 review reports that most students believe rereading is more effective than self-testing, although the benefits of rereading are modest at best."
+    }
+  ],
+  "sources": [
+    {
+      "id": "kirk-johnson-2019",
+      "text": "Kirk-Johnson, A., Galla, B. M., & Fraundorf, S. H. (2019). Perceiving effort as poor learning: The misinterpreted-effort hypothesis of how experienced effort and perceived learning relate to study strategy choice. Cognitive Psychology, 115, 101237. Abstract read through PubMed.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31470194/",
+      "supports": "In three studies, participants who perceived a strategy as more effortful rated it as less effective for learning and in turn were less likely to choose it; the authors name this the misinterpreted-effort hypothesis and tie it to desirable difficulties.",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "macaluso-2022",
+      "text": "Macaluso, J. A., Beuford, R. R., & Fraundorf, S. H. (2022). Familiar strategies feel fluent: The role of study strategy familiarity in the misinterpreted-effort model of self-regulated learning. Journal of Intelligence, 10(4), 83. Open-access full text read through Europe PMC.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9590044/",
+      "supports": "In two experiments, greater perceived effort of interleaving lowered perceived learning and choice of interleaving; strategy familiarity also predicted choice, mediated by perceived learning; in Study 2 the less familiar interleaved schedule gave better learning.",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "bjork-dunlosky-kornell-2013",
+      "text": "Bjork, R. A., Dunlosky, J., & Kornell, N. (2013). Self-regulated learning: Beliefs, techniques, and illusions. Annual Review of Psychology, 64, 417-444. Authors' accepted manuscript read from the Bjork Learning and Forgetting Lab site.",
+      "url": "https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/07/RBjork_Dunlosky_Kornell_2012.pdf",
+      "supports": "Current performance, retrieval fluency and familiarity can reflect factors unrelated to learning, such as recency, priming and cues present during study; most students believe rereading is more effective than self-testing although its benefits are modest at best.",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "carpenter-2013",
+      "text": "Carpenter, S. K., Wilford, M. M., Kornell, N., & Mullaney, K. M. (2013). Appearances can be deceiving: Instructor fluency increases perceptions of learning without increasing actual learning. Psychonomic Bulletin & Review, doi 10.3758/s13423-013-0442-z. Full text read from a copy hosted by the University of Illinois Senate.",
+      "url": "https://senate.illinois.edu/ep/ep130909article.pdf",
+      "supports": "A fluent instructor video raised predicted recall compared with a disfluent one without raising actual learning; in Experiment 2 study time did not reliably change by lecture fluency.",
+      "checked": "2026-12-09"
+    }
+  ],
+  "writtenAt": "2026-12-09",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

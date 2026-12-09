@@ -1,0 +1,57 @@
+{
+  "answer": "Psychological pricing usually means a price ending in 9 sells better because shoppers read the left digit and file 3.99 nearer 3 than 4. Precision bias says an exact figure such as 4,885 seems better founded than a round 5,000, so it pulls other people's numbers towards it. One trades on a threshold, the other on implied knowledge.",
+  "difference": [
+    "Charm pricing is a claim about where a price sits. A just-below price falls a little under a round threshold, and the idea is that the shopper either underestimates it or reads the ending as a sign of a bargain. Anderson and Simester ran three field experiments in mail-order catalogues of women's clothing and found that a 9 ending raised demand in all three. The rise was larger for new items than for items sold in earlier years, and the ending did less when the item already carried a sale cue. They read this as the ending carrying information, which matters most when customers know little about the right price.",
+    "Precision bias is a claim about what a number says about the person who chose it. Mason, Lee, Wiley and Ames found that people answering a precise opening offer adjusted less than people answering a round one. In a later study, negotiators who opened with precise figures were assumed to be better informed, and that assumption partly explained the smaller adjustments. Nothing in this account depends on a threshold. A precise figure can sit above a round number as easily as below it.",
+    "So the line falls between position and exactness. A charm price must be just under a round figure and works, if it works, because of that position. A precise price can be anywhere and works because it looks calculated. The entries on this site rate both claims mixed. The negotiation effect of precision has held up in later tests, with limits for expert counterparts. Charm pricing has strong field results in catalogues and weak or null results in much of the experimental literature since. When the two have been tested side by side on the same products, precise prices did better on perceived cheapness and just-below prices did no better than round ones."
+  ],
+  "case": "Hypothetical: two people sell similar used cars online. One asks £4,999 and the other £4,870. Charm pricing predicts the first listing gains from sitting under the £5,000 line, since buyers skimming by the leading digit file it with the fours. Precision bias predicts something about the haggle instead: a buyer facing £4,870 assumes the figure came from a valuation and counters closer to it. The accounts split if the second seller asks £5,130. Charm pricing now expects no advantage, because the left digit has gone up. Precision bias still predicts a smaller counteroffer. In Mason and colleagues' jewellery study, offers of $19 and $21 drew counteroffer adjustments that did not differ from each other, and together drew smaller adjustments than a round $20.",
+  "study": {
+    "text": "Escher, Troll, Henjes and Loschelder (2026) tested round, just-below and precise prices on the same products in two preregistered experiments with German students, 284 and 417 analysed. Price ending did not change purchase intention in either study. Precise prices gave the most favourable price image in both, while just-below prices did no better than round ones on that measure. Precise prices were also the most often underestimated in recall, followed by just-below and then round prices. Exploratory mediation analyses pointed to price image, not recall-based underestimation, as the route for the precise-price advantage. The authors note that most earlier work compared only just-below and round prices.",
+    "source": "escher-2026"
+  },
+  "confusion": "Both ideas concern prices that are not round, and both are sold to businesses as tricks, so they get filed together under psychological pricing. The vocabulary overlaps too. In negotiation research a $19 offer counts as precise because it is not a round $20, while in retail the same $19 is the classic charm price. Mason and colleagues used $19 and $21 as their precise offers in one study. That makes it easy to read a precision result as proof of the 9 ending, or the reverse. The difference shows when the exact figure is above the round one, or when the 9 ending is so common that it no longer looks chosen. Those are the cases where the two accounts make different predictions.",
+  "test": {
+    "q": "A landlord advertises a flat at £1,437 a month rather than £1,450. A prospective tenant assumes the rent was worked out carefully and offers £1,420 instead of the £1,350 she had planned. Which idea fits?",
+    "a": "Precision bias. The figure sits just under no threshold that matters to her; its pull comes from what its exactness suggests about how it was set."
+  },
+  "faqs": [
+    {
+      "q": "Why do so many prices end in 9?",
+      "a": "Anderson and Simester cite published studies reporting that 30% to 65% of prices end in 9. Their own experiments found demand rose with the ending, more for new items and less alongside a sale sign, which they took as a sign that the ending signals a low price to customers with little information."
+    },
+    {
+      "q": "Do precise prices make things seem cheaper?",
+      "a": "In Escher and colleagues' two experiments, yes on perception and no on behaviour. Precise prices gave the best price image and were most often recalled as lower than they were, but they did not raise stated intention to buy."
+    },
+    {
+      "q": "Should I open a negotiation with a precise figure?",
+      "a": "Mason and colleagues found precise first offers drew more conciliatory counteroffers and that the advantage carried through to final settlements. This site's precision bias entry also records evidence that too much precision can backfire with expert counterparts, so a figure needs to look plausible as well as exact."
+    }
+  ],
+  "sources": [
+    {
+      "id": "escher-2026",
+      "text": "Escher, Y. A., Troll, E. S., Henjes, M.-L., & Loschelder, D. D. (2026). How consumers evaluated precise, just-below, and round prices: Evidence from two high-powered, preregistered experiments. Frontiers in Behavioral Economics, 5, 1828446. Read in full at the publisher.",
+      "url": "https://www.frontiersin.org/articles/10.3389/frbhe.2026.1828446/full",
+      "supports": "Two preregistered experiments, 284 and 417 analysed; no effect of price ending on purchase intention, F(2, 281) = 0.16 and F(2, 411) = 0.10; precise prices gave the most favourable price image in both studies, with round and just-below not differing; precise prices most often underestimated in recall, then just-below, then round; exploratory mediation through price image rather than quality image or recall; notes prior evidence was concentrated on the just-below versus round contrast.",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "mason-2013",
+      "text": "Mason, M. F., Lee, A. J., Wiley, E. A., & Ames, D. R. (2013). Precise offers are potent anchors: Conciliatory counteroffers and attributions of knowledge in negotiations. Journal of Experimental Social Psychology, 49(4), 759-763. Read in full from the copy hosted at Columbia University.",
+      "url": "https://columbia.edu/~da358/publications/Precise_offers.pdf",
+      "supports": "Recipients made greater counteroffer adjustments to round than to precise first offers; in Study 1a (jewellery, 280 participants) offers were $20 round, $19 and $21 precise, precise offers drew smaller adjustments than round, and the two precise offers did not differ; the effect carried through to final settlements; negotiators making precise offers were assumed to be more informed, and this partially mediated the effect.",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "anderson-simester-2003",
+      "text": "Anderson, E. T., & Simester, D. I. (2003). Effects of $9 price endings on retail sales: Evidence from field experiments. Quantitative Marketing and Economics, 1(1), 93-110. Read from the scan on Eric Anderson's Kellogg faculty page.",
+      "url": "https://www.kellogg.northwestern.edu/faculty/anderson_e/htm/personalpage_files/Papers/Effects_of_9_Price_Endings_on_Retail_Sales.pdf",
+      "supports": "Three field experiments with mail-order catalogues of women's clothing; a $9 ending increased demand in all three; the increase was stronger for new items than for items sold in previous years; some evidence that $9 endings are less effective with Sale cues; suggests $9 endings may be more effective when customers have limited information; cites published studies reporting 30% to 65% of prices ending in 9.",
+      "checked": "2026-12-09"
+    }
+  ],
+  "writtenAt": "2026-12-09",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

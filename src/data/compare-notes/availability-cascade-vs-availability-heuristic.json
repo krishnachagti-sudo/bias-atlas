@@ -1,0 +1,51 @@
+{
+  "answer": "The availability heuristic is about one mind: a person judges how common something is by how easily examples come to mind. An availability cascade is about a society: a belief gains plausibility because it is repeated in public, as people learn from each other and say what will be approved. The cascade uses the heuristic and adds social copying.",
+  "difference": [
+    "Tversky and Kahneman described availability as a judgement one person makes alone. You estimate the size of a class, or the chance of an event, by the ease with which instances come to mind. They called it a useful clue, because large classes usually have more members to recall. They also called it a source of predictable error, because things other than frequency make instances easy to retrieve. Their examples are private ones: recalling heart attacks among people you know, or passing an overturned car and feeling for a while that crashes are more likely.",
+    "Kuran and Sunstein built a larger claim on top of that. An availability cascade, in their account, is a self-reinforcing process of collective belief formation. One expressed perception sets off a chain reaction, and its rising presence in public discourse makes it seem more plausible. Two motives drive it. People treat the apparent beliefs of others as information. They also shade what they say in public to keep social acceptance. Activists who try to start such chains are what the authors call availability entrepreneurs.",
+    "The line falls at interdependence, and the authors draw it themselves. A reaction in which millions of people simultaneously and independently detect a serious risk is not a cascade, they write, even if it ends in law. The heuristic can operate with nobody influencing anybody. A cascade needs some people's alarm to cause alarm in others, whose reactions then spread it further.",
+    "Neither claim is settled, and they are not settled in the same way. The heuristic has a long laboratory record, and this site rates it mixed: some classic demonstrations came back smaller or not at all. The cascade has no direct test that we could locate. Its two ingredients, information cascades and reputational pressure, have each been studied on their own, but not together in a real risk scare. Evidence for the heuristic is therefore not evidence for the cascade."
+  ],
+  "case": "The crash of TWA Flight 800 in 1996, which killed all 230 people on board, is the authors' own example. The heuristic alone predicts that a vivid disaster makes terrorism and air crashes feel more likely to each person who follows the news, and that the feeling fades with the memory. The cascade account predicts more. Alarm should feed on alarm, and officials should echo claims they privately doubt so as not to seem callous. Kuran and Sunstein report that none of the evidence implicated a bomb or a missile. They report indications that officials did not believe the crash was terrorism but publicly took the claims seriously. A White House commission proposed new safeguards forty-five days after it was set up, and most of its recommendations became law within a month. Officials speaking against their private view is the part the heuristic cannot explain.",
+  "study": {
+    "text": "Kuran and Sunstein (1999) separate the two on the page, though by argument rather than experiment. In a section headed beyond individual psychology, they point out that in the typical laboratory study of risk judgement, subjects are kept from talking to each other, so by design there are no interdependencies between their answers. Outside the laboratory people consult, copy and defer to one another. Their conclusions then state that the availability heuristic has been studied in isolation, that it is often amplified by informational cues and reputational incentives, and that the heuristic standing by itself leaves important gaps in understanding regulation.",
+    "source": "kuran-sunstein-1999"
+  },
+  "confusion": "The shared word does most of the damage. Kuran and Sunstein chose the name because the heuristic is one of the ingredients, so readers assume the cascade is simply the heuristic at scale. Both are also illustrated with the same material: dramatic risks, heavy news coverage and public overreaction. A story about a media scare fits either label, which hides the question that separates them, namely whether people were influencing each other or reacting in parallel. A second confusion runs the other way. The cascade label is now often used to dismiss a belief the writer rejects. The article does not support that use. It says a cascade that reshapes public discourse may be socially beneficial and can draw overdue attention to neglected problems, with no guarantee either way.",
+  "test": {
+    "q": "After a shark attack is shown on the evening news, a swimmer at a beach hundreds of miles away stays out of the sea for a week. Nobody she knows has mentioned it. Cascade or heuristic?",
+    "a": "The availability heuristic. A vivid recent instance raised her sense of risk on its own, and no one else's expressed belief fed into her judgement."
+  },
+  "faqs": [
+    {
+      "q": "Who coined the term availability cascade?",
+      "a": "Timur Kuran and Cass Sunstein, in a 1999 Stanford Law Review article on risk regulation. They built it from earlier economic work on informational and reputational cascades and joined it to Tversky and Kahneman's heuristic."
+    },
+    {
+      "q": "Is the availability heuristic always a mistake?",
+      "a": "No. Tversky and Kahneman described availability as a useful clue, because big classes usually offer more instances to recall. It misleads when something other than frequency, such as salience or recency, makes instances easy to bring to mind."
+    },
+    {
+      "q": "What did Kuran and Sunstein propose to do about harmful cascades?",
+      "a": "They wanted what they called circuit breakers to slow cascades built on baseless information. Their proposals included peer review and cost-benefit analysis of risk rules, and a trusted risk information site on the web that anyone could consult."
+    }
+  ],
+  "sources": [
+    {
+      "id": "kuran-sunstein-1999",
+      "text": "Kuran, T., & Sunstein, C. R. (1999). Availability cascades and risk regulation. Stanford Law Review, 51(4), 683-768. Author's copy at Duke, a scan without a text layer; pages 702, 710, 761 and 762 were checked on the scan, and the rest was read from the text of University of Chicago Olin Law and Economics Working Paper No. 384, which reproduces the article with its journal pagination.",
+      "url": "https://sites.duke.edu/timurkuran/files/2016/10/availability-cascades-1.original.pdf",
+      "supports": "Defines an availability cascade as a self-reinforcing process of collective belief formation driven by informational and reputational motives, and availability entrepreneurs as activists who try to trigger cascades; states that an immediate reaction in which millions independently detect a serious risk does not constitute a cascade (p. 702); gives the TWA Flight 800 account, including that no evidence implicated a bomb or missile, that officials appear to have publicly taken claims they doubted seriously, and the 45-day commission report (p. 702); notes laboratory risk studies have no interdependencies by design (p. 710); concludes the heuristic studied in isolation is amplified by social cues, that the heuristic standing by itself leaves important gaps, proposes circuit breakers, and says a cascade may be socially beneficial (pp. 761-762).",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "tversky-kahneman-1974",
+      "text": "Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. Science, 185(4157), 1124-1131. Reprinted as chapter 1 of Kahneman, D., Slovic, P., & Tversky, A. (Eds.) (1982), Judgment under Uncertainty: Heuristics and Biases, Cambridge University Press; read from the publisher's excerpt.",
+      "url": "https://assets.cambridge.org/97805212/84141/excerpt/9780521284141_excerpt.pdf",
+      "supports": "Defines availability as assessing the frequency of a class or probability of an event by the ease with which instances come to mind; calls it a useful clue because instances of large classes are reached better and faster, but says it is affected by factors other than frequency and leads to predictable biases; gives the heart attack, famous names, house fire and overturned car examples.",
+      "checked": "2026-12-09"
+    }
+  ],
+  "writtenAt": "2026-12-09",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

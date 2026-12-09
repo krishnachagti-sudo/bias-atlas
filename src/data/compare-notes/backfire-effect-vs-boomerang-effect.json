@@ -1,0 +1,79 @@
+{
+  "answer": "The boomerang effect is the broad idea: any persuasive message can push its audience the opposite way from the one intended, in attitude or behaviour. The backfire effect is a narrower claim about corrections: that debunking a false claim leaves people believing it more. Boomerangs still turn up in some studies. Backfire has failed large replications.",
+  "difference": [
+    "A boomerang is defined by the sender's aim. Byrne and Hart, reviewing the field, treat it broadly as a message with a specific intent that ends up increasing the attitude or behaviour it set out to reduce. The message can be an advert, a health campaign or a utility bill. They describe two routes. In one, people attend to the wrong part of the message. In the other, they take the message in as intended and then resist it. The outcome can be a behaviour, not only a belief.",
+    "Backfire is a claim about one kind of message and one kind of outcome. Nyhan and Reifler coined the term for cases where people given unwelcome factual information do not just resist it but come to hold their original opinion more strongly. Swire-Thompson, DeGutis and Lazer tighten this further: a backfire only counts when a correction raises belief in the misinformation relative to a no-correction or pre-correction baseline. So every backfire would be a boomerang, but most boomerangs are not backfires.",
+    "The line falls at what is being changed and how. The best-known boomerang, in Schultz and colleagues' energy study, needs no false belief and no resistance at all. Households learned an accurate fact, that they used less power than their neighbours, and some acted on it by using more. Backfire needs a false belief, a correction and a defensive response to that correction.",
+    "The evidence treats them differently. Backfire is recorded on this site as failed. Nyhan, who proposed it, wrote in 2021 that later research suggests backfire is extremely rare in practice and that corrections usually make beliefs at least somewhat more accurate. The boomerang is recorded as mixed. Allcott's analysis of Opower's home energy reports found that even the lowest users did not raise consumption, while other field studies still report boomerangs. A failed backfire claim does not settle whether messages can boomerang."
+  ],
+  "case": "The documented case is the San Marcos electricity study. Schultz and colleagues left weekly notes on doors comparing each household's use with the neighbourhood average. Households below the average then raised their consumption, which the authors call a boomerang. Adding a hand-drawn smiley face, a sign of approval, removed the rise. Boomerang thinking predicts exactly this: an accurate message that tells low users they have room to spare. Backfire has nothing to say here. No one held a false belief, nothing was corrected, and the households who used more were plausibly updating in the right direction about what their neighbours did.",
+  "study": {
+    "text": "Schultz and colleagues' 2018 retrospective on their 2007 study shows a boomerang with no correction in it. Of 290 households selected, 3 opted out. Households that used less electricity than similar neighbours and received only the comparison increased their use. Those who also received a smiley face did not. The fix was a signal of approval, not better evidence, which is a sign the effect ran through norms rather than through defending a belief. By contrast, Nyhan and Reifler's backfire studies corrected a false political claim and measured agreement with it, a result that the large replications recorded in our backfire entry did not reproduce.",
+    "source": "schultz-2018"
+  },
+  "confusion": "The words mean the same thing in ordinary English, and researchers use them loosely. Swire-Thompson, DeGutis and Lazer note that the backfire effect has also been referred to as the boomerang effect. Byrne and Hart, in turn, describe boomerang messages as ones that backfire. Both terms also sit in the same public debate about whether communication can do harm, so a finding about one gets quoted as if it were about the other. That causes real errors. The failure of the backfire claim is sometimes read as proof that no message ever boomerangs, and the energy study is sometimes cited as proof that corrections backfire, though it involved no correction.",
+  "test": {
+    "q": "A council tells residents that most homes on their street recycle less than they do. Some of the keenest recyclers start putting more in the general bin. Backfire or boomerang?",
+    "a": "Boomerang. The message moved behaviour the wrong way, but nobody's false belief was corrected, so it is not a backfire."
+  },
+  "faqs": [
+    {
+      "q": "Who first used the term boomerang effect?",
+      "a": "It is an old term in persuasion research. Allcott notes that social psychologists call these unintended consequences boomerang effects, citing Clee and Wicklund (1980). The backfire label is more recent, and Nyhan and Reifler's 2010 paper on political corrections gave it the meaning it has today."
+    },
+    {
+      "q": "How do you stop a social norm message from boomeranging?",
+      "a": "In the 2007 energy study, adding a sign of approval for low use removed the rise among low users. Allcott found Opower's reports, which carry such signals plus conservation tips, did not raise use in any decile, though he could not tell which element was responsible."
+    },
+    {
+      "q": "Does the failure of the backfire effect mean corrections always work?",
+      "a": "No. It means they rarely make belief worse. They can still be ignored, fade over time or fail to reach the people who need them."
+    }
+  ],
+  "sources": [
+    {
+      "id": "schultz-2018",
+      "text": "Schultz, P. W., Nolan, J. M., Cialdini, R. B., Goldstein, N. J., & Griskevicius, V. (2018). The constructive, destructive, and reconstructive power of social norms: Reprise. Perspectives on Psychological Science, 13(2), 249-254. Read from the copy hosted at the University of Scranton.",
+      "url": "https://www.scranton.edu/faculty/nolan/pdfs/social-norms-reprise_perspectives_schultz-et-al2018.pdf",
+      "supports": "Describes the 2007 San Marcos field experiment: 290 households selected, 3 opted out; weekly feedback comparing use with similar neighbourhood households; low-consuming households given only the descriptive norm increased consumption, called a boomerang effect; low users who also received a smiley face did not.",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "nyhan-reifler-2010",
+      "text": "Nyhan, B., & Reifler, J. (2010). When corrections fail: The persistence of political misperceptions. Political Behavior, 32(2), 303-330. Read from the copy hosted at UNC Chapel Hill.",
+      "url": "https://fbaum.unc.edu/teaching/articles/PolBehavior-2010-Nyhan.pdf",
+      "supports": "Coins the backfire effect: individuals who receive unwelcome information may not simply resist it but come to support their original opinion even more strongly.",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "swire-thompson-2020",
+      "text": "Swire-Thompson, B., DeGutis, J., & Lazer, D. (2020). Searching for the backfire effect: Measurement and design considerations. Journal of Applied Research in Memory and Cognition, 9(3), 286-299.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7462781",
+      "supports": "States that the backfire effect has also been referred to as the boomerang effect, and that the term only applies when a correction increases misinformation belief relative to a pre-correction or no-correction baseline.",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "byrne-hart-2009",
+      "text": "Byrne, S., & Hart, P. S. (2009). The boomerang effect: A synthesis of findings and a preliminary theoretical framework. Annals of the International Communication Association (Communication Yearbook), 33(1), 3-37. Abstract read at the publisher.",
+      "url": "https://academic.oup.com/anncom/article/33/1/3/7885513",
+      "supports": "Reviews boomerang effects broadly defined, as messages with a specific intent that backfire and increase the attitude or behaviour targeted for change; identifies two paths, attending to the wrong elements of a message, or processing it as intended and then resisting.",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "allcott-2011",
+      "text": "Allcott, H. (2011). Social norms and energy conservation. Journal of Public Economics, 95(9-10), 1082-1095. Read from the author's copy hosted at UC Berkeley.",
+      "url": "https://eml.berkeley.edu/~saez/course131/allcott2011.pdf",
+      "supports": "Notes that social psychologists call such unintended consequences boomerang effects, citing Clee and Wicklund (1980); finds treatment effects above 6% in the highest decile and near zero in the lowest, with no increase in use, so Opower's reports do not cause a descriptive norm boomerang; attributes this to the tips or other injunctive elements, not the labels.",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "nyhan-2021",
+      "text": "Nyhan, B. (2021). Why the backfire effect does not explain the durability of political misperceptions. Proceedings of the National Academy of Sciences, 118(15), e1912440117.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8053951/",
+      "supports": "States that subsequent research suggests backfire effects are extremely rare in practice and that corrective information is typically at least somewhat effective at increasing belief accuracy.",
+      "checked": "2026-12-09"
+    }
+  ],
+  "writtenAt": "2026-12-09",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

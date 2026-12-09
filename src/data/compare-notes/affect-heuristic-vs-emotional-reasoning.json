@@ -1,0 +1,58 @@
+{
+  "answer": "The affect heuristic is about the feeling attached to a thing: if nuclear power feels bad, it seems both riskier and less useful. Emotional reasoning is about the feeling inside the person judging: I feel anxious, so there must be danger. One reads a tag on the object. The other reads one's own state as evidence about the world.",
+  "difference": [
+    "The affect heuristic comes from risk research on ordinary people. Slovic and colleagues describe images in the mind as tagged with positive or negative feeling, and people consulting that overall impression instead of weighing pros and cons. Its signature is that risk and benefit judgements move together in opposite directions. If you like a technology, you rate its risks low and its benefits high, though in the world the two tend to go together.",
+    "Emotional reasoning comes from clinical psychology. Gangemi, Dahò and Mancini define it as taking one's emotions as information about external events, even when the emotion was not caused by the situation being judged. The classic form is the anxious patient who reasons from a racing heart to a threat in the room. The feeling is a reaction in the judge, and it is treated as a reading of the situation.",
+    "So the line falls at where the feeling sits and what it is used for. In the affect heuristic, the feeling is about the target and it stands in for weighing its attributes. In emotional reasoning, the feeling is a current state of the person and it stands in for evidence. A person with no anxiety at all can still use the affect heuristic on a food additive they dislike. A person can show emotional reasoning about a situation they have no settled feeling towards.",
+    "Both are recorded here as mixed. The risk-benefit pattern behind the affect heuristic has held in repetitions, while a related long-odds prediction reversed in a large replication. Emotional reasoning keeps turning up in anxious and fearful groups, but the original claim that it marks patients off from everyone else has not held, since non-clinical children and students also show it."
+  ],
+  "case": "Hypothetical: a commuter with panic attacks feels her heart pound on a packed underground train and rates the journey as dangerous. Emotional reasoning predicts that her danger rating tracks her anxiety: on a calm day, the same train with the same safety record would seem safer to her. The affect heuristic makes a different prediction. It is about her standing feeling towards the Underground as a thing. If she were told how much the network does for the city, a fact about benefit that says nothing about safety, her rating of its risk should drop. Emotional reasoning does not predict that benefit information should move her at all.",
+  "study": {
+    "text": "The two research lines use different designs, and the designs show the split. Arntz, Rauner and van den Hout (1995), as summarised by Gangemi and colleagues, gave scripts in which objective danger and the protagonist's anxious response were varied separately. Anxious patients inferred danger from the anxious response, while controls relied mainly on the objective facts. Finucane and colleagues (2000), as described by Slovic and co-authors, instead gave ordinary participants information that raised or lowered the benefit or the risk of a technology. Changing one shifted the other, though there was no logical link. One design tests a person's own emotion as evidence. The other tests a feeling about the object.",
+    "source": "gangemi-2021"
+  },
+  "confusion": "Both say that feelings stand in for facts, and the literatures borrow from the same roots. Gangemi and colleagues use emotional reasoning, ex-consequentia reasoning and affect-as-information as near synonyms, and affect-as-information comes from Schwarz and Clore's work with healthy people. Slovic and colleagues, for their part, cite Gasper and Clore when they describe how people differ in their reliance on feeling. So the words overlap. The difference is in what each was built to explain. Emotional reasoning is a label from cognitive therapy, used for a pattern that keeps anxiety going. The affect heuristic is a label from decision research, used for a shortcut that is often efficient and sometimes misleads.",
+  "test": {
+    "q": "A shopper who has always liked a brand of energy drink reads that it has a strong caffeine kick, and decides it must also be fairly safe. She feels nothing in particular while reading. Which is it?",
+    "a": "The affect heuristic. Her standing liking for the product shaped her risk judgement. No present emotion was being read as a sign of danger or safety."
+  },
+  "faqs": [
+    {
+      "q": "Is emotional reasoning a cognitive distortion?",
+      "a": "Cognitive therapy treats it as one. Gangemi and colleagues describe it as a factor that keeps a disorder going and a target for treatment, and quote Beck, Emery and Greenberg on anxious patients who use their feelings to validate their thoughts, which starts a vicious circle."
+    },
+    {
+      "q": "Is the affect heuristic always a mistake?",
+      "a": "No. Slovic and colleagues argue that consulting an overall feeling is often easier and more efficient than weighing reasons, and that analysis cannot work well without guidance from affect. It misleads when the feeling does not track the real risks and benefits."
+    },
+    {
+      "q": "Can time pressure make people lean on feelings more?",
+      "a": "For the affect heuristic, yes. Finucane and colleagues found the inverse link between perceived risk and benefit grew stronger under time pressure, when there was less room for deliberation."
+    }
+  ],
+  "sources": [
+    {
+      "id": "slovic-2005",
+      "text": "Slovic, P., Peters, E., Finucane, M. L., & MacGregor, D. G. (2005). Affect, risk, and decision making. Health Psychology, 24(4, Suppl.), S35-S40. Read from the authors' manuscript in the University of Oregon Scholars' Bank.",
+      "url": "https://scholarsbank.uoregon.edu/xmlui/bitstream/handle/1794/22607/Slovic_538.pdf?sequence=1",
+      "supports": "Images are tagged with affect and people consult the affect pool instead of weighing pros and cons; risk and benefit are positively correlated in the world but negatively in judgements; Finucane et al. (2000) showed that information about benefit changed perceived risk and vice versa with no logical link, and that the inverse relation grew under time pressure; analytic reasoning needs guidance from affect; cites Gasper and Clore (1998) on individual differences.",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "gangemi-2021",
+      "text": "Gangemi, A., Dahò, M., & Mancini, F. (2021). Emotional reasoning and psychopathology. Brain Sciences, 11(4), 471.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8068126",
+      "supports": "Defines emotional reasoning, ex-consequentia reasoning and affect-as-information as terms for taking one's emotions as information about external events even when the emotion is not generated by the situation; reports that in Arntz et al. (1995) anxious patients inferred danger from their anxious response while normal controls inferred danger mainly from objective information; quotes Beck, Emery and Greenberg on anxious patients using feelings to validate thoughts; describes emotional reasoning as a maintenance factor and a treatment target in cognitive therapy.",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "skagerlund-2020",
+      "text": "Skagerlund, K., Forsblad, M., Slovic, P., & Västfjäll, D. (2020). The affect heuristic and risk perception: Stability across elicitation methods and individual cognitive abilities. Frontiers in Psychology, 11, 970.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7303353",
+      "supports": "Defines the affect heuristic as making judgements from representations of objects or events marked with valenced affect; reports that Alhakami and Slovic (1994) found an inverse relation between judged risks and benefits, and that favourable information in Finucane et al. (2000) raised judged benefit while lowering judged risk.",
+      "checked": "2026-12-09"
+    }
+  ],
+  "writtenAt": "2026-12-09",
+  "author": "Krishna Chagti, The Bias Atlas"
+}
