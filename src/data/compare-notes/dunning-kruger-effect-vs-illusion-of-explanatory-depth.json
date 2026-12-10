@@ -1,0 +1,54 @@
+{
+  "answer": "The Dunning-Kruger effect says the weakest performers misjudge themselves most, because judging a skill takes the skill. The illusion of explanatory depth says most people overrate how well they understand how things work, and find out when asked to explain. The first is a gap that is widest at the bottom; the second is a drop nearly everyone shows.",
+  "difference": [
+    "Kruger and Dunning's claim compares people with each other. Participants sit a test, are ranked, and estimate their own rank. The striking result is at the bottom, where low scorers place themselves well above where they finished. The explanation offered is a missing skill: the knowledge needed to answer well is also the knowledge needed to notice a wrong answer.",
+    "Rozenblit and Keil's claim compares a person with themselves. Participants rate how well they understand a zip or a cylinder lock, write out a step-by-step causal explanation, and rate again. The second rating is lower, and in their first study nearly all participants showed the drop. The explanation offered is about the kind of knowledge, not the kind of person. Explanations have hidden layers, people rarely have to produce them, and a visible mechanism can make the whole feel understood. The drop was much smaller for facts such as capital cities.",
+    "That gives two clear lines. Dunning-Kruger is tied to low ability in a domain, while the illusion of explanatory depth is tied to causal knowledge and appears across ability levels. Dunning-Kruger is measured by comparing a guess with a score; the illusion is measured by a change in self-rating after a real attempt to explain. Rozenblit and Keil said directly that they saw their illusion as separate from the self-image overconfidence that Kruger and Dunning had documented.",
+    "The evidence splits differently too. The basic rating drop repeats across later studies; what has failed is a later claim that explaining policies makes people politically moderate. For Dunning-Kruger the dispute is about interpretation. Krueger and Mueller argued that regression to the mean and the better-than-average effect produce the pattern with no deficit at all, and Kruger and Dunning replied that unreliable tests drove that conclusion. A drop within the same person after explaining is less exposed to the regression argument, because participants are not first grouped by an extreme score."
+  ],
+  "case": "Hypothetical: a cycling club asks members to rate how well they understand how a bicycle's gears change, then to write out the steps, then to rate again. A Dunning-Kruger account predicts that the members whose explanations are weakest will have overrated themselves most, and that those who explain well will have rated themselves about right. An explanatory-depth account predicts a fall in ratings for most members, including keen riders who use their gears every day but have never had to explain a derailleur, because riding is not explaining. If ratings fall for nearly everyone, the second account fits better. If the gap sits mostly with the weakest explainers, the first does.",
+  "study": {
+    "text": "Rozenblit and Keil (2002) ran their device procedure with 16 students at a nonselective state university and compared them with 49 Yale students from their first two studies. Ratings fell in both groups. The fall was larger at the regional university, mainly because those students started nearly a point higher. The authors designed this as a check on whether elite students are unusually arrogant, not as a test of ability, and it should not be read as one. What it shows is that the illusion was not confined to one population, while their later studies showed it shrank sharply for factual knowledge.",
+    "source": "rozenblit-keil-2002"
+  },
+  "confusion": "Both end with someone finding out they knew less than they thought, and both get summarised as 'people overestimate themselves'. The famous Dunning-Kruger graph and the moment of failing to explain a zip feel like the same lesson. Popular use also stretches Dunning-Kruger to cover any confident ignorance, which swallows the explanatory-depth finding. The difference is in the comparison. Dunning-Kruger asks how far a person's guess sits from their score, and who is furthest out. Explanatory depth asks how a person's own rating changes once they try to explain.",
+  "test": {
+    "q": "Asked to write out how a flush toilet refills, a well-read architect rates her understanding lower afterwards than she did before. Which effect does this show?",
+    "a": "The illusion of explanatory depth. The evidence is her own rating falling after explaining, not her rank against other people."
+  },
+  "faqs": [
+    {
+      "q": "Is the illusion of explanatory depth just overconfidence?",
+      "a": "In a narrow sense the first rating is higher than the person can back up. Rozenblit and Keil argued it is more specific than general overconfidence, because the drop was far smaller for knowing capital cities, where overall ratings were similar to those for devices. It is a feature of how-it-works knowledge."
+    },
+    {
+      "q": "Can I check myself for the illusion of explanatory depth?",
+      "a": "Yes, with the method from the studies. Rate how well you understand something, write out the causal steps in order without notes, then rate again. In the original work, ratings rose again after people read an expert explanation, so the drop was not just a general loss of confidence."
+    }
+  ],
+  "sources": [
+    {
+      "id": "rozenblit-keil-2002",
+      "text": "Rozenblit, L., & Keil, F. (2002). The misunderstood limits of folk science: An illusion of explanatory depth. Cognitive Science, 26(5), 521-562.",
+      "url": "https://cogdevlab.yale.edu/sites/default/files/files/rozenblit%20&%20keil%20%202002.pdf",
+      "supports": "Self-rated understanding fell after writing explanations, with nearly all Study 1 participants showing drops and ratings rising after an expert description; the illusion is far stronger for explanatory knowledge than for facts such as capital cities; Study 3 replicated it with 16 students at a nonselective university, larger there because initial ratings were higher; the authors argue it is separate from general self-image overconfidence, citing Kruger and Dunning (1999).",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "kruger-dunning-1999",
+      "text": "Kruger, J., & Dunning, D. (1999). Unskilled and unaware of it: How difficulties in recognizing one's own incompetence lead to inflated self-assessments. Journal of Personality and Social Psychology, 77(6), 1121-1134.",
+      "url": "https://doi.org/10.1037/0022-3514.77.6.1121",
+      "supports": "Participants in the bottom quartile on tests of humour, grammar and logic overestimated their performance, scoring at the 12th percentile on average while estimating the 62nd; the authors link this to deficits in metacognitive skill.",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "kruger-dunning-2002",
+      "text": "Kruger, J., & Dunning, D. (2002). Unskilled and unaware, but why? A reply to Krueger and Mueller (2002). Journal of Personality and Social Psychology, 82(2), 189-192.",
+      "url": "https://sites.lsa.umich.edu/sasi/wp-content/uploads/sites/275/2015/11/krugerdunning02.pdf",
+      "supports": "Krueger and Mueller attributed the pattern to a regression artefact plus the better-than-average effect; Kruger and Dunning replied that Krueger and Mueller used unreliable tests and that the regression account cannot explain their experimental data.",
+      "checked": "2026-12-10"
+    }
+  ],
+  "writtenAt": "2026-12-10",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

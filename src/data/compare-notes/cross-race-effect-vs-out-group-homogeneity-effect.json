@@ -1,0 +1,71 @@
+{
+  "answer": "The cross-race effect is a memory result: people recognise faces of their own race more accurately than faces of another race. The out-group homogeneity effect is a judgement: people rate members of another group as more alike than members of their own. One is scored by recognition accuracy, the other by estimates of how varied a group is.",
+  "difference": [
+    "The cross-race effect is tested with a recognition task. People study a set of faces, then pick them out from among new ones. Meissner and Brigham (2001) pooled 39 articles with nearly 5,000 participants and found a mirror pattern. Own-race faces drew more correct hits and fewer false alarms, and discrimination accuracy itself was better. That is a claim about how well faces are told apart and remembered. It says nothing about what the viewer thinks of the group.",
+    "The out-group homogeneity effect is about perceived variety inside a group, on traits, opinions or typicality. It applies to groups defined by age, nationality, occupation or a coin toss, where race and faces play no part. Linville, Fischer and Salovey (1989) found it for groups defined by age and nationality, and found no in-group and out-group difference for gender, where students knew people of both genders about equally well. Their account is familiarity: the more members you know, the more differences you see.",
+    "On evidence, the memory finding is on firmer ground. The cross-race effect has held in meta-analyses from Meissner and Brigham onwards, and its entry is marked replicated. Out-group homogeneity is marked mixed. It is real on average but small, and whether it appears depends on how it is measured and on which group has higher status. Some measures even find the reverse, with people seeing their own group as more uniform."
+  ],
+  "case": "Hypothetical: a supporter of one football club spends a charity match with a dozen fans of the rival club, all of her own ethnicity. The cross-race effect predicts nothing special here. The faces are own-race, so she should recognise them about as well as fans of her own side. Out-group homogeneity predicts that afterwards she will describe the rival fans as more alike in views and character than her own club's fans. Now reverse it. At a work conference she meets a dozen colleagues of another race, all in her own profession. Out-group homogeneity by profession predicts nothing, while the cross-race effect predicts she will mix up their faces more often.",
+  "study": {
+    "text": "Boldry, Gaertner and Quinn (2007) pooled 177 effect sizes from 173 samples and 12,078 participants and split the out-group homogeneity literature by measure. Of eleven measures, only two detected the effect on their own: percent estimates of stereotypic traits and face recognition, at d = -0.37. Face recognition was the largest pool, 64 effects, and draws on recognition studies such as Brigham and Barkowitz (1978), whose title asks whether 'they all look alike'. Global similarity ratings, the most direct way of asking how alike a group's members are, trended the other way and did not reach significance. So much of the support for out-group homogeneity comes from a recognition measure, while direct judgements of similarity found no reliable effect.",
+    "source": "boldry-2007"
+  },
+  "confusion": "The phrase 'they all look alike' is used for both, and it fits neither exactly. For faces, it suggests that other-race faces seem more similar, when what the cross-race effect measures is how often they are remembered correctly. For groups, it suggests a belief about uniformity that covers views and character, not looks. The literatures also overlap on paper, because out-group homogeneity research has counted face recognition among its measures. Even for faces, the two can come apart. Töredi and colleagues (2026) report conditions in which other-race faces were recognised less well than own-race faces but were rated as no more alike.",
+  "test": {
+    "q": "A manager says all the engineers on the other floor think the same way, though she can name each of them and has never mixed one up with another. Which effect is this?",
+    "a": "Out-group homogeneity. Her claim concerns how varied the group's views are, the group is defined by department, and her recognition is fine."
+  },
+  "faqs": [
+    {
+      "q": "Is the cross-race effect a sign of racial prejudice?",
+      "a": "Not in itself. It is a difference in recognition accuracy, scored in hits and false alarms, and no attitude measure is needed to produce it. Out-group homogeneity is also about perceived spread rather than liking. Either can occur alongside prejudice, but neither is a measure of it."
+    },
+    {
+      "q": "Does getting to know the other group reduce these effects?",
+      "a": "Somewhat, in both cases. For out-group homogeneity, Linville and colleagues found students saw more variety among classmates as a semester went on. For the cross-race effect, Singh and colleagues (2022) found more cross-race contact went with a smaller recognition deficit, but the link was weak, r = -.15, with some evidence that it is stronger for contact in childhood than in adulthood."
+    },
+    {
+      "q": "Is the cross-race effect the same as the other-race effect or own-race bias?",
+      "a": "Yes, those are names for the same recognition finding. Out-group homogeneity is a separate effect with its own literature, even though both are sometimes summed up by the same phrase."
+    }
+  ],
+  "sources": [
+    {
+      "id": "meissner-brigham-2001",
+      "text": "Meissner, C. A., & Brigham, J. C. (2001). Thirty years of investigating the own-race bias in memory for faces: A meta-analytic review. Psychology, Public Policy, and Law, 7(1), 3-35.",
+      "url": "https://doi.org/10.1037/1076-8971.7.1.3",
+      "supports": "39 articles, 91 samples, nearly 5,000 participants; mirror effect with more hits and fewer false alarms for own-race faces; significant own-race bias in discrimination accuracy and response criterion (abstract, read at OpenAlex).",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "boldry-2007",
+      "text": "Boldry, J. G., Gaertner, L., & Quinn, J. (2007). Measuring the measures: A meta-analytic investigation of the measures of outgroup homogeneity. Group Processes & Intergroup Relations, 10(2), 157-178.",
+      "url": "https://d-nb.info/1186499923/34",
+      "supports": "177 effect sizes, 173 samples, 12,078 participants; overall d = -.20; of 11 measures only percent estimate (d = -.31) and face recognition (d = -.37, k = 64) were reliable; global similarity d = .16, 95% CI -.03/.34; face-recognition studies include Brigham and Barkowitz (1978); some measures yield in-group homogeneity depending on status (postprint, Table 1).",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "linville-1989",
+      "text": "Linville, P. W., Fischer, G. W., & Salovey, P. (1989). Perceived distributions of the characteristics of in-group and out-group members: Empirical evidence and a computer simulation. Journal of Personality and Social Psychology, 57(2), 165-188.",
+      "url": "https://doi.org/10.1037/0022-3514.57.2.165",
+      "supports": "Greater familiarity leads to greater perceived differentiation and variability; in-group differences for age and nationality, none for gender; more variability perceived among classmates over a semester (abstract, read at OpenAlex).",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "singh-2022",
+      "text": "Singh, B., Mellinger, C., Earls, H. A., Tran, J., Bardsley, B., & Correll, J. (2022). Does cross-race contact improve cross-race face perception? A meta-analysis of the cross-race deficit and contact. Personality and Social Psychology Bulletin, 48(6), 865-887.",
+      "url": "https://doi.org/10.1177/01461672211024463",
+      "supports": "Meta-analytic contact and cross-race deficit relationship r = -.15 (Meissner and Brigham r = -.13); stronger for childhood than adult contact; strongest when contact is manipulated (abstract, read at OpenAlex).",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "toredi-2026",
+      "text": "Töredi, D., Mah, E. Y., Lall, M. K., Jin, H., Roads, B. D., & Tanaka, J. W. (2026). Differences between the perception and the recognition of cross-race faces. Cognition, 273, 106541.",
+      "url": "https://doi.org/10.1016/j.cognition.2026.106541",
+      "supports": "Some conditions showed a dissociation in which cross-race faces were recognised less well than same-race faces but were perceived as equally similar (abstract, read at Europe PMC; full text not obtained).",
+      "checked": "2026-12-10"
+    }
+  ],
+  "writtenAt": "2026-12-10",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

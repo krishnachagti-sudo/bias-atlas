@@ -1,0 +1,72 @@
+{
+  "answer": "An argument from ignorance rests a claim on missing evidence: nobody has shown it false, so it is true. Begging the question rests a claim on itself: the premise already assumes what is in dispute. The first offers weak or strong support depending on how hard anyone looked. The second offers no independent support at all.",
+  "difference": [
+    "The two faults sit in different places. In an argument from ignorance the premise is a report about evidence, or the lack of it: no toxic effects were found, nobody has proved there is no life on Mars. The question is how far that silence should move us. In begging the question the premise is the conclusion itself, reworded or hidden in an earlier step. The question is not how much the premise supports the conclusion, but whether it is a separate reason at all.",
+    "That gives each a different kind of fault. Arguments from ignorance are not valid in form, but they can be strong. A thorough search in a domain where the answer would have turned up is real evidence, as when a timetable that lists no stop at a station shows the train does not stop there. Begging the question is the reverse. The argument is often valid, since a conclusion follows trivially from itself. What is wrong is that it gives no one a reason to move from doubt to belief, so the complaint is about knowledge rather than logic.",
+    "So the repairs differ. Faced with an argument from ignorance, ask how hard anyone looked and whether the thing would have been found if it existed. Faced with begging the question, ask for a reason that someone who doubts the conclusion could accept without already agreeing.",
+    "Both entries are marked replicated, with caveats. For arguments from ignorance, the pattern a Bayesian account predicts has been found again, mostly by the group that proposed it. For circular arguments, the repeated finding is that young children prefer a non-circular argument to a circular one. Rips's adult result, set out below, has not been repeated by another group."
+  ],
+  "case": "Hypothetical: two claims about the same new medicine. A sales leaflet says it has no serious side effects 'because none have been reported'. That is an argument from ignorance, and its strength depends on facts about the search: how many patients took it, for how long, and whether anyone was collecting reports. With a large trial and good monitoring, it is fair evidence. With a few weeks on the market, it is close to none. A second leaflet says the medicine has no serious side effects 'because it is a side-effect-free formula'. No amount of extra data changes the verdict on that sentence. It restates the claim in other words, so a reader who doubted the claim has been given nothing new.",
+  "study": {
+    "text": "Hahn and Oaksford (2007) tested both fallacies inside one Bayesian framework in Psychological Review. They argued that the classic fallacies are argument forms whose strength depends on content, and ran experiments asking whether people's strength ratings of the argument from ignorance and of the circular argument respond to the factors a Bayesian account predicts. Earlier, Rips (2002) found that adults' direct judgements of circularity depended heavily on whether a claim was repeated and where it sat in the line of justification, and only minimally on whether it was grounded in agreed information. Judgements of how reasonable an argument was did take grounding into account.",
+    "source": "hahn-oaksford-2007"
+  },
+  "confusion": "Both are fallacies of shortcut: the arguer reaches a conclusion without doing the work of supporting it, and both often come up when someone says the other side must prove its case. Copi's textbook placed them in the same family, listing ad ignorantiam and petitio principii together among the informal fallacies of relevance. They also blend in real disputes. 'You cannot disprove it, so it stands' is an argument from ignorance, but if the only reason it is assumed to stand is the point at issue, the arguer is also begging the question. The test is what carries the weight: a failed search, or the claim itself.",
+  "test": {
+    "q": "A witness says she is honest, and when asked why the court should believe that, says: 'Because I am telling you so, and I never lie.' Argument from ignorance or begging the question?",
+    "a": "Begging the question. Her word is offered as the proof that her word can be trusted, so the premise assumes what is in dispute."
+  },
+  "faqs": [
+    {
+      "q": "Is absence of evidence ever evidence of absence?",
+      "a": "Yes, when someone looked properly and the thing would have shown up. Hahn, Oaksford and Bayindir (2005) set out when a negative test result is strong evidence, and use the example of a train timetable: if a stop is not listed, it is fair to infer the train does not stop there."
+    },
+    {
+      "q": "Does every valid argument beg the question, since the conclusion is contained in the premises?",
+      "a": "Logicians still disagree about why some valid arguments beg the question and others do not. Common answers look at whether the conclusion is new to the reasoner, or whether each key premise could be defended without first accepting the conclusion."
+    },
+    {
+      "q": "Is 'that begs the question' wrong when it means 'that raises the question'?",
+      "a": "It is a different use, not the fallacy. Rips (2002) recorded the shift. In logic, the phrase names the fault of assuming what is in dispute. In everyday speech it now often means that something invites a question, which is why the logical sense can be unclear in ordinary writing."
+    }
+  ],
+  "sources": [
+    {
+      "id": "hahn-oaksford-2007",
+      "text": "Hahn, U., & Oaksford, M. (2007). The rationality of informal argumentation: A Bayesian approach to reasoning fallacies. Psychological Review, 114(3), 704-732.",
+      "url": "https://doi.org/10.1037/0033-295X.114.3.704",
+      "supports": "Abstract (read via PubMed, PMID 17638503): begging the question and arguing from ignorance are given as examples of classical informal fallacies; the fallacies are argued to be argument forms that can be differentially strong depending on content; experiments test whether strength judgements of the argumentum ad ignorantiam, the circular argument and the slippery slope are affected by the factors a Bayesian account predicts.",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "rips-2002",
+      "text": "Rips, L. J. (2002). Circular reasoning. Cognitive Science, 26(6), 767-795.",
+      "url": "https://psychology.northwestern.edu/documents/faculty-publications/rips-circular-reasoning.pdf",
+      "supports": "Direct judgements of circularity depended heavily on repetition and on the structural role of claims but only minimally on grounding; judgements of reasonableness took repetition and grounding into account but were relatively insensitive to structural role. Also notes that in recent usage 'begging the question' has come to mean something more like raising the question or leaving it open.",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "hahn-oaksford-bayindir-2005",
+      "text": "Hahn, U., Oaksford, M., & Bayindir, H. (2005). How convinced should we be by negative evidence? Proceedings of the Annual Meeting of the Cognitive Science Society, 27, 887-892.",
+      "url": "https://escholarship.org/content/qt9p43b3xm/qt9p43b3xm_noSplash_76730a85c8ba13c9e11592927e461c2f.pdf",
+      "supports": "The argument from ignorance, 'drug A is not toxic because no toxic effects were observed', can be acceptable where a legitimate test has been performed, and its strength is given by negative test validity; Walton's timetable example shows epistemic closure licensing the inference that a train does not stop at an unlisted station.",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "hansen-sep",
+      "text": "Hansen, H. Fallacies. Stanford Encyclopedia of Philosophy (substantive revision 30 August 2024).",
+      "url": "https://plato.stanford.edu/entries/fallacies/",
+      "supports": "Versions of begging the question are not faulted for invalidity and should be thought of as epistemic rather than logical fallacies; Copi's informal fallacies of relevance include petitio principii and ad ignorantiam.",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "dowden-iep",
+      "text": "Dowden, B. Fallacies. Internet Encyclopedia of Philosophy.",
+      "url": "https://iep.utm.edu/fallacy/",
+      "supports": "Appeal to ignorance is fallacious where absence of evidence is not good enough evidence of absence, and would be proper only if proof attempts were thorough and a proof would be discoverable; it is an open question among logicians why some deductively valid arguments beg the question and others do not, with answers looking at psychological novelty or at whether a premise could be defended independently of the conclusion.",
+      "checked": "2026-12-10"
+    }
+  ],
+  "writtenAt": "2026-12-10",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

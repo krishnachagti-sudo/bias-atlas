@@ -1,0 +1,61 @@
+{
+  "answer": "The generation effect is the memory gain from producing an item yourself, from a cue and a rule, instead of reading it. The testing effect is the gain from recalling material you studied earlier instead of studying it again. Generating needs no past episode; a test asks you to think back to one. Both replicate, under different conditions.",
+  "difference": [
+    "Slamecka and Graf set up the classic generation task in 1978. Given a rule such as synonym, a cue word and a first letter, people produced the target, as in rapid and f giving fast, or read the complete pair. Generated words were remembered better on recognition and recall tests. The learner does not need to have met the word before. They need to produce it.",
+    "The testing effect compares two ways of spending time after study. Roediger and Karpicke had students read short prose passages and then either reread them or write down what they could recall, with no feedback. A week later, recall favoured the tested passages, though rereading had won on a test five minutes after learning. The contrast is between recovering a past study episode and being shown it again.",
+    "On the surface both reward producing an answer over receiving it, and recall usually involves some generating. Karpicke and Zaromb argued that the real difference is retrieval mode. A generation task can be solved by any route, like a puzzle, and does not ask the learner to think back. A test asks them to recover what happened in a particular study session. When they held the cues constant and changed only the instruction, the two effects came apart.",
+    "The evidence also behaves differently. Generation benefits often appear when generated and read items share one list but can vanish when each person does only one kind and the final test is free recall. Testing benefits have been found in both designs. Both effects are well replicated overall, so this is a difference in boundary conditions, not in whether either is real."
+  ],
+  "case": "In Karpicke and Zaromb's first experiment, 60 students read a list of 40 words. They then saw fragments such as l_v_ alongside a cue word. One group was told to complete each fragment with the first word that came to mind. A second group was told to use the same fragments to recall words from the earlier list. A third simply read the words again. Both fragment groups completed about the same share of fragments, 71% and 72%, at the same speed. On a later free recall test the generate group did no better than the readers, 28% against 27%, while the recall group reached 38%. A generation account treats the two fragment groups as doing the same thing. The retrieval-mode account predicts the gap that appeared.",
+  "study": {
+    "text": "Karpicke and Zaromb (2010) ran four experiments with fragment cues and manipulated only whether people were told to generate or to recall. Across final tests of free recall and recognition, initial recall produced better retention than initial generation. Both activities disrupted memory for the order of the list, but retrieval did more for memory of the individual items. Their conclusion is that intentional retrieval, not merely producing a word, gives testing its extra benefit. The design used single words, so how far it extends to prose is a separate question.",
+    "source": "karpicke-zaromb-2010"
+  },
+  "confusion": "The two tasks can look identical on paper. A card with a cue and a blank could be a generation trial or a retrieval trial, and the difference lies in what the learner is asked to do with it. Both are filed under active learning, and both get explained loosely as effort helping memory. Karpicke and Zaromb note that many authors lump the two together and that, before their work, there was no well-developed empirical or theoretical basis for separating them.",
+  "test": {
+    "q": "On the first day of a topic, before any lesson, a teacher hands out fragments such as ph_t_s_nth_s_s and asks pupils to fill in the words. Generation or testing?",
+    "a": "Generation. There is no earlier study episode to recall; the pupils produce the words from what they already know."
+  },
+  "faqs": [
+    {
+      "q": "Do learners know which one works?",
+      "a": "Not in the same way. In Roediger and Karpicke's second experiment, students who studied the passage four times were more confident about remembering it a week later than students who had been tested, yet recalled less. With generation the judgement can go the other way: Begg and colleagues found people rated generated words as more memorable than read ones, though the generated words were not in fact remembered better."
+    },
+    {
+      "q": "Which is the better revision method?",
+      "a": "For material already studied, testing has the broader base, including classroom studies. The word-level generation effect is reliable in the lab, but attempts to carry it over to longer texts have given mixed results. A self-test that asks you to think back to what you studied also involves producing the answer, so it covers the common ground."
+    }
+  ],
+  "sources": [
+    {
+      "id": "slamecka-graf-1978",
+      "text": "Slamecka, N. J., & Graf, P. (1978). The generation effect: Delineation of a phenomenon. Journal of Experimental Psychology: Human Learning and Memory, 4(6), 592-604.",
+      "url": "https://andymatuschak.org/prompts/Slamecka1978.pdf",
+      "supports": "Across five experiments, words generated by participants from a rule, a stimulus word and a letter (for example synonym, rapid, f) were remembered better than the same words read, on recognition and recall measures.",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "roediger-karpicke-2006",
+      "text": "Roediger, H. L., III, & Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. Psychological Science, 17(3), 249-255.",
+      "url": "https://psychology.ecu.edu/wp-content/pv-uploads/sites/216/2019/03/Roediger-Karpicke-2006.pdf",
+      "supports": "Students who took free-recall tests without feedback on prose passages retained more on delayed tests than students who restudied, while restudying won at 5 minutes; in Experiment 2 repeated studiers were more confident they would remember the passage in a week.",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "karpicke-zaromb-2010",
+      "text": "Karpicke, J. D., & Zaromb, F. M. (2010). Retrieval mode distinguishes the testing effect from the generation effect. Journal of Memory and Language, 62(3), 227-239.",
+      "url": "https://learninglab.psych.purdue.edu/downloads/2010/2010_Karpicke_Zaromb_JML.pdf",
+      "supports": "With cues held constant and only the generate or recall instruction varied, initial recall produced better retention than initial generation; in Experiment 1 (60 students, pure lists) final free recall was .27 read, .28 generate and .38 recall, with initial completion .71 and .72; the authors note many researchers lump the two effects together.",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "begg-1991",
+      "text": "Begg, I., Vinski, E., Frankovich, L., & Holgate, B. (1991). Generating makes words memorable, but so does effective reading. Memory & Cognition, 19(5), 487-497.",
+      "url": "https://link.springer.com/content/pdf/10.3758/BF03199571.pdf",
+      "supports": "Subjects thought they would remember more generated items than read items, but the generated items were not actually remembered better than the read ones.",
+      "checked": "2026-12-10"
+    }
+  ],
+  "writtenAt": "2026-12-10",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

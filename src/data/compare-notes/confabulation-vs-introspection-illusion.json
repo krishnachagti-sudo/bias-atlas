@@ -1,0 +1,71 @@
+{
+  "answer": "Confabulation is about content: a person gives a sincere, confident account of why they acted that does not match what drove them. The introspection illusion is about weighting: people treat their own inner reports as strong evidence about themselves while judging others by behaviour. The first says the report can be wrong. The second says people overrate it.",
+  "difference": [
+    "Confabulation is a claim about accuracy. Nisbett and Wilson (1977) argued that people have little or no direct introspective access to the processes behind their judgements, and that when asked why they did something they answer from implicit theories about what plausibly causes what. Choice blindness made the point at the level of the single person: people explained choices they had not made, with reasons tied to the option they had rejected.",
+    "The introspection illusion is a claim about how evidence is weighed. Pronin (2009) gives it four parts: heavy weighting of introspection when judging oneself, no such weighting when judging others, disregard of one's own behaviour, and unequal value placed on one's own and other people's introspections. The first part is the defining one. Pronin applies it both when introspection turns up something, such as good intentions, and when it turns up nothing, as when a bias leaves no conscious trace and the silence is read as proof of fairness.",
+    "So the two can come apart. A person can confabulate without the illusion, if they hold their own explanation loosely. A person can show the illusion without confabulating, if they report their intentions accurately but give those intentions more weight than what they did. The evidence is stronger for the first claim in a narrow sense: choice blindness shows false reasons directly, though how often switches go unnoticed varies a lot between studies. The introspection illusion as a mechanism has fared worse. In Mandel and colleagues' 2022 test, the self and other pattern Pronin and Kugler reported did not reappear, and the introspection measure explained about 1% of the variation in the bias blind spot."
+  ],
+  "case": "Hypothetical: a hiring manager scores a candidate from her own university highly and says it was the quality of the answers. The two ideas ask different questions about her. Confabulation asks whether her stated reason is what drove the score; perhaps the shared university did the work and she cannot see it. The introspection illusion asks how she judges whether she was biased at all. It predicts she will look inward, find no felt favouritism, and conclude she was fair, while judging a colleague who made the same call by the outcome alone. The first is about a wrong account of a cause. The second is about which evidence she counts.",
+  "study": {
+    "text": "Pronin and Kugler (2007) found that people relied on introspective information more than behavioural information when assessing their own bias, but not when assessing others. The gap was not only a matter of access: the blind spot persisted when observers were given the actor's introspections to read. That separates the illusion from confabulation, because the issue was not whether the reports were wrong but how much they were trusted. Mandel and colleagues (2022) later failed to find the same crossover in self and other strategy ratings.",
+    "source": "pronin-kugler-2007"
+  },
+  "confusion": "They share an origin. Pronin builds her account on Nisbett and Wilson's argument that people have access to the contents of their minds but not to the processes behind them, and Pronin and Kugler drew on Nisbett and Wilson's studies in their own materials. Both ideas also involve looking inward and getting something wrong. The difference is in where the error sits. Confabulation puts it in the report. The introspection illusion puts it in the trust placed in the report, especially compared with the trust placed in other people's.",
+  "test": {
+    "q": "A manager says he was not swayed by a supplier's gifts because he felt no pull towards them, yet he is sure a rival who took the same gifts was swayed. Which idea fits best?",
+    "a": "The introspection illusion. He treats the absence of a felt motive as evidence about himself and judges the rival by behaviour. Nothing here shows he misreported a cause."
+  },
+  "faqs": [
+    {
+      "q": "Is the introspection illusion the same as the bias blind spot?",
+      "a": "No. The bias blind spot is the pattern of seeing oneself as less biased than others. Pronin and Kugler proposed the introspection illusion as one source of it. Mandel and colleagues found that an introspection bias score did not predict the blind spot once cognitive ability and open-minded thinking were included, and questioned whether it is a principal mechanism."
+    },
+    {
+      "q": "Does confabulation mean introspection is always wrong?",
+      "a": "No. Nisbett and Wilson expected reports to be accurate when the real influence is salient and is also a plausible cause. Reports go wrong when the influence is easy to miss or seems an unlikely cause, such as where an item sits in a row."
+    },
+    {
+      "q": "Can learning about these effects reduce them?",
+      "a": "In one of Pronin and Kugler's studies, participants who first read about the role of nonconscious processes in judgement stopped denying that they were more susceptible to bias than their peers. That is a single short-term result, not evidence of a lasting change."
+    }
+  ],
+  "sources": [
+    {
+      "id": "nisbett-wilson-1977",
+      "text": "Nisbett, R. E., & Wilson, T. D. (1977). Telling more than we can know: Verbal reports on mental processes. Psychological Review, 84(3), 231-259.",
+      "url": "https://home.csulb.edu/~cwallis/382/readings/482/nisbett%20saying%20more.pdf",
+      "supports": "There may be little or no direct introspective access to higher order cognitive processes; reports are based on a priori, implicit causal theories; accurate reports occur when influential stimuli are salient and plausible causes, and not otherwise. Includes the position effect with identical stockings.",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "johansson-2005",
+      "text": "Johansson, P., Hall, L., Sikström, S., & Olsson, A. (2005). Failure to detect mismatches between intention and outcome in a simple decision task. Science, 310(5745), 116-119.",
+      "url": "https://www.lucs.lu.se/fileadmin/user_upload/lucs/2011/01/Johansson-et-al.-2005-Failure-to-Detect-Mismatches-Between-Intention-and-Outcome-in-a-Simple-Decision-Task.pdf",
+      "supports": "Participants failed to notice that the face they received was not the one they chose, and offered reasons for the choice; some reasons referred to features unique to the face they ended up with.",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "pronin-kugler-2007",
+      "text": "Pronin, E., & Kugler, M. B. (2007). Valuing thoughts, ignoring behavior: The introspection illusion as a source of the bias blind spot. Journal of Experimental Social Psychology, 43(4), 565-578.",
+      "url": "https://drive.google.com/file/d/1l-V8H_PMStkc3nk6PzFLbSulOKQnPrlt/view",
+      "supports": "Participants considered introspective information more than behavioural information for assessing bias in themselves but not others; the blind spot persisted when observers had access to the actor's introspections; only after being educated about nonconscious processes did participants cease denying their relative susceptibility to bias. Cites Nisbett and Wilson for lack of access to mental processes.",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "pronin-2009",
+      "text": "Pronin, E. (2009). The introspection illusion. In M. P. Zanna (Ed.), Advances in Experimental Social Psychology, Vol. 41 (pp. 1-67). Academic Press.",
+      "url": "https://drive.google.com/file/d/1KqR7re4dm7tXIZM7157mneJ0uoy3sPEC/view",
+      "supports": "Four components: introspective weighting (most defining), self-other asymmetry, behavioural disregard, differential valuation. The illusion applies both when introspection yields content such as good intentions and when it yields an absence of information, such as no felt motive to be biased.",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "mandel-2022",
+      "text": "Mandel, D. R., Collins, R. N., Walker, A. C., Fugelsang, J. A., & Risko, E. F. (2022). Hypothesized drivers of the bias blind spot: Cognitive sophistication, introspection bias, and conversational processes. Judgment and Decision Making, 17(6), 1392-1421.",
+      "url": "https://sjdm.org/~baron/journal/22/220208/jdm220208.pdf",
+      "supports": "Did not find Pronin and Kugler's crossover pattern; the introspection bias score correlated r = .11 with the blind spot (about 1% of variance) and was not a significant predictor alongside cognitive ability and actively open-minded thinking; the authors question whether introspection bias is a principal mechanism.",
+      "checked": "2026-12-10"
+    }
+  ],
+  "writtenAt": "2026-12-10",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

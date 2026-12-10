@@ -1,0 +1,65 @@
+{
+  "answer": "The gambler's fallacy expects a correction that never comes: after a run in a fair, independent game, the other outcome is thought to be due. The regression fallacy misreads a return that does come: extreme scores drift back towards the average by chance, and people credit the drift to whatever they did in between.",
+  "difference": [
+    "The two errors face each other across the same statistical fact. In a fair game the best forecast for the next trial is the long-run average, whatever happened before. The gambler's fallacy forecasts past the average, on the far side: after six reds, black is thought likelier than usual. Regression says something milder. If you pick out cases for an extreme first score on a measure that is partly luck, their second score will on average sit nearer the mean. Not on the far side of it, and not by any force. Just nearer.",
+    "So the gambler's fallacy is a false belief about chance, and the regression fallacy is a false explanation of a true pattern. The first predicts something that does not happen. The second sees something that does happen and invents a cause for it. Tversky and Kahneman put both under representativeness in 1974, yet in opposite directions. People expect a random sequence to correct itself when it cannot, and fail to expect regression where it is bound to occur.",
+    "There is a second line. Regression is about a group selected for being extreme, and it needs two measures that correlate imperfectly. It says nothing about which individual will fall back. The gambler's fallacy is about one process with no memory, and its error is a claim about the next trial.",
+    "The evidence is uneven on both sides. The gambler's fallacy entry is marked mixed: betting against long streaks turns up in casinos and in some decisions by judges and umpires, while one casino game shows the opposite habit. The regression fallacy entry is marked failed, because a 2024 repeat of the classic prediction problem found most people did regress their forecasts. The causal half, crediting regression to a treatment, rests largely on reports such as the flight instructors' and has thinner direct testing."
+  ],
+  "case": "A documented case: Daniel Kahneman's account of teaching Israeli Air Force flight instructors. One instructor said that cadets he praised for a clean manoeuvre usually did worse next time, and cadets he shouted at usually did better. That is the regression fallacy: the instructor's feedback followed the extreme performance, and the drift back was credited to the feedback. A gambler's-fallacy reading would be different. It would say a cadet with three clean runs is now due a bad one, whatever anyone says. Regression makes no such promise about one cadet. It predicts only that a group picked for their best attempt will, on average, do a little less well next time. Kahneman then had participants toss coins at a target behind their backs with no feedback, and those who did best the first time mostly did worse on the second.",
+  "study": {
+    "text": "Tversky and Kahneman (1974), in their Science paper on heuristics, treat the two side by side and show they run in opposite directions. Of the gambler's fallacy they write that chance is commonly viewed as a self-correcting process, when in fact deviations are not corrected but merely diluted. Of regression they write that people do not expect it in many contexts where it is bound to occur, and that when they notice it they often invent spurious causal explanations. Their flight-training example shows the result: praise looks harmful and criticism helpful by regression alone.",
+    "source": "tversky-kahneman-1974"
+  },
+  "confusion": "Both are about extremes giving way to something more ordinary, and both are taught with streaks, coins and sport, so they sound like one idea. Everyday phrases blur them further. 'It will even out' can mean the gambler's false belief that the coin owes you tails, or the true point that a lucky top score will probably not be repeated. The shared word 'mean' does not help. The difference is whether the process has memory, whether cases were selected for being extreme, and whether someone is claiming a cause.",
+  "test": {
+    "q": "A school puts its ten lowest scorers on a mock exam into a booster class, and their next mock scores rise. The head says the booster class works. Which error is at risk here?",
+    "a": "The regression fallacy. Pupils chosen for their lowest scores would tend to score higher next time anyway, so the rise alone cannot show the class worked."
+  },
+  "faqs": [
+    {
+      "q": "Does regression to the mean mean a top performer will now do worse than average?",
+      "a": "No. It predicts a move towards the average, not past it. Galton's 1886 data on heights showed this: children of unusually tall or short parents were, on average, about two thirds as far from the mean as their parents' average height."
+    },
+    {
+      "q": "Is it ever reasonable to change your guess after a long streak?",
+      "a": "Yes, if you are not sure the game is fair. A long run of heads is some evidence that the coin favours heads. That points the other way from the gambler's fallacy, towards more of the same, not a reversal."
+    },
+    {
+      "q": "How do you tell a real effect from regression?",
+      "a": "Compare with a group that was selected the same way and did not get the treatment. If both groups move back towards the mean by the same amount, the treatment did nothing that the before and after numbers can show."
+    }
+  ],
+  "sources": [
+    {
+      "id": "tversky-kahneman-1974",
+      "text": "Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. Science, 185(4157), 1124-1131.",
+      "url": "https://sites.stat.washington.edu/peter/498.Sp16/Tversky.pdf",
+      "supports": "Treats the gambler's fallacy as a consequence of local representativeness, with chance seen as a self-correcting process when deviations are merely diluted; separately states that people do not expect regression where it is bound to occur and invent spurious causal explanations for it, with the flight-training example.",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "kahneman-2003",
+      "text": "Kahneman, D. (2003). Autobiography. In T. Frangsmyr (Ed.), Les Prix Nobel: The Nobel Prizes 2002. Nobel Foundation.",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/biographical/",
+      "supports": "An Air Force flight instructor said praised cadets usually did worse on the next attempt at an aerobatic manoeuvre and shouted-at cadets did better; Kahneman then had participants toss coins at a target behind their backs, and those who did best first mostly deteriorated on the second try.",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "galton-1886",
+      "text": "Galton, F. (1886). Regression towards mediocrity in hereditary stature. Journal of the Anthropological Institute of Great Britain and Ireland, 15, 246-263.",
+      "url": "https://galton.org/essays/1880-1889/galton-1886-jaigi-regression-stature.pdf",
+      "supports": "States the law of regression: the height deviation of the offspring is, on average, two thirds of the height deviation of its mid-parentage.",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "dowden-iep",
+      "text": "Dowden, B. Fallacies. Internet Encyclopedia of Philosophy.",
+      "url": "https://iep.utm.edu/fallacy/",
+      "supports": "Defines the gambler's fallacy for a coin known to be fair and notes that five heads from a coin not known to be fair can properly raise the probability of heads; defines the regression fallacy as mistaking regression to the mean for a sign of a causal connection.",
+      "checked": "2026-12-10"
+    }
+  ],
+  "writtenAt": "2026-12-10",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

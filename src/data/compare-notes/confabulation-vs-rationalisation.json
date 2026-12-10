@@ -1,0 +1,64 @@
+{
+  "answer": "Confabulation is a sincere but ill-grounded account given when the real cause of a memory or choice is out of reach, so the gap is filled with something plausible. Rationalisation is reasoning built after a verdict to defend it. The first is explaining without access. The second is justifying a conclusion already held. One report can be both.",
+  "difference": [
+    "Confabulation is defined by what the speaker lacks. In the clinical sense it is a symptom of memory disorders: a patient fills a gap with a false memory and means it. Bortolotti (2018) carries the word over to healthy people who explain a choice while unaware of what drove it, such as a priming effect, and who offer an ill-grounded account in good faith. Nothing in that definition needs a motive. The speaker does not have the true cause, so a plausible one takes its place.",
+    "Rationalisation is defined by order and purpose. A verdict comes first and the reasons are gathered afterwards to support it. Haidt (2001) described moral reasoning this way, as a lawyer building a case rather than a judge looking for the truth. The person may know exactly what they concluded and even feel the gut reaction behind it. What goes wrong is that the stated reasons did not produce the verdict and were picked for how well they defend it.",
+    "So the line falls between explaining and justifying. Bortolotti makes the point with the stocking study: a shopper asked why she chose a pair can hear the question as a request for causes or as a request for good reasons, and the same answer fails in a different way under each reading. The evidence that a stated reason can come apart from the real cause is firmer on the confabulation side, because choice blindness can show that a report is about an option the person did not pick. Rationalisation rests mainly on moral dumbfounding, where whether the judgement came first is still argued over. Both entries are marked mixed, and neither line of work says how often ordinary reasons are built after the fact."
+  ],
+  "case": "Johansson and colleagues (2005) asked people to pick the more attractive of two faces, then secretly handed them the face they had rejected and asked why they chose it. The two ideas predict different reports here. If people were defending a verdict they had reached, they would defend the face they actually picked, and the swapped photo should jar. A confabulation account predicts they will explain whatever is in front of them. Most switches went unnoticed, and some reasons named features found only on the rejected face. Other reports described the face originally chosen, which is the trace a real verdict would leave.",
+  "study": {
+    "text": "Nisbett and Wilson (1977) asked passers-by to judge four identical pairs of nylon stockings. The right-most pair was preferred over the left-most by almost four to one, yet no one mentioned position and virtually all denied it when asked. In other studies, observers who only read a description of the set-up predicted the same wrong causes that participants reported. That pattern points to confabulation from shared theories about what plausibly causes a choice. Nobody had a verdict worth defending about identical stockings.",
+    "source": "nisbett-wilson-1977"
+  },
+  "confusion": "Both end with a confident reason that is not the real one, and from the outside the two look identical. The motive that marks rationalisation cannot be seen in the sentence itself. The literatures also lean on the same classic: Haidt's case that people cannot say how they reached a moral judgement cites Nisbett and Wilson, the paper that work on everyday confabulation builds on. Everyday speech adds to the blur, since 'rationalising' is used for any excuse, and 'confabulating' sounds like a polite word for making things up.",
+  "test": {
+    "q": "A shopper says she chose a kettle because it looked sturdier. In fact it was simply placed at eye level, and she has no stake in the choice. Confabulation or rationalisation?",
+    "a": "Confabulation. She cannot see the real cause and fills the gap with a plausible one, and there is no prior verdict she is protecting."
+  },
+  "faqs": [
+    {
+      "q": "Is confabulation the same as lying?",
+      "a": "No. In both the clinical and the everyday sense the speaker is sincere and has no intention to deceive. Bortolotti lists sincerity as a feature shared by patients with memory impairments and healthy people explaining their choices."
+    },
+    {
+      "q": "Can confabulating ever be useful?",
+      "a": "Bortolotti (2018) argues it can. When people lack the information that would make their explanation accurate, offering some explanation can support their sense of themselves as competent and coherent agents. The cost is that the ill-grounded explanation often leads them to adopt further ill-grounded beliefs."
+    },
+    {
+      "q": "Does rationalisation only apply to moral judgements?",
+      "a": "The idea is general, but the experiments that test it have mostly used a few moral stories, such as Haidt's vignette about two siblings, Julie and Mark. Whether ordinary non-moral choices are justified after the fact in the same way has been studied far less."
+    }
+  ],
+  "sources": [
+    {
+      "id": "nisbett-wilson-1977",
+      "text": "Nisbett, R. E., & Wilson, T. D. (1977). Telling more than we can know: Verbal reports on mental processes. Psychological Review, 84(3), 231-259.",
+      "url": "https://home.csulb.edu/~cwallis/382/readings/482/nisbett%20saying%20more.pdf",
+      "supports": "With four identical pairs of stockings (52 subjects) the right-most pair was preferred over the left-most by a factor of almost four to one; no subject spontaneously mentioned position and virtually all denied it when asked. Reports rest on a priori causal theories, and observer subjects who read descriptions predicted the same erroneous causes.",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "johansson-2005",
+      "text": "Johansson, P., Hall, L., Sikström, S., & Olsson, A. (2005). Failure to detect mismatches between intention and outcome in a simple decision task. Science, 310(5745), 116-119.",
+      "url": "https://www.lucs.lu.se/fileadmin/user_upload/lucs/2011/01/Johansson-et-al.-2005-Failure-to-Detect-Mismatches-Between-Intention-and-Outcome-in-a-Simple-Decision-Task.pdf",
+      "supports": "120 participants chose the more attractive of two faces; on manipulated trials they received the other face. Only 46 of 354 manipulated trials (13%) were detected concurrently and no more than 26% by any measure. Some reasons referred to features unique to the face they ended up with; others referred to the original choice.",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "haidt-2001",
+      "text": "Haidt, J. (2001). The emotional dog and its rational tail: A social intuitionist approach to moral judgment. Psychological Review, 108(4), 814-834.",
+      "url": "https://e-docs.eplo.int/phocadownloadpap/userupload/aportinou-eplo.int/The%20Emotional%20Dog%20and%20its%20Rational%20Tail.pdf",
+      "supports": "Moral reasoning is usually a post hoc construction generated after a judgement has been reached; when asked for a justification one becomes a lawyer building a case rather than a judge searching for the truth. Cites Nisbett and Wilson (1977) for the claim that people cannot say how they reached a judgement.",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "bortolotti-2018",
+      "text": "Bortolotti, L. (2018). Stranger than fiction: Costs and benefits of everyday confabulation. Review of Philosophy and Psychology, 9(2), 227-249.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5986841/",
+      "supports": "Clinically, confabulation is a symptom of neuropsychological disorders featuring memory impairments; everyday confabulation involves ignorance of key causal factors and ill-grounded but sincere claims, with no intention to deceive. Distinguishes answering a 'why' question as a request for explanation from answering it as a request for justification, using the stocking study. Argues confabulation can support a sense of being a competent, coherent agent but often leads to further ill-grounded beliefs.",
+      "checked": "2026-12-10"
+    }
+  ],
+  "writtenAt": "2026-12-10",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

@@ -1,0 +1,64 @@
+{
+  "answer": "The fundamental attribution error is reading a person's character off their behaviour while giving too little weight to the situation that produced it. The just-world hypothesis says people need to believe outcomes are deserved, so they may think worse of a victim whose suffering they cannot stop. One is a slip in inference. The other defends a belief.",
+  "difference": [
+    "The fundamental attribution error, in the narrow form tested since Jones and Harris in 1967, is about inference from behaviour. An observer sees an act, is told the act was forced, and still credits the actor with a matching attitude or trait. Gilbert and Malone (1995) define this correspondence bias as drawing conclusions about lasting dispositions from behaviour the situation can fully explain. Nothing in that definition needs the observer to care how things turn out. It is a mistake about evidence.",
+    "The just-world hypothesis is about motive. Lerner and Simmons (1966) argued that people need to believe they live in a world where people get what they deserve, and that an innocent victim threatens that belief. Thinking less of the victim is one way to remove the threat. On this account the judgement of character is not read off what the victim did. It follows what happened to her, and whether the observer can see the injustice put right.",
+    "So the line falls at what drives the judgement. For the attribution error it is the behaviour on show, with the situation underweighted. For the just-world account it is an unfair outcome, and that can push a rating in the opposite direction to what the behaviour suggests. The evidence also differs. The attitude-attribution result has held up in large replications, which is why its entry is marked replicated. Victim derogation is marked mixed. Dawtry and colleagues (2020) pooled 55 experiments, noted that recent results had been inconsistent, and found larger effects where the suffering was real and vivid."
+  ],
+  "case": "Hypothetical: a volunteer stays late every night, unpaid, to keep a food bank open, and is then badly hurt in a fall that was nobody's fault. The attribution error predicts that people who see her work will credit her with exceptional generosity and overlook that she was the only one on the rota. The just-world account predicts that people who hear of the injury and can do nothing about it may start finding fault with her: she was disorganised, she took on too much. If a fund then pays her costs and she recovers, the just-world account predicts the harsh view should ease. The attribution error predicts no change, because her behaviour has not changed.",
+  "study": {
+    "text": "Lerner and Simmons (1966) showed 72 female students a video of a peer who appeared to receive painful shocks in a learning task. In the martyr condition, nine observers saw her object and then agree to go on so that they could earn their course credit. Her act was generous, so a reading of character from behaviour points towards a kinder rating. The authors predicted the reverse, on the grounds that altruistic suffering should threaten the belief in a just world most. The martyr got the lowest attractiveness rating of any condition, -34.00 against -12.85 for observers told the experiment was over (t = 2.66, p < .01). The mildest ratings came when observers learned their vote had placed her in a paid session. The cell sizes were small and later work has found the effect weaker.",
+    "source": "lerner-simmons-1966"
+  },
+  "confusion": "Both end with an observer judging a person harshly and looking past their circumstances, so victim blaming is often filed under the attribution error in teaching and in conversation. The two also grew up together. Lerner and Miller's 1978 review of just-world research even put the attribution process in its title. What gets lost is the direction of the arrow. In the attribution error, behaviour leads to a trait. In the just-world account, an outcome leads to a verdict on worth, whatever the behaviour was.",
+  "test": {
+    "q": "A passer-by sees a cyclist knocked down by a driver who ran a red light. Unable to help, she later says the cyclist probably rides like a maniac anyway. Fundamental attribution error or just-world hypothesis?",
+    "a": "Just-world. She saw no reckless riding to read a trait from; the harsh view follows an unfair outcome she could not prevent."
+  },
+  "faqs": [
+    {
+      "q": "Is victim blaming an example of the fundamental attribution error?",
+      "a": "It can look like one, but the two accounts make different predictions. If an observer simply overlooks the circumstances and reads character from what the victim did, that fits the attribution error. If the harsh view tracks how unfair and unrelieved the suffering is, and softens once the victim is compensated, that is the just-world pattern. Lerner and Simmons found the mildest ratings when observers learned the victim would be paid."
+    },
+    {
+      "q": "Does the just-world idea only work against people who suffer?",
+      "a": "No. It is about outcomes matching deserts in either direction. Lerner and Simmons cite an earlier study by Lerner in which observers decided that a worker rewarded by chance had performed better than a partner who missed out, also by chance. The attribution error has no such link to luck. It concerns what behaviour seems to reveal."
+    },
+    {
+      "q": "Which of the two has the stronger evidence?",
+      "a": "The attribution error, in its laboratory form. Forced essays are still read as the writer's view in large multi-site replications, as its entry sets out. Derogation of innocent victims is real in some settings but smaller and less consistent than the 1966 study suggested, and Dawtry and colleagues found it larger when the suffering was shown vividly."
+    }
+  ],
+  "sources": [
+    {
+      "id": "lerner-simmons-1966",
+      "text": "Lerner, M. J., & Simmons, C. H. (1966). Observer's reaction to the \"innocent victim\": Compassion or rejection? Journal of Personality and Social Psychology, 4(2), 203-210.",
+      "url": "https://www.psychologynow.gr/images/personality/4_J_Personality_Social_Psychology_203_Lerner.pdf",
+      "supports": "72 female students watched a peer apparently shocked; rejection and devaluation were strongest in the martyr condition (n = 9, attractiveness -34.00 vs -12.85 end point, t = 2.66, p < .01) and least when observers learned the victim would be rewarded (-5.07); the hypothesis that altruistic suffering is most threatening to belief in a just world; Lerner (1965) found a worker rewarded by chance was judged the better performer.",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "gilbert-malone-1995",
+      "text": "Gilbert, D. T., & Malone, P. S. (1995). The correspondence bias. Psychological Bulletin, 117(1), 21-38.",
+      "url": "https://doi.org/10.1037/0033-2909.117.1.21",
+      "supports": "Correspondence bias defined as the tendency to draw inferences about a person's unique and enduring dispositions from behaviours that can be entirely explained by the situations in which they occur (abstract).",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "dawtry-2020",
+      "text": "Dawtry, R. J., Callan, M. J., Harvey, A. J., & Gheorghiu, A. I. (2020). Victims, vignettes, and videos: Meta-analytic and experimental evidence that emotional impact enhances the derogation of innocent victims. Personality and Social Psychology Review, 24(3), 233-259.",
+      "url": "https://doi.org/10.1177/1088868320914208",
+      "supports": "First meta-analysis (k = 55) of victim derogation; recent research inconsistent; more impactful (real, vivid) contexts gave larger derogation effects, confounded with year of appearance (abstract).",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "lerner-miller-1978",
+      "text": "Lerner, M. J., & Miller, D. T. (1978). Just world research and the attribution process: Looking back and ahead. Psychological Bulletin, 85(5), 1030-1051.",
+      "url": "https://www.gsb.stanford.edu/faculty-research/publications/just-world-research-attribution-process-looking-back-ahead",
+      "supports": "A review of experimental research generated by the just-world hypothesis, framed in its title in relation to the attribution process, with considerable attention to the Lerner and Simmons experiment (publication record and abstract summary).",
+      "checked": "2026-12-10"
+    }
+  ],
+  "writtenAt": "2026-12-10",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

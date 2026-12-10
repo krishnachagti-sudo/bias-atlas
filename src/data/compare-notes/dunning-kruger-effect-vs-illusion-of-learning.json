@@ -1,0 +1,65 @@
+{
+  "answer": "The Dunning-Kruger effect is a claim about people: those weakest at a skill misjudge their own performance most, because the missing skill is also the tool for judging it. The illusion of learning is a claim about methods: easy, fluent study feels more productive than it is, whatever the learner's level. One error follows ability; the other follows ease.",
+  "difference": [
+    "The Dunning-Kruger claim sorts people by how well they did. Kruger and Dunning tested humour, grammar and logic, ranked participants into quartiles and asked each one to place themselves. The bottom quartile put themselves far above where their scores landed. The explanation they offered is that judging an answer draws on the same knowledge as producing it. On that account the error should shrink as skill grows.",
+    "The illusion of learning holds the learner fixed and changes the conditions. The same student sits through a smooth lecture or a halting one, or rereads rather than tests themselves, and rates the smooth or easy version as more instructive. Their test scores do not agree. The cause on offer is fluency: ease of processing is taken as a sign of progress. Nothing in that account needs the learner to be weak at the subject. Carpenter and colleagues found that a fluent instructor raised students' predictions of how much they would recall without raising what they recalled.",
+    "So the line falls at what drives the error. If the misjudgement grows as skill in the domain shrinks, that is the Dunning-Kruger pattern. If it grows with how easy the session felt, with skill held steady, that is the illusion of learning. The two can stack. A novice in a polished lecture has both a weak yardstick and a misleading cue.",
+    "Neither should be stated more firmly than its evidence allows, and both entries are marked mixed for different reasons. For Dunning-Kruger the quartile graph appears reliably, but whether it shows a metacognitive deficit is disputed, since statistical noise and the general habit of rating oneself above average draw a similar shape. For the illusion of learning the strategy findings repeat, while the classroom version has gone both ways."
+  ],
+  "case": "Deslauriers and colleagues ran a crossover study with 149 students in an introductory physics course at Harvard. Each student had one class taught as a polished lecture and one as active learning on matched material. Students felt they had learned more from the lecture but scored higher on the test after the active class. An illusion-of-learning account explains the gap with the fluency of the lecture and predicts it for every student. A Dunning-Kruger account predicts something narrower: the students with the least prior physics should judge worst. The paper found a little of each. The link between feeling and performance was more positive for students with more prior knowledge, and the authors list both lecture fluency and novices' weak metacognition as likely causes.",
+  "study": {
+    "text": "Kruger and Dunning (1999), in their fourth study, gave a random subset of participants a short training packet in logical reasoning after they had sat a logic test. Bottom-quartile participants who received it (19 people) revised their estimate of their test percentile from the 51st to the 32nd, and their estimate of problems solved from 5.3 to 1.0. They still overrated themselves, but by less. Raising skill improved self-judgement, which is what their account predicts. A fluency account of the illusion of learning makes no such prediction, because its cue is ease, not skill.",
+    "source": "kruger-dunning-1999"
+  },
+  "confusion": "Both describe a gap between how well someone thinks they are doing and how well they are doing, and both are usually illustrated with students. Popular writing applies the Dunning-Kruger label to almost any confident mistake, so a student who feels ready after rereading gets it too. The research itself blurs the edge. Deslauriers and colleagues cite Kruger and Dunning's work as one likely cause of their own result, next to the fluency of lectures. What differs is the driver: a lack of skill in one case, an easy experience in the other.",
+  "test": {
+    "q": "A top student rates a clear, well-paced lecture as far more useful than a halting one on the same content, then scores the same on tests after both. Dunning-Kruger or illusion of learning?",
+    "a": "Illusion of learning. The student is strong, so a lack of skill cannot explain the misjudgement; the ease of the polished delivery can."
+  },
+  "faqs": [
+    {
+      "q": "Can experts fall for the illusion of learning?",
+      "a": "Nothing in the fluency account rules it out, though most studies use students, so direct evidence on experts is thin. In the Harvard physics study, students who knew more physics showed a closer match between feeling and performance. Knowing more may help, but it did not remove the gap."
+    },
+    {
+      "q": "Does getting better at the subject fix both?",
+      "a": "On Kruger and Dunning's account, skill is the remedy for their effect, and their training study fits that. The illusion of learning calls for a change of method instead: judge a study session by a later test, not by how it felt at the time."
+    },
+    {
+      "q": "Is the Dunning-Kruger effect real?",
+      "a": "The pattern of low scorers overrating themselves appears reliably. Its meaning is argued over. Krueger and Mueller proposed that regression to the mean and a general better-than-average tendency produce it without any special blindness. Kruger and Dunning replied that unreliable tests drove that conclusion and that a regression account cannot explain their original experimental data."
+    }
+  ],
+  "sources": [
+    {
+      "id": "kruger-dunning-1999",
+      "text": "Kruger, J., & Dunning, D. (1999). Unskilled and unaware of it: How difficulties in recognizing one's own incompetence lead to inflated self-assessments. Journal of Personality and Social Psychology, 77(6), 1121-1134.",
+      "url": "https://doi.org/10.1037/0022-3514.77.6.1121",
+      "supports": "Bottom-quartile participants on tests of humour, grammar and logic overestimated their performance; in Study 4, trained bottom-quartile participants (n = 19) lowered their estimates from the 51st to the 32nd percentile and from 5.3 to 1.0 problems correct, still overestimating but better calibrated.",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "deslauriers-2019",
+      "text": "Deslauriers, L., McCarty, L. S., Miller, K., Callaghan, K., & Kestin, G. (2019). Measuring actual learning versus feeling of learning in response to being actively engaged in the classroom. Proceedings of the National Academy of Sciences, 116(39), 19251-19257.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6765278/",
+      "supports": "149 Harvard introductory physics students in a crossover design reported lower feeling of learning but scored higher after active classes; students with more prior knowledge showed a more positive correlation between feeling of learning and performance; the authors name lecture fluency and novices' poor metacognition (citing Kruger and Dunning 1999) as likely factors.",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "carpenter-2013",
+      "text": "Carpenter, S. K., Wilford, M. M., Kornell, N., & Mullaney, K. M. (2013). Appearances can be deceiving: Instructor fluency increases perceptions of learning without increasing actual learning. Psychonomic Bulletin & Review, 20(6), 1350-1356.",
+      "url": "https://senate.illinois.edu/ep/ep130909article.pdf",
+      "supports": "Perceived learning was higher after a fluent instructor video than a disfluent one, while lecture fluency did not significantly affect the amount learned.",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "kruger-dunning-2002",
+      "text": "Kruger, J., & Dunning, D. (2002). Unskilled and unaware, but why? A reply to Krueger and Mueller (2002). Journal of Personality and Social Psychology, 82(2), 189-192.",
+      "url": "https://sites.lsa.umich.edu/sasi/wp-content/uploads/sites/275/2015/11/krugerdunning02.pdf",
+      "supports": "Krueger and Mueller replicated the basic findings but attributed them to regression and the better-than-average effect; Kruger and Dunning replied that their tests were unreliable and that a regression account cannot explain the original experimental data.",
+      "checked": "2026-12-10"
+    }
+  ],
+  "writtenAt": "2026-12-10",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

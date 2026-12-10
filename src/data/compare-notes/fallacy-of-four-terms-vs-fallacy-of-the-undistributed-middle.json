@@ -1,0 +1,65 @@
+{
+  "answer": "Both are invalid syllogisms in which the two end terms are never properly linked. In four terms, the link is broken because there is no single middle term: usually one word carries two meanings. In an undistributed middle, there is one middle term with one meaning, but neither premise covers all of it.",
+  "difference": [
+    "A categorical syllogism links two end terms through a third, the middle term. Copi's textbook gives a rule for each way that link can fail. Rule 1 says a valid syllogism must have exactly three terms, each used in the same sense throughout. Rule 2 says the middle term must be distributed, that is, said of every member of its class, in at least one premise. Break the first and you commit four terms. Break the second and you commit the undistributed middle.",
+    "Copi's reasons for the two rules show where the line falls. Under Rule 1, the end terms must each be related to the same third term, or the conclusion connects nothing. Under Rule 2, even with one shared term, the end terms may each be connected with different parts of that class. So four terms is a failure to share a middle at all. The undistributed middle shares one, but only part of it is ever talked about.",
+    "That changes how you catch them. An undistributed middle shows in the form alone: 'All C are A, all D are A, so all C are D' fails whatever the letters stand for. A hidden fourth term often does not. The argument can be written in a form that would be valid, and the fault is only visible once you see that a word has shifted sense. Whately drew this line in the nineteenth century, between purely logical faults such as undistributed middle and semi-logical ones that trade on an ambiguous middle and need knowledge of word senses to detect.",
+    "Both entries are marked replicated, but neither result tests the line between them. The four-terms evidence is two experiments from one research group in Italy. The undistributed-middle evidence comes from studies of all 64 premise pairs, where people often draw a conclusion from pairs that support none. We found no study that compares the two fallacies directly."
+  ],
+  "case": "Hypothetical: two arguments from the same theatre programme. First: 'All stars give off their own light. The lead in tonight's play is a star. So the lead gives off her own light.' The middle term 'star' is the subject of a universal premise, so it is distributed and the form passes Rule 2. The fault is the shift from a sun to a celebrity, which makes four terms. Second: 'All stars give off light. All stage lamps give off light. So all stage lamps are stars.' Here every word keeps one sense. The middle term, things that give off light, is the predicate of two universal affirmatives and so is undistributed twice. Pinning down the meaning repairs nothing here, because the form itself is invalid.",
+  "study": {
+    "text": "Ervas and colleagues (2018) tested a hidden fourth term directly. Italian undergraduates with no training in logic judged syllogisms whose middle term was lexically ambiguous or metaphorical. The fallacy was harder to spot when the conclusion was plausible and the middle term was a conventional metaphor, and a second experiment found that belief in the conclusion predicted accepting the argument. Those are effects of meaning and belief, which a check on form alone cannot see. That fits Whately's view that this fault needs knowledge of word senses to detect, where an undistributed middle can be read off the form.",
+    "source": "ervas-2018"
+  },
+  "confusion": "Both are faults of the middle term, and both produce conclusions that can sound right. The names add to it. The four-terms fault is sometimes called the fallacy of the ambiguous middle, which sits one word away from undistributed middle. Copi notes that the ambiguous-middle name is not always accurate, since an end term can shift sense instead. Textbooks also list the two next to each other as formal fallacies. In practice, a reader who senses that a syllogism 'does not connect' often cannot say whether the gap is a shift in meaning or a gap in coverage.",
+  "test": {
+    "q": "'All bats can fly. My cricket bat is a bat. So my cricket bat can fly.' Four terms or undistributed middle?",
+    "a": "Four terms. 'Bat' means an animal in one premise and a piece of sports equipment in the other, and the middle term is distributed in the first premise, so the distribution rule is not what fails."
+  },
+  "faqs": [
+    {
+      "q": "Is the fallacy of four terms the same as equivocation?",
+      "a": "Often, but not always. Copi says that when a term is used in different senses within the argument, the fault is equivocation. But the four-terms name also covers syllogisms with four or more visibly different terms, where nothing is ambiguous at all."
+    },
+    {
+      "q": "What does it mean for a term to be distributed?",
+      "a": "A term is distributed in a statement when the statement refers to every member of the class it names. 'All dogs are mammals' says something about every dog, but not about every mammal, so 'dogs' is distributed and 'mammals' is not."
+    },
+    {
+      "q": "If the conclusion is true, does the fallacy still count?",
+      "a": "Yes. Both are faults in the link, not in the conclusion. 'All dogs are animals, all collies are animals, so all collies are dogs' has a true conclusion and an undistributed middle. The premises still give no reason to believe it."
+    }
+  ],
+  "sources": [
+    {
+      "id": "copi-1953",
+      "text": "Copi, I. M. (1953). Introduction to Logic. New York: The Macmillan Company, pp. 177-179.",
+      "url": "https://archive.org/details/dli.ernet.425343",
+      "supports": "Rule 1: a valid categorical syllogism must contain exactly three terms used in the same sense throughout, and breaking it is the Fallacy of Four Terms; a term used in different senses is used equivocally; the name 'fallacy of the ambiguous middle' is not generally applicable because another term may shift instead. Rule 2: the middle term must be distributed in at least one premise, and breaking it is the Fallacy of the Undistributed Middle, otherwise each end term may be connected with different parts of the middle class.",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "hansen-sep",
+      "text": "Hansen, H. Fallacies. Stanford Encyclopedia of Philosophy (substantive revision 30 August 2024).",
+      "url": "https://plato.stanford.edu/entries/fallacies/",
+      "supports": "Whately divided purely logical fallacies, plain violations of syllogistic rules such as undistributed middle, from semi-logical ones that mostly trade on ambiguous middle terms and need extra-logical knowledge of word senses to detect; Copi lists the fallacy of four terms and undistributed middle among formal fallacies.",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "ervas-2018",
+      "text": "Ervas, F., Ledda, A., Ojha, A., Pierro, G. A., & Indurkhya, B. (2018). Creative argumentation: When and why people commit the metaphoric fallacy. Frontiers in Psychology, 9, 1815.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6168032/",
+      "supports": "Treats the metaphoric fallacy as a quaternio terminorum with a hidden fourth term; it was harder to detect with a plausible conclusion and a conventional metaphor as middle term, and belief in the conclusion predicted committing it. Participants were undergraduates at the University of Cagliari with no prior course in logic or argumentation.",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "dowden-iep",
+      "text": "Dowden, B. Fallacies. Internet Encyclopedia of Philosophy.",
+      "url": "https://iep.utm.edu/fallacy/",
+      "supports": "Defines four terms as using four rather than three categorical terms in a standard-form syllogism, often through an equivocation; defines undistributed middle as failing to distribute the middle term, with the form 'All C are A. All D are A. Therefore, all C are D', and gives the collies, dogs and animals example.",
+      "checked": "2026-12-10"
+    }
+  ],
+  "writtenAt": "2026-12-10",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

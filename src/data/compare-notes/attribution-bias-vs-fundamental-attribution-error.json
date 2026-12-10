@@ -1,0 +1,64 @@
+{
+  "answer": "Attribution bias is the umbrella term for any systematic slant in how people explain behaviour or infer qualities from it. The fundamental attribution error is one member of that family: observers credit a person's disposition for behaviour the situation produced. Every case of the error is an attribution bias, but most attribution biases are something else.",
+  "difference": [
+    "Attribution bias names a field, not a finding. Malle (2011) points out that the word attribution has two main meanings in social psychology. One is explaining a behaviour, which answers a why question. The other is inferring a trait or other quality of the person from what they did. A slant in either sense, in either direction, can be filed under the label. The self-serving pattern, the actor-observer asymmetry, hostile attribution and the fundamental attribution error all sit there, and each is tested with its own measure.",
+    "The fundamental attribution error is a specific claim. In the form Gilbert and Malone (1995) call the correspondence bias, it says observers infer lasting dispositions from behaviour the situation can fully explain. Malle (2006) credits the label to Lee Ross in 1977 and places it in the second sense of the word: inferring traits, not explaining actions.",
+    "This matters because the members do not stand or fall together. Malle's meta-analysis of 173 studies put the actor-observer asymmetry close to zero, with average effects from d = -0.016 to d = 0.095. Mezulis and colleagues (2004), pooling 266 studies, put the self-serving attributional bias at an average d of 0.96. The attribution error has its own record, strong for the forced-essay design. There is no single verdict on attribution bias, because there is no single effect to test. Its entry here is marked as having no replication for that reason."
+  ],
+  "case": "Hypothetical: a football team loses at home. The manager tells reporters the referee missed a penalty and three players were injured. Rival fans say the manager is clueless. Both judgements are attribution biases, if they are biased at all. Only the fans' judgement fits the fundamental attribution error, because they read a fixed trait off a result the circumstances helped produce. The manager's account is the self-serving pattern: outside causes for his own failure. Calling his excuses an example of the fundamental attribution error gets the direction backwards, since he is leaning on the situation rather than on character. The umbrella term covers both; the narrow one covers only the fans.",
+  "study": {
+    "text": "Malle (2006) is the clearest source on why the umbrella and the member have to be kept apart. Having found almost no actor-observer asymmetry across 173 studies and 14,686 participants, he asked whether the fundamental attribution error falls with it. His answer depends on the definition. Stated as a claim about everyday explanations, that people give dispositional explanations instead of situational ones, it is called into question: in about 10,000 verbal explanations he had collected, only 5% to 10% cited personality traits. Stated as trait inference from behaviour that was pressured by the situation, his results on explanations do not test it, and he says the missing asymmetry is no ground for concluding there is no such error.",
+    "source": "malle-2006"
+  },
+  "confusion": "The confusion starts with the word. Attribution covers both explaining and inferring, so a finding about one is easily reported as a finding about the other. The fundamental attribution error is also the best known member, so it is used as shorthand for the whole family. Textbooks added to this. Malle (2006) lists several that describe the error as the observer's half of the actor-observer asymmetry, and he argues this is misleading, because one concerns trait inference and the other concerns explanations. Once the two are fused, the collapse of one is read as the collapse of the other.",
+  "test": {
+    "q": "An employee says her promotion came from hard work and her rejected bid from a biased panel. Fundamental attribution error, or a different attribution bias?",
+    "a": "A different attribution bias, the self-serving pattern. She is explaining her own outcomes by whether they were good or bad, not inferring someone else's trait from constrained behaviour."
+  },
+  "faqs": [
+    {
+      "q": "Is correspondence bias the same as the fundamental attribution error?",
+      "a": "They are often used as synonyms. Gilbert and Malone use correspondence bias for the narrow, testable form: inferring a disposition from behaviour the situation explains. The fundamental attribution error is often stated more broadly, as a general habit of underweighting situations. Malle argues the broad version, read as a claim about how people explain behaviour, has weaker support."
+    },
+    {
+      "q": "Is the actor-observer bias part of the fundamental attribution error?",
+      "a": "Many textbooks present it that way. Malle's meta-analysis found almost no actor-observer asymmetry overall. It held for negative events and reversed for positive ones, which he suggests may reflect a self-serving pattern instead. He treats it as a separate hypothesis about explanations."
+    },
+    {
+      "q": "Are attribution biases always errors?",
+      "a": "Not necessarily. A bias is a lean away from some standard, and an error needs a correct answer to miss. Malle calls the question of what counts as an error a thorny one. In the forced-essay design the situation is known, so a mismatch can be scored. In most everyday explanations no such benchmark exists."
+    }
+  ],
+  "sources": [
+    {
+      "id": "malle-2006",
+      "text": "Malle, B. F. (2006). The actor-observer asymmetry in attribution: A (surprising) meta-analysis. Psychological Bulletin, 132(6), 895-919.",
+      "url": "https://research.clps.brown.edu/SocCogSci/Publications/Pubs/Malle_(2006)_ActObs_meta.pdf",
+      "supports": "173 studies, average effects d = -0.016 to 0.095; asymmetry held for negative events, reversed for positive; actor-observer hypothesis distinguished from correspondence bias, labelled the FAE by L. Ross (1977); textbooks describe the FAE as the observer's side of the asymmetry, which may be misleading; 5% to 10% of about 10,000 explanations cite traits; the FAE as trait inference is not challenged by the results; what constitutes an error is a thorny question.",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "malle-2011",
+      "text": "Malle, B. F. (2011). Attribution theories: How people make sense of behavior. In D. Chadee (Ed.), Theories in Social Psychology (pp. 72-95). Wiley-Blackwell. Author's pre-correction proofs.",
+      "url": "https://research.clps.brown.edu/SocCogSci/Publications/Pubs/Malle_(2011)_Chadee_chap_precorr.pdf",
+      "supports": "In social psychology the term attribution has two primary meanings: explanations of behaviour (answers to why questions) and inferences of traits or other properties from behaviour.",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "gilbert-malone-1995",
+      "text": "Gilbert, D. T., & Malone, P. S. (1995). The correspondence bias. Psychological Bulletin, 117(1), 21-38.",
+      "url": "https://doi.org/10.1037/0033-2909.117.1.21",
+      "supports": "Correspondence bias defined as the tendency to draw inferences about a person's unique and enduring dispositions from behaviours that can be entirely explained by the situations in which they occur (abstract).",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "mezulis-2004",
+      "text": "Mezulis, A. H., Abramson, L. Y., Hyde, J. S., & Hankin, B. L. (2004). Is there a universal positivity bias in attributions? A meta-analytic review of individual, developmental, and cultural differences in the self-serving attributional bias. Psychological Bulletin, 130(5), 711-747.",
+      "url": "https://doi.org/10.1037/0033-2909.130.5.711",
+      "supports": "266 studies, 503 effect sizes, average d = 0.96 for more internal, stable and global attributions for positive than negative events (abstract).",
+      "checked": "2026-12-10"
+    }
+  ],
+  "writtenAt": "2026-12-10",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

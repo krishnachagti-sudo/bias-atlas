@@ -1,0 +1,57 @@
+{
+  "answer": "The misinformation effect is one finding: misleading information given after an event changes what a witness later reports about it, usually a single detail. False memory is the wider claim that people can remember things that never happened, from one word to a whole childhood episode. Misinformation is one route to a false memory, not the only one.",
+  "difference": [
+    "The misinformation effect comes from a fixed procedure. A person sees an event, later receives an account that gets one detail wrong, and is then tested on the event. Loftus (2005) summarises three decades of this work: people have recalled broken glass that was not there, and remembered a yield sign as a stop sign or a hammer as a screwdriver. The claim is about how a later source changes a report of something the person did witness.",
+    "False memory covers more ground in two directions. It includes errors that need no misleading source at all. Roediger and McDermott (1995) had students study lists of related words, such as bed, rest and awake, and many later recalled the unspoken word the list pointed to. It also includes whole events. Loftus put the contrast plainly: it is one thing to change a detail in an otherwise intact memory, and a different matter to plant a memory of an event that never happened.",
+    "The line also runs the other way. Not every misinformation effect is a false memory. In the 1980s McCloskey and Zaragoza argued that misled people may never have stored the original detail, or may remember both versions and pick the suggested one because they trust it. Loftus's own review accepts that reports of a misleading detail arise in all these ways, and sometimes through real impairment of the original memory. Zaragoza and Lane later concluded that misled people do sometimes come to remember seeing a suggested item, but not always. That is why the misinformation entry is marked replicated as a change in reports, while the false memory entry is marked mixed: how often a suggested whole event becomes a memory depends heavily on how transcripts are scored."
+  ],
+  "case": "A witness watches a film of a car at a stop sign. Later she reads an account that mentions a yield sign, and on the test she picks yield. A misinformation effect has occurred whatever went on in her head. Whether she has a false memory depends on the route. Loftus (2005) quotes the kind of reasoning that can sit behind such an answer: \"Gee, I thought I saw a stop sign, but the new information mentions a yield sign, I guess I must be wrong and it was a yield sign.\" If that is her thought, she has changed her report by deferring to the source. If she now pictures the yield sign at the junction, it is a false memory in the full sense.",
+  "study": {
+    "text": "Roediger and McDermott (1995) showed false memory with no misleading information at all. In their first experiment, 36 students heard six lists of 12 associates of an unspoken word and falsely recalled that word on 40% of lists. In a second experiment with 30 students the rate was 55%, and lures were recognised about as often as words actually studied. After recalling a lure, students often said they remembered hearing it rather than just knowing it. Nobody suggested the word afterwards, so a misinformation account does not apply.",
+    "source": "roediger-mcdermott-1995"
+  },
+  "confusion": "Much of the overlap is historical. The same research programme produced both: Loftus's work on misleading questions in the 1970s led into the planting of whole false events in the 1990s, and her 2005 review of the misinformation effect ends with that newer work. In everyday speech 'false memory' is also used for any wrong recollection, whatever its cause, which swallows the narrower term.",
+  "test": {
+    "q": "After a lecture on sleep, a student is sure the speaker said the word 'dream'. Nobody said it, and nobody suggested it afterwards. Misinformation effect or false memory?",
+    "a": "False memory. No misleading information arrived after the event; the error came from the associations of what was heard."
+  },
+  "faqs": [
+    {
+      "q": "Can warnings protect witnesses from misinformation?",
+      "a": "Sometimes. Loftus's 2005 review reports that warning people before they meet the misleading account can help them resist it. Warnings given afterwards did not help in early work, and later studies found they work only under limited circumstances."
+    },
+    {
+      "q": "Can you tell a suggested memory from a real one by how it is described?",
+      "a": "Only at the level of groups. In a study Loftus describes, descriptions of a suggested yield sign were longer, had more hedges and fewer sensory details than descriptions of one actually seen. But many accounts of the suggested sign still had hedges and sensory detail, so a single account could not be classified reliably."
+    },
+    {
+      "q": "Does the misinformation effect happen outside the laboratory?",
+      "a": "Loftus (2005) reports that details have been planted into memories of real events, including wounded animals added to people's memories of a terrorist bombing in Russia, and that the effect has also been found in nonhuman species."
+    }
+  ],
+  "sources": [
+    {
+      "id": "loftus-2005",
+      "text": "Loftus, E. F. (2005). Planting misinformation in the human mind: A 30-year investigation of the malleability of memory. Learning & Memory, 12(4), 361-366.",
+      "url": "https://doi.org/10.1101/lm.94705",
+      "supports": "Defines the misinformation effect and its three-stage procedure; lists broken glass, yield sign for stop sign and hammer for screwdriver; reports the McCloskey and Zaragoza challenge and that misinformation reports arise from no original memory, deliberation, or apparent impairment; Zaragoza and Lane's source misattribution finding; warnings work only under limited circumstances; real-world and nonhuman findings; and 'It is one thing to change a stop sign into a yield sign... But it is quite another thing to plant an entire memory for an event that never happened.'",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "roediger-mcdermott-1995",
+      "text": "Roediger, H. L., & McDermott, K. B. (1995). Creating false memories: Remembering words not presented in lists. Journal of Experimental Psychology: Learning, Memory, and Cognition, 21(4), 803-814.",
+      "url": "https://personality-project.org/revelle/syllabi/classreadings/rm95/rm95.html",
+      "supports": "Experiment 1: 36 undergraduates, six 12-word lists, critical nonpresented word recalled on 40% of lists. Experiment 2: 30 undergraduates, false recall 55%, false alarms to lures comparable to the hit rate; recalled lures often given remember judgements.",
+      "checked": "2026-12-10"
+    },
+    {
+      "id": "loftus-1997",
+      "text": "Loftus, E. F. (1997). Creating false memories. Scientific American, 277(3), 70-75.",
+      "url": "https://staff.washington.edu/eloftus/Articles/sciam.htm",
+      "supports": "Misinformation can change recollection in predictable ways; 'It is one thing to change a detail or two in an otherwise intact memory but quite another to plant a false memory'; in the lost in the mall study six of 24 participants (25%) continued to claim they remembered the fictitious event.",
+      "checked": "2026-12-10"
+    }
+  ],
+  "writtenAt": "2026-12-10",
+  "author": "Krishna Chagti, The Bias Atlas"
+}
