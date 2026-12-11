@@ -1,0 +1,58 @@
+{
+  "answer": "The Implicit Association Test is a measuring tool. It times how quickly someone sorts faces and words, and turns the gap into a score. Shooter bias is a finding from a different tool, a shoot or don't-shoot game, where a target's race changes speed and mistakes. One measures associations. The other is an effect on a decision.",
+  "difference": [
+    "The IAT asks what a person's mind links together. In a standard version, people sort words or pictures into categories with two keys, as fast as they can. The score compares their speed and errors when the pairings fit a common stereotype with their speed and errors when they do not. The claim is that this gap reflects an association the person may not report. Whether the score then predicts what the person does is a second claim, and that second claim is where the argument sits.",
+    "Shooter bias is about action under time pressure. Correll, Park, Judd and Wittenbrink built a simple videogame in which a Black or White man appears in a street scene holding either a gun or a harmless object such as a phone or wallet. Players must shoot armed targets and hold fire on unarmed ones. In their studies, armed Black targets were shot faster and unarmed White targets were cleared faster. A signal detection analysis showed that race did not change how well players told guns from other objects. It lowered the threshold for deciding to shoot.",
+    "So the line falls between a measure of association and an effect on a choice. The IAT gives each person a score. The shooting task gives a pattern of response times and errors, which can be read as a sensitivity and a threshold. In principle an IAT score is a possible predictor, and shooter bias is one kind of behaviour it might predict. Neither one proves the other. A person can carry a strong association on the IAT and still make even-handed decisions in the game, and the reverse is possible too.",
+    "Both entries are recorded here as mixed, for different reasons. The IAT's sorting effect is reliable, but meta-analyses put its link with behaviour anywhere from small to moderate, and critics read the low end as poor prediction. In the shooting task the speed effect is consistent but small, and studies with trained police officers have found it in response times while their threshold to fire did not differ by race."
+  ],
+  "case": "Hypothetical: a police force asks two researchers to assess its new recruits. One gives every recruit a race IAT. The other runs them through the shoot or don't-shoot game. Suppose a recruit shows a strong association on the IAT but, after training, sets the same threshold to fire for Black and White targets in the game, while still being a few milliseconds faster to shoot armed Black targets. The IAT researcher would say the association is present. The game researcher would say the decisions are fair but the speed is not. Both readings fit the data. Correll and colleagues describe this split between response times and decisions in their review of work with officers.",
+  "study": {
+    "text": "Correll, Park, Judd and Wittenbrink (2002) asked what drives the shooting effect, and their answer separates it from personal attitude. In their third study the size of the bias went with how strongly players believed the wider culture links Black men with aggression and danger, and with how much contact they had with Black people. It did not go with their own prejudice scores or their own stereotypes. In a fourth study, African American and White community members showed the same level of bias. That points to a culturally learned link acting on a hurried choice, rather than a personal dislike. The study did not use the IAT, so it cannot say whether an IAT score would have predicted who showed the bias.",
+    "source": "correll-2002"
+  },
+  "confusion": "Both come from the same research tradition, both time responses in milliseconds, and both are about race. Both are filed in news stories and workplace training under the single heading of implicit bias. A third task sits close to both: in Payne's weapon identification task, people who first saw a Black face named guns faster and mistook tools for guns more often. It is easy to treat all three as one test. They measure different things. The IAT measures sorting speed for paired concepts. The shooting task measures a decision about an armed or unarmed figure in a scene. Research that links group-level implicit scores to police shootings in American cities adds to the blur, because it uses the IAT to talk about shooting.",
+  "test": {
+    "q": "Students read newspaper stories about crimes by Black suspects, then play a game in which they must fire at armed figures and spare unarmed ones. They become quicker to fire at Black targets. Which of the two is being measured?",
+    "a": "Shooter bias. The outcome is a shoot or don't-shoot decision in a simulated scene, not a sorting task, and Correll and colleagues report that such articles increased the tendency to shoot Black targets."
+  },
+  "faqs": [
+    {
+      "q": "Does a high IAT score mean a person will discriminate?",
+      "a": "Not reliably. Meta-analyses put the average correlation between implicit measures and behaviour at roughly .14 to .37, depending on which studies are included. Oswald and colleagues concluded that the IAT gives little insight into who will discriminate against whom. Supporters reply that small correlations can still matter across many decisions."
+    },
+    {
+      "q": "Do trained police officers show shooter bias?",
+      "a": "Partly. In studies reviewed by Correll and colleagues, officers were faster to shoot armed Black targets than armed White ones, as community members were. Unlike community members, officers did not set a lower threshold to fire at Black targets, so their final decisions were not biased by race in the game."
+    },
+    {
+      "q": "Can practice reduce shooter bias?",
+      "a": "In the short run. Undergraduates who played several rounds showed less bias in their decisions by the second round. When they came back two days later, they performed like novices again."
+    }
+  ],
+  "sources": [
+    {
+      "id": "correll-2002",
+      "text": "Correll, J., Park, B., Judd, C. M., & Wittenbrink, B. (2002). The police officer's dilemma: Using ethnicity to disambiguate potentially threatening individuals. Journal of Personality and Social Psychology, 83(6), 1314-1329. Read in full from a copy hosted by the University of Washington.",
+      "url": "https://faculty.washington.edu/jdb/345/345%20Articles/Correll%20et%20al.pdf",
+      "supports": "Describes the videogame with Black or White targets holding guns or other objects; White participants shot armed African American targets faster and cleared unarmed White targets faster; signal detection showed no difference in sensitivity but a lower decision criterion for African American targets; in Study 3 the bias varied with perceptions of the cultural stereotype and with contact but not with personal prejudice or personally endorsed stereotypes; Study 4 found equivalent bias among African American and White community participants.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "correll-2014",
+      "text": "Correll, J., Hudson, S. M., Guillermo, S., & Ma, D. S. (2014). The police officer's dilemma: A decade of research on racial bias in the decision to shoot. Social and Personality Psychology Compass, 8(5), 201-213. Read in full from a copy hosted by California State University, Northridge.",
+      "url": "http://www.csun.edu/~dma/Correll,%20Hudson,%20Guillermo,%20&%20Ma%20(2014).pdf",
+      "supports": "Race generally affects the decision criterion and not sensitivity; newspaper articles highlighting Black criminals increased the tendency to shoot Black targets; officers showed response-time bias but statistically equivalent criteria for Black and White targets while community members set a more lenient criterion for Black targets; practice reduced criterion bias in undergraduates but they performed as novices when they returned 48 hours later.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "sep-implicit-bias",
+      "text": "Brownstein, M. (2019). Implicit bias. In E. N. Zalta (Ed.), The Stanford Encyclopedia of Philosophy (substantive revision 31 July 2019).",
+      "url": "https://plato.stanford.edu/entries/implicit-bias/",
+      "supports": "Describes the IAT as a reaction-time sorting task scored by comparing speed and errors on stereotype-consistent and inconsistent blocks; reports that meta-analyses put average implicit measure and behaviour correlations at about .14 to .37 and quotes Oswald et al. (2013) that the IAT provides little insight into who will discriminate against whom; describes Payne (2001), in which participants primed with Black faces identified guns faster and misidentified tools as guns more often; reports that city-level implicit scores predicted racial disparities in police shootings (Hehman et al. 2017).",
+      "checked": "2026-12-11"
+    }
+  ],
+  "writtenAt": "2026-12-11",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

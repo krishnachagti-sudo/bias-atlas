@@ -1,0 +1,65 @@
+{
+  "answer": "Both run from a group down to its members. Division carries a property of the whole onto each part: the committee is slow, so each member is slow. The ecological fallacy carries a relationship between two measures across groups onto individuals: richer states have more immigrants, so immigrants are richer. One moves a trait. The other moves a correlation.",
+  "difference": [
+    "The fallacy of division is a fault in an argument. Van Eemeren and Grootendorst set it out as an unstated premise that what holds of the whole holds of every part. That premise is safe only when the property is absolute and does not depend on how the parts are put together. A white chair has white legs. A heavy chair need not have a heavy lining, and an irresolute cabinet can be made of resolute ministers who want different things.",
+    "The ecological fallacy is a fault in reading data. Freedman describes it as thinking that relationships observed for groups must hold for individuals. The data are rates for areas, such as the share of a state born abroad and the share with high incomes. The claim drawn from them is about people: whether a person born abroad is more likely to earn a high income. Robinson showed in 1950 that the two levels can give correlations of opposite sign.",
+    "So the line falls at what is being moved. Division moves a single attribute from a whole to a part, and it can be judged by asking what kind of property it is. The ecological fallacy moves an association between two variables, and no inspection of the property can settle it. A state's literacy rate is just a count of literate residents, the plainest structure-independent property there is. Yet the correlation between literacy and foreign birth across states still reversed at the level of persons, because of who lived where.",
+    "The evidence behind each differs in kind. The ecological reversal is a documented statistical result, repeated by Freedman in 1995 survey data where both levels were known. Division is a pattern of argument named by logicians; no experiment testing whether people commit it was located, so it has no replication record to weigh."
+  ],
+  "case": "A documented case shows the split. Freedman cites the finding that death rates from breast cancer were higher in countries where fat made up more of the diet. The ecological fallacy is to conclude that women who eat fatty food are more likely to get breast cancer. That is a claim about a relationship inside people, and the large individual-level cohort of Holmes and colleagues cast serious doubt on it. A division error on the same data would be different: concluding that any given woman in a high-fat country eats a high-fat diet. That claim is about her attribute, not about what causes her risk, and it can fail even if the causal link were real.",
+  "study": {
+    "text": "Freedman (1999) gives the cleanest separation, using data where both levels are known. In the March 1995 Current Population Survey, the correlation across the 50 states between the fraction born abroad and the fraction with high family incomes was 0.52. At the level of persons it was -0.05: about 35% of the native-born had high incomes against 28% of the foreign-born. Each state figure is an honest sum of its residents, so no division error is involved in reading it. The reversal came because immigrants tended to settle in richer states, and the incomes of the native-born rose with the share of immigrants around them.",
+    "source": "freedman-1999"
+  },
+  "confusion": "Both are cautions against reasoning from the group to the person, and textbooks often use one name for the other. The ecological fallacy also borrows the language of logic, since it is called a fallacy, while its substance is statistical. A second reason is that many real cases contain both errors at once. Someone who reads a country's average diet onto one woman, and then reads the country-level link between diet and cancer onto her too, has made a division error and an ecological one in the same breath. Pulling them apart needs the question: is the claim about what a person is like, or about how two things go together in a person?",
+  "test": {
+    "q": "Towns with more dog owners have fewer burglaries, so a council officer advises each household that getting a dog will cut its own risk of burglary. Is that division or the ecological fallacy?",
+    "a": "The ecological fallacy. The officer moves a relationship between two town rates onto each household's risk, which town-level data cannot show."
+  },
+  "faqs": [
+    {
+      "q": "Who coined the term ecological fallacy?",
+      "a": "Robinson's 1950 paper set out the problem with the 1930 census, but Subramanian and colleagues credit the phrase to Selvin in 1958, who used it for the invalid transfer of aggregate results to individuals. Freedman opens his own account with Durkheim's comparison of suicide rates in Protestant and Catholic countries."
+    },
+    {
+      "q": "Is every inference from group data to individuals fallacious?",
+      "a": "No. Freedman says such inferences may be correct but are only weakly supported by aggregate data, and that methods such as ecological regression rest on assumptions, like the constancy assumption, that the data cannot check."
+    },
+    {
+      "q": "Does division ever give a sound argument?",
+      "a": "Yes. On van Eemeren and Grootendorst's account, a property that is absolute and structure-independent, such as a colour or a material, can pass from a whole to its parts. A chair made entirely of oak has oak legs."
+    }
+  ],
+  "sources": [
+    {
+      "id": "freedman-1999",
+      "text": "Freedman, D. A. (1999). Ecological inference and the ecological fallacy. Technical Report No. 549, Department of Statistics, University of California, Berkeley; published in the International Encyclopedia of the Social and Behavioral Sciences, 6, 4027-4030",
+      "url": "https://www.stat.berkeley.edu/~census/549.pdf",
+      "supports": "Defines the ecological fallacy as thinking that relationships observed for groups necessarily hold for individuals; reports the 1995 CPS state correlation of .52 against an individual correlation of -.05, with 35% of native-born and 28% of foreign-born having high incomes; explains the failure of the constancy assumption by immigration concentrating in richer states; cites Carroll (1975) on fat and breast cancer across countries and Holmes et al. (1999) casting serious doubt on the link; says such inferences may be correct but are only weakly supported by aggregate data",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "vaneemeren-1999",
+      "text": "van Eemeren, F. H., & Grootendorst, R. (1999). The fallacies of composition and division. In J. Gerbrandy, M. Marx, M. de Rijke & Y. Venema (Eds.), JFAK: Essays Dedicated to Johan van Benthem. Amsterdam University Press",
+      "url": "https://festschriften.illc.uva.nl/j50/contribs/eemeren/eemeren.pdf",
+      "supports": "Defines division as unjustified transfer of a property of a whole to its parts, resting on an unexpressed premise; holds that only absolute, structure-independent properties transfer; gives the white chair, the heavy chair with its lining, and the irresolute cabinet whose members may all be resolute",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "freedman-2002",
+      "text": "Freedman, D. A. (2002). The ecological fallacy. Department of Statistics, University of California, Berkeley",
+      "url": "https://www.stat.berkeley.edu/~census/ecofall.txt",
+      "supports": "Describes Durkheim's suicide data as an ecological inference; states that Robinson (1950) showed individual-level relationships can be reversed by aggregation; says the identifying assumptions of ecological models cannot be validated by the data",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "subramanian-2009",
+      "text": "Subramanian, S. V., Jones, K., Kaddour, A., & Krieger, N. (2009). Revisiting Robinson: the perils of individualistic and ecologic fallacy. International Journal of Epidemiology, 38(2), 342-360",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2663721/",
+      "supports": "Credits Selvin (1958) with the term ecological fallacy after Robinson's 1950 paper; states that correlations for the same two variables can differ at the individual and ecological level",
+      "checked": "2026-12-11"
+    }
+  ],
+  "writtenAt": "2026-12-11",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

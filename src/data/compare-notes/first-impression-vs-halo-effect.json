@@ -1,0 +1,65 @@
+{
+  "answer": "A first impression is a judgement of a stranger made from very little, often a face seen for a fraction of a second. The halo effect is a spill-over: an overall good or bad view colours ratings of separate traits, even for people you know well. A first impression can start a halo. A halo does not need one.",
+  "difference": [
+    "First impression research asks how fast and from how little people judge a stranger. Willis and Todorov showed unfamiliar faces for as little as a tenth of a second and asked for one trait judgement at a time: attractiveness, likeability, trustworthiness, competence or aggressiveness. Those rushed judgements lined up closely with judgements made with no time limit. Extra viewing time mostly made people more confident. The claim is about timing and thin input, and the entry adds that people agree with each other far more than they are right.",
+    "The halo effect asks how one judgement leaks into others. Thorndike named it in 1920 after looking at ratings of employees and of army officers. The same man's ratings on separate qualities, such as intelligence, leadership and physique, were correlated more highly and more evenly than reality could explain. The raters seemed unable to rate each quality on its own, and coloured all of them with a general feeling about the person. In the army ratings the raters were superior officers, one of them a flight commander rating cadets he supervised. Nothing about the halo requires a first meeting.",
+    "So the line falls at what each one describes. A first impression is about when and from what a judgement forms. The halo is about how an overall evaluation spreads across traits, at any stage of knowing someone. The two meet when a quick impression is a global one. Oosterhof and Todorov found that many trait judgements of neutral faces can be summed up by two dimensions, valence and dominance, which means the traits people read from a face tend to move together. Willis and Todorov also found that longer viewing gave more differentiated impressions, which fits the idea that the quickest impressions are the least differentiated.",
+    "The evidence is stronger for the halo. Its experimental form has been repeated, and it is recorded here as replicated. First impressions are recorded as mixed: the speed and the agreement between observers hold up in large samples, but what those impressions predict about the person is weak."
+  ],
+  "case": "Hypothetical: a manager hires a graduate after a short interview and likes her from the first minute. Two years later, at appraisal, the manager rates her writing, numeracy and punctuality all as excellent, though the office logs show she is often late. The first impression account explains the snap judgement on the interview day, which was made fast and might have been shared by the other interviewers. It does not explain the appraisal, since by then the manager has two years of evidence. The halo account does. It predicts that a strong overall liking will lift ratings of separate traits, and that the manager will not notice it happening.",
+  "study": {
+    "text": "Nisbett and Wilson (1977) showed 118 students one of two videotaped interviews with the same college instructor, who spoke English with a European accent. In one he was warm and friendly, in the other cold and distant. Most students who saw the warm version rated his appearance as appealing, and most who saw the cold version rated it as irritating, with similar shifts for his mannerisms and accent. A follow-up group who watched the tapes with the sound off rated his looks and mannerisms almost the same in both versions. Students who saw the cold version believed the influence ran the other way: that disliking his attributes had made them dislike him. Because his looks did not differ, the result cannot be put down to a snap reaction to how he looked. It is the halo: the overall evaluation changed the ratings of the parts.",
+    "source": "nisbett-wilson-1977"
+  },
+  "confusion": "Both are about judging people from limited information, and both often start with a warm or cold signal. Asch's classic impression work, which Nisbett and Wilson cite, varied a word like warm or cold in a list of traits, and their own halo study varied warmth in a person. Popular advice joins the two into one story: make a good first impression and a halo will follow. That is sometimes how it goes. But a first impression is a point in time, and the halo is a process that can run at any time, including long after you know someone. Treating them as one hides the cases where they come apart, such as the long-standing colleague whose every skill is rated by how much you like them.",
+  "test": {
+    "q": "A teacher has taught a pupil for two years. Because the pupil is lively and clever in class discussion, the teacher gives top marks for the pupil's neat handwriting, though it is no neater than average. First impression or halo effect?",
+    "a": "Halo effect. There is no first meeting here, and an overall favourable view is spilling over onto an unrelated attribute."
+  },
+  "faqs": [
+    {
+      "q": "How quickly does a first impression form?",
+      "a": "In Willis and Todorov's experiments, a face shown for 100 milliseconds was enough for judgements that closely matched unhurried ones. Going from 500 milliseconds to a full second changed the judgements little, but raised confidence in some of them."
+    },
+    {
+      "q": "Does the halo effect work for bad impressions too?",
+      "a": "Yes. In Nisbett and Wilson's study, the cold version of the instructor led most viewers to rate his appearance and accent as irritating. A negative overall view dragged down ratings of attributes that had not changed."
+    },
+    {
+      "q": "Can people tell when the halo effect is shaping their ratings?",
+      "a": "The evidence says usually not. Nisbett and Wilson's students said their liking for the instructor had not affected their ratings of his attributes, and those who disliked him put the cause the wrong way round."
+    }
+  ],
+  "sources": [
+    {
+      "id": "nisbett-wilson-1977",
+      "text": "Nisbett, R. E., & Wilson, T. D. (1977). The halo effect: Evidence for unconscious alteration of judgments. Journal of Personality and Social Psychology, 35(4), 250-256. Read in full.",
+      "url": "https://doi.org/10.1037/0022-3514.35.4.250",
+      "supports": "118 students saw a warm or a cold videotaped interview with the same instructor who spoke English with a European accent; warm-condition viewers mostly rated his appearance, mannerisms and accent as appealing and cold-condition viewers mostly as irritating; subjects were unaware of the influence, and cold-condition subjects believed the direction of influence was the reverse; a follow-up with 34 subjects shown the tapes without sound found appearance and mannerisms rated only trivially higher in the warm version; the paper cites Asch (1946) among adjective-based studies.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "thorndike-1920",
+      "text": "Thorndike, E. L. (1920). A constant error in psychological ratings. Journal of Applied Psychology, 4(1), 25-29. Read in full from a scan hosted by MIT.",
+      "url": "https://web.mit.edu/curhan/www/docs/Articles/biases/4_J_Applied_Psychology_25_(Thorndike).pdf",
+      "supports": "Ratings of the same man on different traits were very highly and evenly correlated; raters seemed unable to rate each aspect independently and coloured judgements with a general feeling about the person, a halo belonging to the individual as a whole; the cases were employees of two industrial corporations and army officers rated by their superiors, including a flight commander rating 137 cadets.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "willis-todorov-2006",
+      "text": "Willis, J., & Todorov, A. (2006). First impressions: Making up your mind after a 100-ms exposure to a face. Psychological Science, 17(7), 592-598. Read from the published abstract.",
+      "url": "https://doi.org/10.1111/j.1467-9280.2006.01750.x",
+      "supports": "In five experiments on attractiveness, likeability, trustworthiness, competence and aggressiveness, judgements after a 100-ms exposure correlated highly with judgements made without time constraints; from 500 to 1,000 ms judgements changed little but confidence rose for some; increased exposure time led to more differentiated person impressions.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "oosterhof-todorov-2008",
+      "text": "Oosterhof, N. N., & Todorov, A. (2008). The functional basis of face evaluation. Proceedings of the National Academy of Sciences, 105(32), 11087-11092. Read from the published abstract.",
+      "url": "https://doi.org/10.1073/pnas.0805664105",
+      "supports": "A principal components analysis of trait judgements of emotionally neutral faces found two orthogonal dimensions, valence and dominance, sufficient to describe face evaluation; the authors describe rapid, yet not necessarily accurate, judgements from faces.",
+      "checked": "2026-12-11"
+    }
+  ],
+  "writtenAt": "2026-12-11",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

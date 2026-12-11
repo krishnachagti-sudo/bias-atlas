@@ -1,0 +1,58 @@
+{
+  "answer": "They run in opposite directions. Composition reasons upwards, from the parts to the whole: every player is world-class, so the team is. The ecological fallacy reasons downwards, from a pattern across groups to the people inside them. The statistical twin of composition is a different error, which Alker called the individualistic fallacy.",
+  "difference": [
+    "The fallacy of composition takes a property of the parts and gives it to the whole. Van Eemeren and Grootendorst show that this works only for properties that are absolute and do not depend on how the parts are arranged. A pile of green peas is green. A meal made of edible ingredients need not be edible, and a team of excellent players need not be an excellent team, because what makes a team good depends on how the players fit together.",
+    "The ecological fallacy, in Freedman's account, is thinking that relationships seen across groups must hold for individuals. The data are rates for areas, and the error lies in reading them as facts about how two things go together within a person. It is a mistake about inference from aggregate data, not about a single property.",
+    "So the pair differ twice over. They differ in direction: composition goes from member to group, the ecological fallacy from group to member. They also differ in what is carried: composition carries one property, the ecological fallacy carries a relationship between two variables. The error that mirrors composition in data is reading an individual-level relationship onto groups. Subramanian and colleagues trace that warning to Alker, who in 1969 named the individualistic fallacy: generalising from individual behaviour to collective relationships.",
+    "On the evidence, the ecological reversal is a firm statistical result, shown by Robinson in 1930 census data and again by Freedman in 1995 survey data. Composition as a reasoning habit has been measured in trainee teachers judging coin flips, with a steady rate across five cohorts, but all from one research group, so it is a narrower record."
+  ],
+  "case": "Robinson's own data show both errors waiting in one table. In the 1930 census, as Freedman restates it, people born abroad were slightly less likely than the native-born to be literate in English, an individual correlation of -0.11. A composition-style step reasons upwards from that: states full of immigrants should be states with lower literacy. That prediction fails, because the correlation across the 48 states was 0.53 in the other direction. An ecological step reasons downwards from the state pattern: immigrants must be more literate than the native-born. That also fails. The same two variables mislead in both directions, because immigrants settled in states where the native-born were more literate.",
+  "study": {
+    "text": "Subramanian, Jones, Kaddour and Krieger (2009) went back to the same 1930 census data Robinson used and fitted a multilevel model, which keeps people and states in the analysis at once. They found that variation in illiteracy between states could not be accounted for by the states' race and nativity make-up, and that Jim Crow education laws had strong effects, strongest for black residents. A state's literacy was therefore not just the sum of who lived there. That is the structural point behind composition, now shown in data, and it is why the authors warn against the individualistic fallacy as well as the ecological one.",
+    "source": "subramanian-2009"
+  },
+  "confusion": "Both are taught as part-and-whole mistakes, and both use the word fallacy. Many people also remember the ecological fallacy only as a vague warning about groups and individuals, without the direction attached, so it slides into whichever part-whole error comes to mind. Composition is better known from everyday arguments, such as cheap parts making a cheap chair. The ecological fallacy is better known from statistics and epidemiology. A reader who meets both in one course can easily file them under one heading and lose the fact that they point opposite ways.",
+  "test": {
+    "q": "A survey finds that, person by person, people who save more are financially safer. A commentator concludes that a country where everyone saves more will have a stronger economy. Which error is that closest to?",
+    "a": "Composition, in the statistical form Alker called the individualistic fallacy. A pattern found person by person is carried up to the whole economy, where it need not hold."
+  },
+  "faqs": [
+    {
+      "q": "Is the fallacy of composition always an error?",
+      "a": "No. On van Eemeren and Grootendorst's account, a property that is absolute and structure-independent transfers safely. If every part of a chair is wooden, the chair is wooden. The error comes with relative properties like cheap or light, or structure-dependent ones like edible."
+    },
+    {
+      "q": "Why do ecological and individual correlations disagree?",
+      "a": "Freedman puts it down to confounding and aggregation bias. In his census example, immigrants tended to live in richer states, so the native-born around them were also richer, and the state-level pattern reflected where people lived rather than what being born abroad did."
+    },
+    {
+      "q": "Can group-level data still be useful?",
+      "a": "Yes. Subramanian and colleagues argue that places can have effects of their own, such as education laws, and that ecological units may be the right target of inference. Their point is that individual and group levels should be analysed together."
+    }
+  ],
+  "sources": [
+    {
+      "id": "subramanian-2009",
+      "text": "Subramanian, S. V., Jones, K., Kaddour, A., & Krieger, N. (2009). Revisiting Robinson: the perils of individualistic and ecologic fallacy. International Journal of Epidemiology, 38(2), 342-360",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2663721/",
+      "supports": "Applies a multilevel logistic model to the 1930 census illiteracy data Robinson used; finds state variation in illiteracy could not be accounted for by race/nativity composition and strong effects of Jim Crow education laws, strongest for blacks; describes Alker's 1969 individualistic fallacy as generalising from individual behaviour to collective relationships; says ecological units may be the target of inference and calls multilevel thinking a necessity",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "freedman-1999",
+      "text": "Freedman, D. A. (1999). Ecological inference and the ecological fallacy. Technical Report No. 549, Department of Statistics, University of California, Berkeley; published in the International Encyclopedia of the Social and Behavioral Sciences, 6, 4027-4030",
+      "url": "https://www.stat.berkeley.edu/~census/549.pdf",
+      "supports": "Defines the ecological fallacy as thinking that relationships observed for groups necessarily hold for individuals; restates Robinson's 1930 figures as an ecological correlation of .53 between foreign birth and literacy across 48 states against an individual correlation of -.11, explained by the foreign-born living in states where the native-born were relatively literate; attributes the gap to confounding and aggregation bias; ties the 1995 income reversal to immigrants concentrating in richer states",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "vaneemeren-1999",
+      "text": "van Eemeren, F. H., & Grootendorst, R. (1999). The fallacies of composition and division. In J. Gerbrandy, M. Marx, M. de Rijke & Y. Venema (Eds.), JFAK: Essays Dedicated to Johan van Benthem. Amsterdam University Press",
+      "url": "https://festschriften.illc.uva.nl/j50/contribs/eemeren/eemeren.pdf",
+      "supports": "Defines composition as unjustified transfer of a property of the parts to the whole; only absolute, structure-independent properties transfer; examples of green peas, edible ingredients, wooden and cheap chair parts, and world-class players not making a world-class team",
+      "checked": "2026-12-11"
+    }
+  ],
+  "writtenAt": "2026-12-11",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

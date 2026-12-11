@@ -1,0 +1,58 @@
+{
+  "answer": "Confirmation bias is a pattern in judgement: people seek and read evidence in ways that favour what they already believe. Debiasing is not a bias at all. It is a claim about remedies, that training or prompts can reduce biases such as this one. For confirmation bias the evidence says some methods help on some tasks, by a modest amount.",
+  "difference": [
+    "Confirmation bias is a description of how people handle evidence. Nickerson's review defines it as seeking or interpreting evidence in ways that are partial to existing beliefs, expectations or a hypothesis in hand. He separates it from deliberate case-building, the way a lawyer or a debater argues one side. The bias, as psychologists use the word, is usually unwitting. People do it without meaning to and often without noticing.",
+    "Debiasing is a claim about change. It is tested by comparing people who got an intervention with people who did not, or the same people before and after. So the two do not compete as explanations. One names a problem, and the other says the problem can be reduced. The useful question for this pair is what has been shown about reducing confirmation bias in particular.",
+    "The early answer was a short prompt. Lord, Lepper and Preston asked people to consider the opposite, either by telling them to or by making opposite possibilities more salient, and this cut bias in weighing evidence and in testing hypotheses about a person. Telling people to be fair and unbiased did less. Training aimed at lasting change came later. Sellier and colleagues report that early training studies often improved reasoning on the trained kind of problem but failed to carry over to new problems unless training was long or people knew they were being tested.",
+    "The verdicts differ. Confirmation bias is recorded here as replicated. Debiasing is recorded as mixed: scores move on trained tasks, but pooled estimates across randomised trials are small and sensitive to study quality. A single striking result for confirmation bias training should not be read as settling the question."
+  ],
+  "case": "The Carter Racing business case, used by Sellier and colleagues, is modelled on the decision to launch the Space Shuttle Challenger. Students lead a racing team and must decide whether to race despite a risk of engine failure. The answer depends on comparing two graphs on different scales. Confirmation bias explains why many students race: the first graph looks inconclusive and the payoffs favour racing, so they stop looking. The debiasing claim adds a separate prediction, that students given bias training weeks earlier, in another setting, will compare both graphs and withdraw more often. In their study 58.8% of trained students chose to race, against 72.2% of untrained ones, though training was timed by the course schedule rather than assigned at random.",
+  "study": {
+    "text": "Lord, Lepper and Preston (1984) ran two experiments, one on how people assimilate new evidence on social issues and one on how they test hypotheses about someone's personality. A consider-the-opposite strategy, given either as explicit instructions or through materials that made opposite possibilities more salient, had a greater corrective effect than instructions to be as fair and unbiased as possible. This separates the bias from a simple lack of good intentions. Wanting to be unbiased was not enough. A specific strategy that brought the other side into view did more.",
+    "source": "lord-1984"
+  },
+  "confusion": "The two are searched together because confirmation bias is the showcase case in debiasing research. Training games and checklists are often built around it, and it is the bias most people have heard of. Debiasing also sounds like the name of another bias, which invites a side-by-side comparison that does not fit well. Underneath is a common assumption that knowing about a bias is the cure. The research treats awareness and correction as separate. A person can name confirmation bias and still show it.",
+  "test": {
+    "q": "Before reviewing a job candidate she likes, one manager is told to be objective and avoid confirmation bias. Another is asked to write down reasons the candidate might be wrong for the job. Which instruction does the research favour?",
+    "a": "The second. Lord, Lepper and Preston found that considering the opposite corrected bias more than being asked to be fair and unbiased."
+  },
+  "faqs": [
+    {
+      "q": "Does knowing about confirmation bias protect you from it?",
+      "a": "Not on its own. Nickerson stresses that the bias usually works without people intending it or being aware of it. Sellier and colleagues note the long-standing worry that training teaches people to spot bias when prompted, but that this may not carry over to settings where nothing reminds them."
+    },
+    {
+      "q": "How long does confirmation bias training last?",
+      "a": "One field study gives a hint. Sellier and colleagues found that students trained 43 to 52 days before the case chose the confirming option no more often than students trained more recently. That is one study, not a general answer."
+    },
+    {
+      "q": "Does debiasing training make people less sure of their decisions?",
+      "a": "In the Sellier study it did. Trained students were less confident in whichever solution they chose, and this held after controlling for gender, work experience, English proficiency, cognitive reflection and grade average."
+    }
+  ],
+  "sources": [
+    {
+      "id": "nickerson-1998",
+      "text": "Nickerson, R. S. (1998). Confirmation bias: A ubiquitous phenomenon in many guises. Review of General Psychology, 2(2), 175-220.",
+      "url": "https://pages.ucsd.edu/~mckenzie/nickersonConfirmationBias.pdf",
+      "supports": "Defines confirmation bias as the seeking or interpreting of evidence in ways partial to existing beliefs, expectations or a hypothesis in hand; distinguishes it from deliberate one-sided case-building by debaters; states that it usually refers to unwitting selectivity, without intending to treat evidence in a biased way or even being aware of doing so.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "lord-1984",
+      "text": "Lord, C. G., Lepper, M. R., & Preston, E. (1984). Considering the opposite: A corrective strategy for social judgment. Journal of Personality and Social Psychology, 47(6), 1231-1243. Abstract read at PubMed.",
+      "url": "https://europepmc.org/article/MED/6527215",
+      "supports": "Two experiments on biased assimilation of evidence on social issues and biased hypothesis testing of personality impressions; inducing people to consider the opposite, by explicit instructions or by materials making opposite possibilities salient, had a greater corrective effect than instructions to be as fair and unbiased as possible.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "sellier-2019",
+      "text": "Sellier, A.-L., Scopelliti, I., & Morewedge, C. K. (2019). Debiasing training improves decision making in the field. Psychological Science, 30(9), 1371-1379. Read from the typeset copy posted by the Wharton marketing department.",
+      "url": "https://marketing.wharton.upenn.edu/wp-content/uploads/2019/12/01.06.2020-Morewedge-Carey-PAPER-DebiasingTransferstotheField.pdf",
+      "supports": "Early training studies improved reasoning in specific domains but often failed to generalise unless training was extensive or trainees knew they were tested; the Carter Racing case modelled on the Challenger launch and its two graphs on different scales; 290 graduate students; trained 58.8% against untrained 72.2% choosing to race; training timing set by natural variation in schedule; no weaker effect for those trained 43 to 52 days before; training reduced confidence, robust to covariates; the worry that training effects will not transfer where reminders of bias are absent.",
+      "checked": "2026-12-11"
+    }
+  ],
+  "writtenAt": "2026-12-11",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

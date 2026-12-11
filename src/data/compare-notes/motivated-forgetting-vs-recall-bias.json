@@ -1,0 +1,72 @@
+{
+  "answer": "Motivated forgetting is a memory process: a person keeps an unwanted memory out of mind, and this is claimed to make it harder to retrieve later. Recall bias is a research error: in a study of past exposures, people with the outcome report them differently from people who do not. One concerns a mind, the other a gap between groups.",
+  "difference": [
+    "Motivated forgetting comes from memory research. Anderson and Hanslmayr define it as increased forgetting that comes from active processes which push unwanted experiences down the queue, in the service of an emotional or cognitive state. The main laboratory test is the think/no-think task. People see reminders of things they have learned and are told either to bring the memory to mind or to keep it out. Suppressing retrieval often lowers later recall of those items below a baseline. There is a goal, an act of control, and a measure inside each person.",
+    "Recall bias comes from epidemiology, mainly from case-control studies that ask people what they were exposed to in the past. Coughlin draws the key distinction: recall that is biased is not the same as recall that is simply inaccurate. If cases and controls misremember to the same degree, the error is non-differential. It is recall bias only when the error differs between the groups. Nothing about it needs a motive, and it can run either way. Cases who have searched their past for a cause may report more, not less.",
+    "So the line falls at what is compared and why. Motivated forgetting compares suppressed memories with untouched ones in the same people, and it predicts less recall. Recall bias compares the accuracy of two groups against a record, and it predicts no particular direction. In principle the two could meet, if people with an illness pushed away memories of a shameful exposure and so reported it less. None of the sources read for this note shows that happening.",
+    "Both are recorded here as mixed. For motivated forgetting the laboratory effect is small on average and several careful repeats have failed to find it. For recall bias, validation studies that hold interviews against records made before the outcome disagree, finding a real difference in some settings and none in others."
+  ],
+  "case": "In a Quebec study of childhood leukaemia, Infante-Rivard and Jacques checked parents' reported distance from home to power lines against measured distance. In one area, local people believed there was an excess of leukaemia and blamed power lines. Among those who did live near lines, parents of cases there reported them far more often than other parents did, 62% against 35% for other cases and 36% for hospital controls. They were also the only group that often reported lines that were not there. That is recall bias driven by public concern. Motivated forgetting would predict the opposite for a distressing association: less of it reported, not more.",
+  "study": {
+    "text": "Werler and colleagues (1989) held postpartum interviews against obstetric records made during pregnancy. They compared how accurately mothers of malformed and non-malformed infants reported eight exposures. For several, mothers of malformed infants were the more accurate reporters, with a relative sensitivity of 2.7 for urinary tract or yeast infection and 7.6 for use of birth control after conception. For nausea or vomiting it was 0.8. This was recall bias, a difference between the groups, and it came largely from the distressed group remembering more. It is not the reduced recall that motivated forgetting describes.",
+    "source": "werler-1989"
+  },
+  "confusion": "Both names point at memory going wrong after something bad has happened, and both are used when people talk about trauma, illness and blame. The word recall makes recall bias sound like a kind of forgetting, and motivated forgetting sounds like a ready explanation for why patients might under-report. But recall bias is defined by a comparison between groups, not by any process in one head, and in many studies it shows up as extra recall in cases.",
+  "test": {
+    "q": "In a survey on past sunburn, people with skin cancer and people without it both under-report sunburns by about the same amount when checked against GP records. Is this recall bias?",
+    "a": "No. The error is the same in both groups, so it is inaccurate recall but not biased recall. Nothing here shows deliberate suppression either."
+  },
+  "faqs": [
+    {
+      "q": "How do epidemiologists try to reduce recall bias?",
+      "a": "One common step is to choose controls who also have an outcome to think about. Werler and colleagues advised using infants with other malformations as controls. Coughlin also stresses that interview technique, questionnaire design and the study protocol are under the investigator's control."
+    },
+    {
+      "q": "Does recall bias always make an exposure look more harmful?",
+      "a": "Not always, but it can. In a Hungarian system of over 22,000 cases and 39,000 controls, Rockenbauer and colleagues found recall error for drugs used in pregnancy, with cases placing intake closer to the interview, and estimated biased odds ratios of up to 1.9."
+    },
+    {
+      "q": "Does suppressing a memory erase it?",
+      "a": "The research does not say so. In the directed forgetting work Anderson and Hanslmayr review, poorer recall of material people were told to forget is believed to reflect reduced access to it rather than its loss."
+    }
+  ],
+  "sources": [
+    {
+      "id": "anderson-hanslmayr-2014",
+      "text": "Anderson, M. C., & Hanslmayr, S. (2014). Neural mechanisms of motivated forgetting. Trends in Cognitive Sciences, 18(6), 279-292.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4045208/",
+      "supports": "Defines motivated forgetting as increased forgetting arising from active processes that down-prioritise unwanted experiences in the service of an emotional or cognitive state; describes the think/no-think task and the finding that suppressing retrieval often reduces recall below baseline; states that poorer recall in list-method directed forgetting is believed to reflect reduced accessibility rather than reduced availability.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "werler-1989",
+      "text": "Werler, M. M., Pober, B. R., Nelson, K., & Holmes, L. B. (1989). Reporting accuracy among mothers of malformed and nonmalformed infants. American Journal of Epidemiology, 129(2), 415-421. Abstract read at PubMed.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2643303/",
+      "supports": "Interview data compared with obstetric records made during pregnancy; relative sensitivity above 1 means mothers of malformed infants were more accurate; values of 2.7 for urinary tract or yeast infection, 7.6 for birth control after conception and 0.8 for nausea or vomiting; recall bias present for some exposures; advises malformed controls.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "coughlin-1990",
+      "text": "Coughlin, S. S. (1990). Recall bias in epidemiologic studies. Journal of Clinical Epidemiology, 43(1), 87-91. Abstract read at PubMed.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2319285/",
+      "supports": "Recall bias is differential recall between cases and controls; a distinction must be drawn between recall that is biased and recall that is simply inaccurate; interviewing technique and study protocol are under the investigator's control.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "infante-rivard-2000",
+      "text": "Infante-Rivard, C., & Jacques, L. (2000). Empirical study of parental recall bias. American Journal of Epidemiology, 152(5), 480-486. Abstract read at PubMed.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10981463/",
+      "supports": "Sensitivity of reported distance to power lines was 62% for cases in an area with a perceived excess of leukaemia attributed to power lines, against 35% for other cases and 36% for hospital controls; specificity was high for all groups except cases from that area; parental recall can be differential under special circumstances such as enhanced public concern but is otherwise mostly non-differential.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "rockenbauer-2001",
+      "text": "Rockenbauer, M., Olsen, J., Czeizel, A. E., Pedersen, L., & Sørensen, H. T. (2001). Recall bias in a case-control surveillance system on the use of medicine during pregnancy. Epidemiology, 12(4), 461-466. Abstract read at PubMed.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11416783/",
+      "supports": "In 22,865 cases and 39,151 controls, recall error was present, cases reported timing of drug intake slightly closer to the interview, and biased odds ratios reached up to a factor of 1.9.",
+      "checked": "2026-12-11"
+    }
+  ],
+  "writtenAt": "2026-12-11",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

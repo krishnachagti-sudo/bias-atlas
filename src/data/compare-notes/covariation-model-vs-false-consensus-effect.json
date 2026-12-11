@@ -1,0 +1,54 @@
+{
+  "answer": "Kelley's covariation model is a theory of how people explain behaviour: by checking whether others act the same way, whether the person acts this way towards other things, and whether it happens every time. The false consensus effect is one reason the first check goes wrong. People assume others would make their own choice.",
+  "difference": [
+    "The covariation model treats the ordinary person as a rough scientist. Kelley borrowed the logic of the analysis of variance. The possible causes are the person, the thing they react to, and the occasion. If almost everyone laughs at a comedian, Sue laughs at hardly any other comedian, and she has laughed at this one every time, the model says the cause is the comedian. Kelley himself called the everyday version a poor copy of the scientific one, incomplete and open to bias. It is a model of the whole process of finding a cause.",
+    "The false consensus effect is a narrower claim about one input. Ross, Greene and House found that people see their own choices as relatively common and the other option as uncommon. Krueger and Clement later defined the bias as using knowledge about oneself too heavily when estimating how common something is in a population. It is not a theory of explanation at all. It is a distortion in the estimate of how other people behave.",
+    "The line between them is the line between a method and a fault in one of its readings. Kassin's 1979 review spells out where they meet. He separates two kinds of consensus information: the explicit figures about other people that Kelley had in mind, and the rough expectations an observer already holds, which can come from the observer's own behaviour. The second kind, he says, is the false consensus effect. It works in two stages. I see my own choice as caused by the situation, so I assume most people would do the same. When someone acts differently, their act looks rare, and I put it down to their character.",
+    "The evidence is firmer for false consensus, which is recorded here as replicated. The covariation model is recorded as mixed: every test finds its three kinds of information moving people's explanations, but studies disagree about how much weight consensus carries. False consensus is one reason that weight can look low. Kassin found that explicit consensus figures tend to be used only when people's prior expectations are neutralised or the figures are strong and clearly relevant."
+  ],
+  "case": "Hypothetical: a stranger at a bus stop refuses to sign a petition to save a local library. Ann would have signed it. Ben would not. Neither is told how many others signed. On the covariation model, both should ask the same questions and, given the same facts, reach the same answer. The false consensus effect predicts that they will not. Ann expects most people to sign, so the refusal looks unusual and she puts it down to the stranger being mean or awkward. Ben expects most people to refuse, so the refusal looks normal and he puts it down to the petition being pushy. The same act gets two explanations because each observer has filled in the missing consensus with their own choice.",
+  "study": {
+    "text": "Krueger and Clement (1994) gave people the very information Kelley's model says they should use, and found it did not remove the gap. In their third experiment, students estimated how many others would agree to a request taken from Ross, Greene and House's sandwich board study. They were shown samples of 0, 1, 3 or 20 randomly chosen students who had all agreed. Estimates rose with larger samples, but too little. The gap between those who would have agreed themselves and those who would not stayed the same size across every sample. Even with 20 unanimous others, people used their own choice as a guidepost. The model assumes consensus is read from the data. Here, it was partly read from the self.",
+    "source": "krueger-clement-1994"
+  },
+  "confusion": "Both are about consensus, and the word means slightly different things in each. In Kelley's model it is a fact about other people's behaviour, ideally observed. In false consensus research it is a person's estimate of other people, and the finding is that the estimate is pulled towards the self. Textbooks also tend to present the covariation model and then list biases that depart from it, with false consensus among them, so readers meet the two on the same page. The link is real. One explains how explanations are supposed to work, and the other names a reason they do not.",
+  "test": {
+    "q": "A manager reads a report that 90 per cent of staff took up a new pension option. Mark took it up too. The manager decides Mark's choice says little about him and a lot about how good the option is. Which idea fits best?",
+    "a": "The covariation model. The manager used explicit consensus information about others to locate the cause in the option, not in Mark. Nothing in the case depends on the manager projecting their own choice."
+  },
+  "faqs": [
+    {
+      "q": "Is it irrational to use your own choice to guess what others will do?",
+      "a": "Not entirely. Dawes argued that one's own response is a sample of one and should shift estimates somewhat. Krueger and Clement accepted that point but found people gave their own choice more weight than a sample of one deserves, even after they had been told about the bias or given feedback on the real figures."
+    },
+    {
+      "q": "What are consensus, distinctiveness and consistency?",
+      "a": "They are Kelley's three kinds of information. Consensus asks whether other people respond the same way to the same thing. Distinctiveness asks whether this person responds this way only to this thing. Consistency asks whether the response happens every time."
+    }
+  ],
+  "sources": [
+    {
+      "id": "kelley-1973",
+      "text": "Kelley, H. H. (1973). The processes of causal attribution. American Psychologist, 28(2), 107-128. Read in full.",
+      "url": "https://doi.org/10.1037/h0034225",
+      "supports": "Sets out the analysis of variance analogue with persons, entities and times as classes of possible causes; describes the naive version as a poor replica of the scientific one, incomplete and subject to bias; gives the example of Sue laughing at a comedian with high consensus, high distinctiveness and high consistency, which suggests the comedian as the cause.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "kassin-1979",
+      "text": "Kassin, S. M. (1979). Consensus information, prediction, and causal attribution: A review of the literature and issues. Journal of Personality and Social Psychology, 37(11), 1966-1981. Read in full from the author's site.",
+      "url": "https://saulkassin.org/wp-content/uploads/2024/07/Kassin-1979-Consensus-attribution.pdf",
+      "supports": "Distinguishes normative expectancies, which may be derived from one's own behaviour (the false consensus effect), from explicit base rates (Kelley's covariation across actors); describes a two-stage process in which people see their own behaviour as situationally caused and consensual and then attribute another actor's discrepant behaviour to personal causes; reports Ross et al. (1977) finding more extreme trait ratings for people choosing the other option; concludes explicit consensus is used when prior expectations are neutralised or the manipulation is strong, salient and causally relevant.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "krueger-clement-1994",
+      "text": "Krueger, J., & Clement, R. W. (1994). The truly false consensus effect: An ineradicable and egocentric bias in social perception. Journal of Personality and Social Psychology, 67(4), 596-610. Read in full from Brown University.",
+      "url": "http://files.clps.brown.edu/jkrueger/journal_articles/krueger-1994-trulyfalse.pdf",
+      "supports": "Defines consensus bias as overuse of self-related knowledge in estimating prevalence; notes Dawes (1989) argued the bias may be statistically appropriate; Experiment 1 found the bias in subjects educated about it or given feedback; Experiment 3 used the Ross et al. sandwich board request with unanimous samples of 0, 1, 3 and 20 others and found the gap between agreers and disagreers stayed constant as sample size grew.",
+      "checked": "2026-12-11"
+    }
+  ],
+  "writtenAt": "2026-12-11",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

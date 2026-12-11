@@ -1,0 +1,72 @@
+{
+  "answer": "The fading affect bias is about how fast feelings fade: the sting of bad memories weakens faster than the glow of good ones, though both tend to weaken. Rosy retrospection is about the verdict on a whole event: a trip is judged better afterwards than it was rated while it was happening. One predicts fading, the other a lift.",
+  "difference": [
+    "The fading affect bias is a claim about two kinds of memory compared with each other. People record events and rate how pleasant or unpleasant they were at the time. Later they rate them again. Walker and Skowronski describe the usual result: feeling fades for most memories, but it fades faster for unpleasant events than for pleasant ones. The bias is the gap between those two rates. It does not say that any single memory becomes more pleasant than it was.",
+    "Rosy retrospection is a claim about one event judged at different times. Mitchell and colleagues followed people through a trip to Europe, a Thanksgiving break and a three-week bicycle trip in California. Recollection of each was more positive than the experience during it. They tied the low point during the event to extra negative thoughts at the time, from distractions, disappointment and a less positive view of the self. So part of the gap may lie in the experience being dragged down in the moment, not only in memory lifting it later.",
+    "The line falls at direction and at the comparison. The fading affect bias predicts that a pleasant memory holds its feeling or loses a little of it, while an unpleasant one loses more. Rosy retrospection predicts that the overall rating of an event rises above what it was. The fading affect bias could feed rosy retrospection, since a mixed holiday whose bad moments lose their sting faster would come to seem better on balance. But the two can come apart, and they are measured differently.",
+    "The evidence favours the fading affect bias, which is recorded here as replicated across many samples. Rosy retrospection is recorded as mixed: the 1997 field studies have no direct repeat, and later tests comparing in-the-moment ratings with recalled ones disagree about which way the gap runs."
+  ],
+  "case": "Hypothetical: a walker keeps a diary of a two-week coastal trek, rating each day. Four days of rain and blisters get low scores, and a clear final day on the cliffs gets a high one. Six months later she rates the same days again. The fading affect bias predicts that the rain days will now feel much less bad, and the final day will feel about as good as before, or slightly less. It says nothing about a rise. Rosy retrospection predicts that when she is asked how good the trek was overall, her answer will sit above the average of her diary scores, and perhaps above even the good days as she rated them then.",
+  "study": {
+    "text": "Walker and Skowronski (2009) report an analysis by Ritchie and colleagues of over 1,200 events recalled over a year, sorted into four patterns of change. For pleasant events the commonest outcome was no change in feeling, at 49%, then fading at 37%, growing stronger at 12% and switching valence at 1%. For unpleasant events fading was commonest, at 51%. That is the fading affect bias: an imbalance in fading. It is not the general upward shift in pleasant memories that a rosy account of memory would lead one to expect.",
+    "source": "walker-skowronski-2009"
+  },
+  "confusion": "Both end in the same place: the past looks kinder than it felt. Researchers in the fading affect bias field say as much themselves. Hoehne and Zimprich write that, by definition, the bias leads to a rosier perception of the past. Both also rest on the same kind of design, a rating made at the time held against a rating made later. The difference is in what is compared. The fading affect bias pits pleasant memories against unpleasant ones. Rosy retrospection pits a memory against the experience it came from.",
+  "test": {
+    "q": "A student rates a school trip 5 out of 10 on the day, mainly because of a cold coach and a lost bag. A week later she says the trip was an 8. No other memories were rated. Which fits better?",
+    "a": "Rosy retrospection. One event's overall verdict rose above the rating given at the time, and nothing was compared across pleasant and unpleasant memories, which the fading affect bias needs."
+  },
+  "faqs": [
+    {
+      "q": "Does depression change the fading affect bias?",
+      "a": "It seems to weaken it. Walker and Skowronski report studies in which people scoring as dysphoric on the Beck Depression Inventory showed no clear bias. Their unpleasant feelings faded less and their pleasant feelings faded more than in people without dysphoria."
+    },
+    {
+      "q": "Does remembering a holiday as better than it was affect future choices?",
+      "a": "One study suggests so. Wirtz and colleagues (2003) followed students through spring break and found that remembered experience, not the experience as rated at the time or as predicted, directly predicted wanting to take a similar trip again."
+    },
+    {
+      "q": "Is it settled that people remember their feelings as better than they were?",
+      "a": "No. Anvari and colleagues (2024) asked 399 people to rate each day of a week from memory at the end of it. Those ratings came out lower than the ratings given during the week, which is the opposite of what a general upward bias in memory predicts."
+    }
+  ],
+  "sources": [
+    {
+      "id": "walker-skowronski-2009",
+      "text": "Walker, W. R., & Skowronski, J. J. (2009). The fading affect bias: but what the hell is it for? Applied Cognitive Psychology, 23(8), 1122-1136. Read from the second author's posted copy.",
+      "url": "https://www.niu.edu/jskowronski/publications/walkerskowronski2009.pdf",
+      "supports": "Definition of the fading affect bias as faster fading of feeling for negative than for positive event memories, with fading the typical outcome; the diary design with ratings at the time and at test; Ritchie et al.'s four patterns, with 49% fixed, 37% fading, 12% flourishing and 1% flexible for positive events and 51% fading for negative events, from over 1,200 events recalled over a year; dysphoric participants showing a breakdown of the bias, with negative feeling fading less and positive feeling fading more.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "mitchell-1997",
+      "text": "Mitchell, T. R., Thompson, L., Peterson, E., & Cronk, R. (1997). Temporal adjustments in the evaluation of events: The \"rosy view\". Journal of Experimental Social Psychology, 33(4), 421-448. Abstract read at PubMed.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9247371/",
+      "supports": "Three studies of a trip to Europe, a Thanksgiving vacation and a three-week bicycle trip in California; recollection more positive than actual experience; the rosy view associated with more negative thoughts during the event, caused by distractions, disappointment and a less positive view of the self.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "hoehne-2025",
+      "text": "Hoehne, S., & Zimprich, D. (2025). Evidence for a fading affect bias in subjectively assessed affect changes in autobiographical memory. Frontiers in Psychology, 16, 1608751.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12336169/",
+      "supports": "The fading affect bias is usually measured as a difference between ratings of initial and current affect intensity; the authors state that, by definition, the bias leads to a rosier perception of the past.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "wirtz-2003",
+      "text": "Wirtz, D., Kruger, J., Napa Scollon, C., & Diener, E. (2003). What to do on spring break? The role of predicted, on-line, and remembered experience in future choice. Psychological Science, 14(5), 520-524. Abstract read at PubMed.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12930487/",
+      "supports": "Remembered experience, but neither on-line nor anticipated experience, directly predicted the desire to repeat the vacation.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "anvari-2024",
+      "text": "Anvari, F., Moeck, E. K., Franco, V. R., Elson, M., & Schneider, I. K. (2024). The \"memory-experience gap\" for affect does not reflect a general memory bias to overestimate past affect. Emotion, 24(8), 1950-1961. Abstract read from the authors' PsyArXiv record.",
+      "url": "https://osf.io/preprints/psyarxiv/atw3v",
+      "supports": "In a sample of 399, ratings for each day given at the end of the week from memory were lower than those given for each day during the week, the opposite direction to the memory-experience gap.",
+      "checked": "2026-12-11"
+    }
+  ],
+  "writtenAt": "2026-12-11",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

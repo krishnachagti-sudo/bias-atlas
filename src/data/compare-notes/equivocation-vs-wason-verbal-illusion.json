@@ -1,0 +1,65 @@
+{
+  "answer": "Equivocation is an argument that only works because one word changes meaning between premises. The Wason verbal illusion is a misreading of a single sentence, such as 'No head injury is too trivial to be ignored', where no word changes meaning at all. Readers take the sensible message and miss that the grammar says the reverse.",
+  "difference": [
+    "Equivocation belongs to the study of arguments. The Stanford Encyclopedia of Philosophy defines it as an argument that exploits the ambiguity of a term used at least twice, with one meaning the first time and another the second. Its standard example runs: the end of life is death, happiness is the end of life, so death is happiness. The two senses of 'end' make the steps look connected when they are not.",
+    "The Wason verbal illusion belongs to the study of reading. Wason and Reich found that most people paraphrase 'No head injury is too trivial to be ignored' as a demand to treat every head injury. Composed word by word, the sentence says that all head injuries should be ignored. Every word keeps a single sense. What goes wrong is the combination of several negatives with a 'too ... to' scale, read against what the reader already believes about head injuries.",
+    "So the line falls at where the slip happens. In equivocation it happens between two uses of a word, across an inference. In the verbal illusion it happens inside one sentence, before any inference is made. Equivocation leads a reader to accept a conclusion that does not follow. The illusion leads a reader to understand a sentence as saying something it does not say.",
+    "Both are recorded here as replicated. Acceptance of arguments with a shifting middle term held across the experiments of Ervas and colleagues, though every one came from one group, and acceptance rose when the conclusion was believable. The depth charge inversion has been found in several languages and in on-line measures, though what causes it is still argued over."
+  ],
+  "case": "Hypothetical, built from the two literatures. A hospital poster reads: 'No head injury is too trivial to be ignored.' A nurse reads it as 'treat every head injury'. That is the verbal illusion: she has misread one sentence, and no word in it has two senses. Now a colleague argues: 'Any patient with a fall is a case. Every case must go to court. So this patient must go to court.' Here 'case' means a clinical case in one premise and a legal case in the other. That is equivocation. The nurse's error vanishes if she slowly parses the grammar. The colleague's error vanishes only if 'case' is held to one meaning throughout.",
+  "study": {
+    "text": "The two research lines test different things, and the designs show it. Wason and Reich (1979), as quoted at length by Liberman, asked 64 people to put sentences into their own words and to disregard their own view. Sentences whose literal message fitted common belief were paraphrased correctly 80% of the time; the 'non-pragmatic' head injury type only 42%. Ervas and colleagues (2018) instead gave people syllogisms whose middle term had two meanings and asked whether the conclusion followed. In the second experiment, belief in the conclusion, independent of the premises, predicted committing the fallacy. One design measures comprehension of one sentence. The other measures acceptance of an inference.",
+    "source": "liberman-2009"
+  },
+  "confusion": "Both are filed under language, both trade on meaning slipping past the reader, and both are made worse by prior belief. A reader who sees that 'No head injury is too trivial to be ignored' can be taken two ways may call it ambiguous, and ambiguity is the home ground of equivocation. Some researchers do treat the depth charge form as a construction with two available meanings, which Paape and colleagues tested as an ambiguity account. Even on that view the double meaning belongs to the whole construction, not to a word used twice in an argument, and no conclusion is being drawn from it.",
+  "test": {
+    "q": "A notice reads: 'No mistake is too small to be overlooked.' A manager reads it as 'every mistake must be caught'. Is that equivocation or the Wason verbal illusion?",
+    "a": "The Wason verbal illusion. One sentence is read as the opposite of what its grammar says, and no argument turns on a word changing sense."
+  },
+  "faqs": [
+    {
+      "q": "Why is it called a depth charge sentence?",
+      "a": "Paape, Vasishth and von der Malsburg use the name for sentences like 'No head injury is too trivial to be ignored', which most speakers take to mean the opposite of what their compositional meaning dictates. They describe it as the strongest and most persistent linguistic illusion known to the field."
+    },
+    {
+      "q": "Does a better working memory protect against the illusion?",
+      "a": "Paape and colleagues found no evidence that high working memory capacity gives partial protection. They did find that world knowledge influences the effect, and that it appears in constructions beyond 'No X is too Y to Z'."
+    },
+    {
+      "q": "Did Aristotle discuss equivocation?",
+      "a": "Yes. The Stanford Encyclopedia notes that equivocation is one of Aristotle's fallacies dependent on language, and one of the two that have survived much as he thought of them."
+    }
+  ],
+  "sources": [
+    {
+      "id": "liberman-2009",
+      "text": "Liberman, M. (2009). No wug is too dax to be zonged. Language Log, University of Pennsylvania, 28 November; quotes Wason, P. C., & Reich, S. S. (1979). A verbal illusion. Quarterly Journal of Experimental Psychology, 31(4), 591-597",
+      "url": "https://languagelog.ldc.upenn.edu/nll/?p=1926",
+      "supports": "Quotes Wason and Reich's three sources of difficulty (heavy negation, the reversed 'too x to be y-ed' scale, and conflict with beliefs about head injuries); their 64 subjects paraphrased one pragmatic and one non-pragmatic sentence while told to disregard their point of view; pragmatic sentences 80% correct, non-pragmatic 42%; the literal meaning is that all head injuries should be ignored",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "paape-2020",
+      "text": "Paape, D., Vasishth, S., & von der Malsburg, T. (2020). Quadruplex negatio invertit? The on-line processing of depth charge sentences. Journal of Semantics, 37(4), 509-555",
+      "url": "https://academic.oup.com/jos/article/37/4/509/5924260",
+      "supports": "Depth charge sentences are interpreted by most speakers to mean the opposite of their compositional semantics; calls it the strongest and most persistent linguistic illusion known; tests an overloading account against an ambiguity account with two available meanings; finds non-compositional processing in on-line measures, influence of world knowledge, no evidence that high working memory gives immunity, and generalisation to other constructions",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "ervas-2018",
+      "text": "Ervas, F., Ledda, A., Ojha, A., Pierro, G. A., & Indurkhya, B. (2018). Creative argumentation: when and why people commit the metaphoric fallacy. Frontiers in Psychology, 9, 1815",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6168032/",
+      "supports": "Quaternio terminorum is a fallacious argument based on lexical ambiguity of the middle term, which takes different meanings in the two premises; participants judged whether conclusions followed; arguments with plausible conclusions were hardest to evaluate; belief in the conclusion, independent of the premises, predicted committing the fallacy",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "hansen-sep",
+      "text": "Hansen, H. Fallacies. Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/fallacies/",
+      "supports": "Defines equivocation as an argument exploiting the ambiguity of a term occurring at least twice with different meanings, with the 'end of life' example; lists equivocation among Aristotle's fallacies dependent on language and says it and amphiboly have survived much as Aristotle thought of them",
+      "checked": "2026-12-11"
+    }
+  ],
+  "writtenAt": "2026-12-11",
+  "author": "Krishna Chagti, The Bias Atlas"
+}
