@@ -1,0 +1,57 @@
+{
+  "answer": "False attribution is an error in argument: a claim is credited to a source that does not back it, because the source is irrelevant, unqualified or invented. The fundamental attribution error is an error in judging people: observers read behaviour as a sign of character and give too little weight to the situation that produced it.",
+  "difference": [
+    "The two names share a word and nothing else. In false attribution, attributing means crediting a claim to a source. The fault sits in a text or a speech: the citation, the quotation or the named authority does not support the sentence it is attached to. In the fundamental attribution error, attributing means explaining why someone acted as they did. The fault sits in an observer's inference about another person.",
+    "They are also measured in different ways. False attribution is counted by checking documents against their sources. De Lacey and colleagues did this in 1985 for six medical journals and found the original author misquoted in 15% of references. Baethge and Jergas pooled 46 such audits in 2025 and put the rate at 16.9%. The fundamental attribution error is measured by asking people what they infer about a person. In Jones and Harris's 1967 essay study, readers credited a writer with the view in his essay even when told he had been assigned it.",
+    "Both entries carry a replicated verdict, but for different things. For false attribution, what replicates is one clause of the definition: cited sources often fail to support the claim. For the fundamental attribution error, what replicates is the essay demonstration, which Gilbert and Malone describe as producing dozens of replications in the decade after 1967. The broader claim that people habitually explain behaviour by traits rather than circumstances has fared worse, and nothing here should be read as backing it."
+  ],
+  "case": "Hypothetical: a school debater is told by her coach to argue that a four-day school week raises exam results. She opens with a line she credits to a well-known education researcher, but the line comes from a blog and the researcher never wrote it. Two separate errors can now happen. If the audience accepts the line because of the name, that is false attribution, and checking the researcher's papers would correct it. If the audience leaves convinced that the debater personally favours a four-day week, that is the fundamental attribution error, and checking sources would do nothing for it. Only remembering that her side was assigned would help, and the essay studies suggest even that is not enough.",
+  "study": {
+    "text": "De Lacey, Record and Wade (1985) checked quotations and references in six medical journals from January 1984. They found the original author misquoted in 15% of references, with most errors likely to mislead, and citation details wrong in 24%. The two numbers differ because a reference can be typed correctly and still fail to support the sentence. That is false attribution measured on paper, with no observer judging anyone's character. Its opposite number is the essay task Gilbert and Malone (1995) describe, which measures only what an observer infers about a writer.",
+    "source": "de-lacey-1985"
+  },
+  "confusion": "The confusion is mostly lexical. Attribution theory is one of the best known areas of social psychology, so a reader who meets the phrase false attribution on a fallacy list assumes it belongs to that family, perhaps as a cousin of the fundamental attribution error or of hostile attribution bias. The two can also appear in the same argument. Someone who wants to discredit an opponent may misquote an expert and, in the same breath, treat the opponent's assigned role as proof of their private views. Because both moves involve getting a person wrong, they blur together, but one is a fault in sourcing and the other is a fault in reading people.",
+  "test": {
+    "q": "A viral post credits a stirring line about courage to a famous wartime leader, but no record shows the leader said it. Which error is this?",
+    "a": "False attribution. The fault is the source given for the words, not an inference about anyone's character."
+  },
+  "faqs": [
+    {
+      "q": "Is false attribution a cognitive bias?",
+      "a": "Not in the usual sense. It is listed among informal fallacies, a flaw in how a claim is supported. What has been measured is how often published citations fail to back the claims they are attached to, not a tendency inside the reader's head."
+    },
+    {
+      "q": "If a claim is falsely attributed, does that make it false?",
+      "a": "No. Baethge and Jergas write that a paper or a claim is not automatically invalidated because its quotations turn out to be wrong, and that even major errors can arise without ill intent. A bad source removes support for a claim. It does not prove the opposite."
+    },
+    {
+      "q": "Is the fundamental attribution error the same as correspondence bias?",
+      "a": "The terms are often used for the same thing. Gilbert and Malone define correspondence bias as inferring lasting dispositions from behaviour that the situation could fully explain, and they treat Ross's 1977 label, the fundamental attribution error, as a name for the same tendency to underestimate situations."
+    }
+  ],
+  "sources": [
+    {
+      "id": "de-lacey-1985",
+      "text": "de Lacey, G., Record, C., & Wade, J. (1985). How accurate are quotations and references in medical journals? British Medical Journal, 291(6499), 884-886.",
+      "url": "https://europepmc.org/article/MED/3931753",
+      "supports": "In six medical journals from January 1984 the original author was misquoted in 15% of references, most errors would have misled readers, and errors in citation of references occurred in 24%.",
+      "checked": "2026-12-03"
+    },
+    {
+      "id": "baethge-jergas-2025",
+      "text": "Baethge, C., & Jergas, H. (2025). Systematic review and meta-analysis of quotation inaccuracy in medicine. Research Integrity and Peer Review, 10, 13.",
+      "url": "https://doi.org/10.1186/s41073-025-00173-z",
+      "supports": "Across 46 studies, 16.9% (95% CI 14.1 to 20.0) of quotations in medical articles were incorrect; major errors may arise without ill intent; a paper or claim is not automatically invalidated because quotations turn out to be wrong.",
+      "checked": "2026-12-03"
+    },
+    {
+      "id": "gilbert-malone-1995",
+      "text": "Gilbert, D. T., & Malone, P. S. (1995). The correspondence bias. Psychological Bulletin, 117(1), 21-38.",
+      "url": "https://web.mit.edu/curhan/www/docs/Articles/biases/117_Psychological_Bulletin_21_(Gilbert).pdf",
+      "supports": "Defines correspondence bias as inferring dispositions from behaviour the situation can explain; describes Jones and Harris (1967), where observers inferred pro- and anti-Castro attitudes even when the essayist had been ordered to take the side; reports that Ross (1977) named the underestimation of situations the fundamental attribution error.",
+      "checked": "2026-12-03"
+    }
+  ],
+  "writtenAt": "2026-12-03",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

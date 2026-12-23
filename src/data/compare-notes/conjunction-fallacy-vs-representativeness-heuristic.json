@@ -1,0 +1,46 @@
+{
+  "answer": "The conjunction fallacy is a result: people judge a combined event, such as 'bank teller and feminist', as likelier than one of its parts, which can never be right. The representativeness heuristic is one proposed reason: the combination fits the description better. The fallacy is well replicated. Whether resemblance is what drives it is still argued.",
+  "difference": [
+    "One is a rule broken, the other a reason offered. The conjunction rule says that A and B together can never be more probable than A alone, because every case of both is also a case of A. The conjunction fallacy is any judgement that breaks this, and you can spot it by checking answers against the rule. The representativeness heuristic is a claim about how the judgement was made: by asking how well an outcome matches a description, not how often it occurs.",
+    "Tversky and Kahneman's 1983 paper tied them together. When students ranked statements about Linda and Bill by probability, the order tracked the order other students gave for resemblance, with correlations of .96 for Bill and .98 for Linda. That is the best evidence that resemblance drives the classic version. But the same paper also put conjunction errors down to availability and to causal stories, so the authors never claimed representativeness was the only route. The fallacy is the wider category.",
+    "The evidence splits the same way. The conjunction fallacy entry is marked replicated, with clear limits: asking for counts out of a group lowers it sharply in some studies. The representativeness entry is marked mixed, because the heuristic is an explanation that has been hard to pin down and some of its founding studies have not held. A reader can be confident the error occurs and still treat its cause as open."
+  ],
+  "case": "In a study Tversky and Kahneman reported in 1983, professional forecasters at a 1982 conference judged how likely events were in 1983. Those asked about a full break in diplomatic relations between the USA and the Soviet Union gave lower estimates than those asked about a Russian invasion of Poland followed by that break, with geometric means of .14% and .47%. That is a conjunction fallacy. Yet there is no personality sketch to match against a stereotype. The authors explained it by the invasion offering a plausible cause for the break. A resemblance account in the Linda sense has little to work with here, while a story that hangs together does the work.",
+  "study": {
+    "text": "Hertwig and Gigerenzer (1999) asked 18 Munich students to solve the Linda problem and then say what 'probability' meant in it. Fifteen broke the conjunction rule. Of 39 paraphrases, only 7 were mathematical, and even counting 'correspondence' with 'similarity', only 7 of 32 non-mathematical answers could be read as resemblance. When the question asked how many of 200 women fitted each statement, 0 of 20 and 3 of 23 broke the rule, against 21 of 24 for the probability wording. Their reading is that the word 'probability' invites non-mathematical meanings. The groups were small, and the authors are critics of the heuristic account.",
+    "source": "hertwig-gigerenzer-1999"
+  },
+  "confusion": "They get mixed up because one problem made both famous. The Linda problem is the standard demonstration of the conjunction fallacy and also the standard demonstration of representativeness, and it comes from the same authors. Writers often call the Linda error a representativeness bias, as if the name of the cause were the name of the result. The two should be kept apart because they answer different questions. The conjunction fallacy answers whether a judgement broke a rule of probability. Representativeness is one answer to why it did, and not the only one on offer.",
+  "test": {
+    "q": "An analyst rates 'a strike at the port, then empty shelves in shops' as likelier than 'empty shelves in shops'. Conjunction fallacy, representativeness, or both?",
+    "a": "Conjunction fallacy for certain, since empty shelves include the strike case. Whether resemblance caused it is unclear; a causal story fits better."
+  },
+  "faqs": [
+    {
+      "q": "Do people trained in statistics avoid the conjunction fallacy?",
+      "a": "Not in Tversky and Kahneman's ranking studies. They compared statistically naive students, graduate students who had taken statistics and doctoral students in decision science, and reported no effect of statistical sophistication on violations of the rule."
+    },
+    {
+      "q": "Does asking for frequencies make the conjunction fallacy go away?",
+      "a": "It can shrink it. Tversky and Kahneman found that asking how many of 100 men fell in each class cut the error in a health survey problem to 25%, and Hertwig and Gigerenzer found almost no violations with a frequency version of Linda. Their samples were small, so treat the size of the drop with care."
+    }
+  ],
+  "sources": [
+    {
+      "id": "tversky-kahneman-1983",
+      "text": "Tversky, A., & Kahneman, D. (1983). Extensional versus intuitive reasoning: The conjunction fallacy in probability judgment. Psychological Review, 90(4), 293-315.",
+      "url": "https://pages.ucsd.edu/~cmckenzie/TverskyKahneman1983PsychRev.pdf",
+      "supports": "Representativeness and availability can make a conjunction appear more probable than a constituent; rank correlation between probability and representativeness of .96 for Bill and .98 for Linda; no effect of statistical sophistication; 115 forecasters gave geometric means of .47% for invasion of Poland and suspension of relations against .14% for suspension alone; a frequency format in the health survey problem cut the fallacy to 25%.",
+      "checked": "2026-12-03"
+    },
+    {
+      "id": "hertwig-gigerenzer-1999",
+      "text": "Hertwig, R., & Gigerenzer, G. (1999). The 'conjunction fallacy' revisited: How intelligent inferences look like reasoning errors. Journal of Behavioral Decision Making, 12(4), 275-305.",
+      "url": "https://pages.ucsd.edu/~scoulson/203/gigerenzer1.pdf",
+      "supports": "Study 1: 15 of 18 Munich students violated the conjunction rule; 7 of 39 paraphrases of probability were mathematical; at most 7 of 32 non-mathematical responses could be read as representativeness. Frequency versions: 0 of 20 (Study 3) and 3 of 23 (Study 4) violations against 21 of 24 for the probability version (Study 2).",
+      "checked": "2026-12-03"
+    }
+  ],
+  "writtenAt": "2026-12-03",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

@@ -1,0 +1,57 @@
+{
+  "answer": "Information bias, in the decision research sense used here, is valuing a test when no possible answer would change what you do. Recall bias is a study error: people who have had an outcome report past exposures differently from people who have not. One is about choosing what to find out. The other is about how data are remembered.",
+  "difference": [
+    "The two terms come from different fields and describe different people. Baron, Beattie and Hershey named information bias in 1988 after subjects judged yes or no questions worth asking even when no answer could change the hypothesis they would act on. The person at fault is a decision maker, such as a doctor weighing a test. Recall bias belongs to epidemiology. The person at fault is not the researcher's judgement but the memory of the people being studied, and the damage shows up as a distorted comparison between cases and controls.",
+    "The name causes the trouble. In epidemiology, information bias is an umbrella term for misclassification, meaning error in how study data are measured or collected, and recall bias is one of its forms. So if your question comes from a research methods course, the short answer is that recall bias is a kind of information bias. This atlas files information bias under the other meaning, the one from decision research, and that version has no family link to recall bias at all.",
+    "The two also sit in different places on the evidence. Recall bias can be checked directly, because a record made before the outcome can be set against what people say later, and those checks disagree from one exposure to the next, which is why its entry is marked mixed. Information bias in Baron's sense rests on one set of small experiments that no one has been found repeating, so its entry records no replication located. Neither label should be treated as settled fact about a given study or a given clinician."
+  ],
+  "case": "Hypothetical: a baby is born with a heart defect. A researcher later asks the mother about medicines she took in pregnancy, as part of a case-control study, and a paediatrician orders a further scan that the team agrees would not change the planned surgery whatever it showed. Recall bias predicts that the mother's answers will differ in accuracy from those of control mothers, because she has searched her memory harder for a cause. Information bias predicts that the paediatrician will still rate the scan as worth doing. The first error would bend the study's odds ratio. The second would add a test without changing care.",
+  "study": {
+    "text": "Werler, Pober, Nelson and Holmes (1989) compared what mothers of malformed and nonmalformed infants reported after delivery with what obstetric records had noted during pregnancy. The ratio of accuracy between the two groups varied by exposure: 7.6 for use of birth control after conception, 2.7 for urinary tract or yeast infection, 1.0 for over the counter drugs and 0.8 for nausea or vomiting. That design measures memory against a record. Nothing comparable exists for Baron's bias, which is measured against a rule about whether an answer could change an action.",
+    "source": "werler-1989"
+  },
+  "confusion": "People mix them up because the phrase information bias means two things. Most readers meet it first in research methods, where Althubaiti defines it as misclassification arising from how study measurements are obtained and places recall bias under self-reporting bias. When the same phrase turns up in a list of cognitive biases, readers carry the epidemiology meaning across and expect recall bias to be a subtype. Both terms also often appear in medical settings, which makes it easy to assume they describe the same doctor and patient.",
+  "test": {
+    "q": "A survey finds that parents of children with asthma report more mould in their homes than other parents, though housing inspections show no difference. Which bias is this?",
+    "a": "Recall bias. The outcome has changed how one group remembers and reports a past exposure."
+  },
+  "faqs": [
+    {
+      "q": "Is recall bias a type of information bias?",
+      "a": "In epidemiology, yes. There information bias means error in how data are measured or collected, and recall bias is one form of it. In decision research, information bias means seeking information that cannot change a decision, and recall bias is not part of it."
+    },
+    {
+      "q": "How do researchers reduce recall bias?",
+      "a": "Althubaiti lists shorter recall periods, memory aids and diaries, and using error data from pilot or earlier studies to adjust the analysis when the error cannot be removed. Checking reports against records made before the outcome is the way to see whether it happened."
+    },
+    {
+      "q": "Is ordering a test with no effect on treatment always irrational?",
+      "a": "Not always. Baron and colleagues defined a test as worth doing only if some answer could change the action, and a patient may value knowing for other reasons. The bias claim is narrower: people rated such tests worth doing without noticing that no answer could change the treatment."
+    }
+  ],
+  "sources": [
+    {
+      "id": "baron-1988",
+      "text": "Baron, J., Beattie, J., & Hershey, J. C. (1988). Heuristics and biases in diagnostic reasoning: II. Congruence, information, and certainty. Organizational Behavior and Human Decision Processes, 42(1), 88-110.",
+      "url": "https://doi.org/10.1016/0749-5978(88)90021-0",
+      "supports": "Defines information bias: subjects evaluated questions as worth asking even when there is no answer that can change the hypothesis that will be accepted as a basis for action. Read from the abstract as deposited with OpenAlex; full text not opened.",
+      "checked": "2026-12-03"
+    },
+    {
+      "id": "althubaiti-2016",
+      "text": "Althubaiti, A. (2016). Information bias in health research: definition, pitfalls, and adjustment methods. Journal of Multidisciplinary Healthcare, 9, 211-217.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4862344/",
+      "supports": "In health research, information bias, otherwise known as misclassification, originates from how study measurements are obtained, in contrast to selection bias; recall bias is a form of self-reporting bias; cases are often more likely to recall exposure than healthy controls; remedies include short recall periods, memory aids, diaries and adjustment using error data.",
+      "checked": "2026-12-03"
+    },
+    {
+      "id": "werler-1989",
+      "text": "Werler, M. M., Pober, B. R., Nelson, K., & Holmes, L. B. (1989). Reporting accuracy among mothers of malformed and nonmalformed infants. American Journal of Epidemiology, 129(2), 415-421.",
+      "url": "https://europepmc.org/article/MED/2643303",
+      "supports": "Postpartum interview data were compared with obstetric records; relative sensitivity was 1.2 for antibiotic or antifungal use, 2.7 for urinary tract or yeast infection, 1.4 for infertility history, 7.6 for birth control after conception, 1.1 for elective abortion history, 1.0 for over the counter drugs, 1.2 for spotting or bleeding and 0.8 for nausea or vomiting; the authors conclude recall bias was present for some exposure factors. Read from the full abstract.",
+      "checked": "2026-12-03"
+    }
+  ],
+  "writtenAt": "2026-12-03",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

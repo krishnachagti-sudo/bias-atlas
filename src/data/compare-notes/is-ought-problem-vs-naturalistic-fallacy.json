@@ -1,0 +1,71 @@
+{
+  "answer": "The is-ought problem is Hume's 1740 complaint that moral writers slide from statements about what is to statements about what ought to be without explaining the step. The naturalistic fallacy is Moore's 1903 charge that 'good' is wrongly defined as some other property. One concerns an inference between sentences. The other concerns the meaning of a word.",
+  "difference": [
+    "Hume's paragraph closes a section arguing that moral distinctions are not drawn from reason. He notices authors who reason with is and is not, then switch without warning to ought, and he asks that the new relation be \"observ'd and explain'd\". He calls a deduction of it \"altogether inconceivable\" to him, but he does not set out a proof that it is impossible. Cohon's Stanford Encyclopedia entry lays out the readings. The dominant twentieth century one, which Hare among others called Hume's Law, holds that no evaluative conclusion follows from purely factual premises. Other readings take the point to be about demonstrative reason only, or about how people first come to have ideas of virtue and vice.",
+    "Moore's charge is about definition. For him 'good' names a simple object of thought, and identifying it with anything else, such as pleasure or what we desire to desire, is the fallacy. His test is what is now called the open question: for any proposed definition, one can still ask with significance whether the thing so defined is itself good. Ridge's Stanford entry points out that Moore brought the same charge against metaphysical ethics, which defines good by reference to a supersensible reality, so the fallacy is not about nature at all.",
+    "So the line falls between a gap in reasoning and a mistake in meaning. Someone who says 'good' just means 'pleasant' commits Moore's fallacy without drawing any inference. Someone who gets from facts to a duty by way of an unstated moral premise faces Hume's demand to explain the step without defining any word. Both are philosophical claims, so experiments cannot confirm either. The psychology attached to the is-ought entry, on how readily people draw the inference, is marked mixed, and no experiment on the naturalistic fallacy was located."
+  ],
+  "case": "Hypothetical: an advert says a breakfast cereal is made only from natural ingredients, so you ought to choose it. Read through Hume, the advert moves from a fact to an ought and owes an explanation, which it could supply with an extra premise such as natural foods being healthier and health being worth having. Once that premise is stated, Hume's complaint is answered and the argument stands or falls on whether the premise is true. Moore's charge applies only if the advertiser holds that being good simply means being natural. If the advertiser holds that natural things are good without that being true by definition, Moore has no complaint. The everyday label for the advert, naturalistic fallacy, fits neither author well.",
+  "study": {
+    "text": "Tworek and Cimpian (2016) ran five studies with 629 children and adults and found that people who explain regularities by inherent features, such as roses being beautiful, more readily conclude that the regularity is good and ought to continue. In a footnote they say is-to-ought inferences are sometimes confused with the naturalistic fallacy, which they gloss as the conceptually distinct assumption that what is natural is also good. That gloss is the everyday appeal to nature, not Moore's claim about definition, so even a paper that draws the line uses the popular sense of one side. Their data also measure how often people make the inference, not whether it is valid.",
+    "source": "tworek-cimpian-2016"
+  },
+  "confusion": "Both sit on the boundary between facts and values, and the standard gloss of one sounds like the other. Ridge's summary of the intuitive idea behind Moore's fallacy, that evaluative conclusions need at least one evaluative premise, is close to Hume's Law in its usual form. The name adds a second trap. Naturalistic suggests nature, so people fold in the claim that natural means good, which is a separate move. Ridge calls the name poorly chosen, since the charge is not specific to naturalists and may not be a fallacy in the logical sense.",
+  "test": {
+    "q": "A writer argues that 'good' simply means 'what increases happiness', so asking whether increasing happiness is good makes no sense. Which problem does this face?",
+    "a": "The naturalistic fallacy. The question still seems meaningful, which Moore took as a sign the definition fails, and no is-to-ought inference is involved."
+  },
+  "faqs": [
+    {
+      "q": "Did Hume say you can never get an ought from an is?",
+      "a": "Not in those words. He said the deduction seemed to him altogether inconceivable and asked writers to explain it. The stronger thesis, often called Hume's Law, is a later reading, and the Stanford Encyclopedia treats its fit with Hume as disputed."
+    },
+    {
+      "q": "Is 'it is natural, so it is good' the naturalistic fallacy?",
+      "a": "In everyday use it gets that name, but it is closer to an appeal to nature. Moore's fallacy concerns defining good, and he levelled it at definitions drawn from a supersensible reality as well, which have nothing to do with nature."
+    },
+    {
+      "q": "Does Moore's argument still stand?",
+      "a": "It is contested. Ridge reports Frankena's 1939 objection that it cannot be assumed at the outset that the so-called fallacy is a mistake, because whether good can be defined is the question in dispute with the naturalist."
+    }
+  ],
+  "sources": [
+    {
+      "id": "hume-1740",
+      "text": "Hume, D. (1740). A Treatise of Human Nature, Book 3, Part 1, Section 1, paragraph 27 (T 3.1.1.27). Hume Texts Online.",
+      "url": "https://davidhume.org/texts/t/3/1/1",
+      "supports": "The is and ought paragraph: the unremarked change from is to ought, the request that it be observed and explained, the phrase 'altogether inconceivable', and its link to the claim that vice and virtue are not perceived by reason.",
+      "checked": "2026-12-03"
+    },
+    {
+      "id": "cohon-sep",
+      "text": "Cohon, R. Hume's Moral Philosophy. Stanford Encyclopedia of Philosophy, section 5, Is and ought.",
+      "url": "https://plato.stanford.edu/entries/hume-moral/",
+      "supports": "The interpretive controversy over T 3.1.1.27; the dominant logical reading and Hare's name Hume's Law; noncognitivist, demonstrative reason and original discovery readings.",
+      "checked": "2026-12-03"
+    },
+    {
+      "id": "moore-1903",
+      "text": "Moore, G. E. (1903). Principia Ethica. Cambridge University Press. Project Gutenberg ebook 53430 (1922 reprint), PGLAF mirror.",
+      "url": "https://gutenberg.pglaf.org/5/3/4/3/53430/53430-0.txt",
+      "supports": "Good as a simple object of thought commonly identified with some other, which may be called the naturalistic fallacy (sections 10 to 12); the test that of any definition it may always be asked with significance whether the complex so defined is itself good (section 13); metaphysical ethics involving the same fallacy (section 67).",
+      "checked": "2026-12-03"
+    },
+    {
+      "id": "ridge-sep",
+      "text": "Ridge, M. Moral Non-Naturalism. Stanford Encyclopedia of Philosophy, section 1, The Naturalistic Fallacy.",
+      "url": "https://plato.stanford.edu/entries/moral-non-naturalism/",
+      "supports": "The intuitive idea that evaluative conclusions require at least one evaluative premise; Moore's charge against metaphysical ethics; the name poorly chosen on two counts; Frankena's objection that the central question is begged.",
+      "checked": "2026-12-03"
+    },
+    {
+      "id": "tworek-cimpian-2016",
+      "text": "Tworek, C. M., & Cimpian, A. (2016). Why do people tend to infer 'ought' from 'is'? The role of biases in explanation. Psychological Science, 27(8), 1109-1122.",
+      "url": "https://labs.psychology.illinois.edu/~acimpian/reprints/TworekCimpian_IsOught.pdf",
+      "supports": "Five studies (N = 629 children and adults) linking inherence-biased explanations to is-to-ought inferences; footnote 2 calling is-to-ought inferences conceptually distinct from the naturalistic fallacy, glossed as the assumption that what is natural is good.",
+      "checked": "2026-12-03"
+    }
+  ],
+  "writtenAt": "2026-12-03",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

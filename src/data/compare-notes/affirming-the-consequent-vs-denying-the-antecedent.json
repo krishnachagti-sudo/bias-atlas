@@ -1,0 +1,50 @@
+{
+  "answer": "Both are invalid moves from a rule of the form 'if p then q'. Affirming the consequent takes q as true and concludes p. Denying the antecedent takes p as false and concludes not-q. Each treats a one-way rule as if it ran both ways, and both lose ground once people can see another route to q.",
+  "difference": [
+    "Take one rule: if she has an essay to write, she will study late in the library. Affirming the consequent sees her in the library late and concludes she has an essay. Denying the antecedent learns she has no essay and concludes she will not be in the library late. The rule is the same and both conclusions fail, but they start from opposite halves of it. One begins with the outcome and works back to a cause. The other begins with a missing cause and rules the outcome out.",
+    "Each fallacy has a valid twin it is mistaken for. Dowden's entry in the Internet Encyclopedia of Philosophy pairs affirming the consequent with modus ponens and denying the antecedent with modus tollens. A quick check helps. The valid forms affirm the if-part or deny the then-part. The fallacies affirm the then-part or deny the if-part. If the speaker had meant 'if and only if', both conclusions would follow, which is one reason the two travel together.",
+    "On the evidence they stand in the same place, and both entries are marked replicated. People draw each inference at substantial rates, and fewer draw it when a second way of producing the outcome is in view. The split is in how often each is drawn. In both of Byrne's 1989 groups that saw bare rules, more people affirmed the consequent than denied the antecedent, 71% and 58% against 46%. Each figure rests on eight people answering three items, and the paper did not set out to test that gap, so it is a pattern to note rather than a law."
+  ],
+  "case": "Hypothetical: a householder knows that if the boiler's pilot light goes out, the radiators go cold. One morning the radiators are cold, and he concludes the pilot light is out. That is affirming the consequent, and it sends him to relight a flame that is burning, when the fault could be a stuck valve or an empty tank. A week later his partner says the bedroom is freezing. He checks that the pilot light is lit and tells her the radiators must be warm. That is denying the antecedent. The first error invents a cause for a fault that is real. The second denies a fault because one cause is absent. Each sends him the wrong way, in opposite directions.",
+  "study": {
+    "text": "Byrne (1989) gave 24 Trinity College Dublin students the four conditional forms in three versions. With a second rule naming another way to the same outcome, such as having textbooks to read, denying the antecedent fell from 46% to 4% and affirming the consequent from 71% to 13%, while the valid forms held. A second rule naming an extra requirement, such as the library staying open, did the reverse: it cut modus ponens and modus tollens and left both fallacies alone. The two fallacies answer to the same lever, which is what sets them apart from their valid twins.",
+    "source": "byrne-1989"
+  },
+  "confusion": "They get mixed up because they look alike on the page. Both use the same conditional, both reach a conclusion the rule does not license, and textbooks list them side by side under formal fallacies. Both also share a likely source. Byrne describes the view of formal theorists that a rule like 'if she has an essay, she will study late' invites its opposite, 'if she has no essay, she will not', so that people read a one-way rule as two-way. That single misreading licenses both errors at once, which makes it easy to think of them as one.",
+  "test": {
+    "q": "'If the parcel went first class, it arrives the next day. It arrived the next day, so it went first class.' Which fallacy?",
+    "a": "Affirming the consequent. It reasons from the outcome back to one cause, though second class post can also arrive the next day."
+  },
+  "faqs": [
+    {
+      "q": "Is affirming the consequent always bad reasoning?",
+      "a": "It is always deductively invalid, but it can still be evidence. Dowden's example is blood stains on a suspect's hands: concluding guilt from them affirms the consequent, yet he writes that the argument is not a non sequitur because it has significant inductive strength. The error lies in treating the clue as proof."
+    },
+    {
+      "q": "Why do people accept these inferences so often?",
+      "a": "One account, set out by Rumain, Connell and Braine and discussed by Byrne, is that the fallacies come from how ordinary conversation is understood rather than from a faulty rule of logic. A listener assumes the speaker named the only route to the outcome. When the materials name a second route, the inference drops away, which fits that account."
+    },
+    {
+      "q": "Are these the same as the converse and inverse errors?",
+      "a": "Yes, under other names. Affirming the consequent treats the converse, 'if q then p', as true. Denying the antecedent treats the inverse, 'if not-p then not-q', as true. Neither follows from the original rule."
+    }
+  ],
+  "sources": [
+    {
+      "id": "byrne-1989",
+      "text": "Byrne, R. M. J. (1989). Suppressing valid inferences with conditionals. Cognition, 31(1), 61-83.",
+      "url": "http://modeltheory.org/papers/1989suppression.pdf",
+      "supports": "24 Trinity College Dublin students in three groups of eight; Table 1 gives simple arguments 46% denial of the antecedent and 71% affirmation of the consequent, alternative antecedents 4% and 13%, additional antecedents 63% and 54% with modus ponens and modus tollens cut to 38% and 33%; Experiment 2 simple group affirmed the consequent at 58%; formal theorists hold that a conditional invites its obverse and that the fallacies are conversational implicatures (Rumain, Connell and Braine, 1983).",
+      "checked": "2026-12-03"
+    },
+    {
+      "id": "dowden-iep-fallacies",
+      "text": "Dowden, B. Fallacies. Internet Encyclopedia of Philosophy.",
+      "url": "https://iep.utm.edu/fallacy/",
+      "supports": "Affirming the consequent is a formal fallacy often mistaken for modus ponens; denying the antecedent is a formal fallacy often mistaken for modus tollens; the blood stains argument affirms the consequent but is not a non sequitur because it has significant inductive strength.",
+      "checked": "2026-12-03"
+    }
+  ],
+  "writtenAt": "2026-12-03",
+  "author": "Krishna Chagti, The Bias Atlas"
+}

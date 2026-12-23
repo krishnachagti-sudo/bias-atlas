@@ -1,0 +1,71 @@
+{
+  "answer": "The genetic fallacy judges a claim by where it came from: its author, its funding or its history. The courtier's reply leaves the claim's origin alone and turns on the critic, saying they have not read enough of the field to be heard. One questions the source of a claim. The other questions the standing of an objector.",
+  "difference": [
+    "The genetic fallacy is a textbook label for evaluating a claim by its origin. The Internet Encyclopedia of Philosophy gives the example of someone dismissing a reason for buying a gift because the idea came from a fortune cookie. Klement (2002) shows the rule is narrower than it sounds. A belief caused by the fact it describes, or produced by a reliable process, gains support from its history. To reject a belief on its origin alone, you need a source that produces falsehoods more often than truths, and he argues such sources are rare.",
+    "The courtier's reply comes from satire rather than logic. In a 2006 blog post PZ Myers wrote a fable in which a courtier scolds Dawkins for ignoring learned treatises on the Emperor's boots and feathered hat, and he applied the name to reviews of The God Delusion that faulted Dawkins for not engaging theology. Nothing in the move concerns where the disputed claim came from. It is aimed at the person criticising the claim, who is told to come back after doing the reading.",
+    "So the line falls on the target. A genetic argument points back at the history of the claim being tested. A courtier's reply points at the preparation of the person testing it. On evidence, neither label has a direct test. The genetic fallacy entry is marked mixed because physician experiments disagree on whether disclosed industry funding lowers trust in a trial. For the courtier's reply no study was located at all, and the label settles nothing by itself: whether a demand to read more is empty depends on what the reading contains."
+  ],
+  "case": "Hypothetical: a review concludes that a sweetener is safe. One critic says the review can be ignored because the sweetener's maker paid for it. That is a genetic argument, and it predicts that the right response is to examine the data and the funding, since a paid source can be a reason to check harder without proving the result false. A second critic attacks the review's statistics, and the author answers that the critic has not read twenty years of toxicology and should not comment. That is a courtier's reply. It says nothing about where the review came from, and the fair response is to ask which part of that literature answers the statistical objection.",
+  "study": {
+    "text": "Barnes and colleagues (2018) gave 439 students and 199 adults science claims followed by one of six kinds of extra information. Being told that a scientist's findings favoured a source of financial conflict of interest, an attack on the motive behind a result, lowered attitudes to the claim with a moderate effect in both experiments. Being told that the scientist's doctorate came from an institution with low standards, or that peers saw the scientist as sloppy, produced changes that did not differ from zero. Neither condition is a courtier's reply, which is aimed at a critic rather than at a claim's author. The split suggests audiences discount a claim for its origin in motive more readily than for its author's training, which bears on how each move lands, not on whether either is valid.",
+    "source": "barnes-2018"
+  },
+  "confusion": "Both get filed under attacks on persons. Klement notes that logic texts often fold the genetic fallacy into the ad hominem, and the courtier's reply also mentions a person's background, which makes it look like judging an argument by who made it. There is a real overlap. If the reply means that an objection is wrong because an untrained person raised it, it has become a genetic argument aimed at the objection. Myers's courtier stops short of that. He concedes that the Emperor \"might not be fully clothed\" and asks only that everyone \"pretend he has not spoken\".",
+  "test": {
+    "q": "A reviewer says a paper on bird deaths at wind turbines should be rejected because its lead author once worked for a turbine maker. Courtier's reply or genetic fallacy?",
+    "a": "Genetic fallacy. The claim is judged by its source, and no critic is being told to go and read more."
+  },
+  "faqs": [
+    {
+      "q": "Is the courtier's reply a kind of ad hominem?",
+      "a": "It is close but not the same. An ad hominem attacks the arguer in order to discredit what they claim. The courtier's reply leaves the critic's point unanswered and says the critic lacks the reading to be taken seriously. It is about the right to speak, not the truth of a claim."
+    },
+    {
+      "q": "Can it be fair to point out that a critic has not read the literature?",
+      "a": "Yes. If the critic has missed a work that answers the objection, naming it is a fair reply, and quoting the answer is better. The move goes wrong when the reading list replaces the answer instead of leading to it."
+    },
+    {
+      "q": "Is it always a fallacy to judge a claim by its source?",
+      "a": "No. Klement argues that a belief produced by a reliable process is made probable by that history. In one trial, internists trusted industry funded studies less at every level of rigour, though later trials disagree on that effect. Treat a source as a reason to check, not as a verdict."
+    }
+  ],
+  "sources": [
+    {
+      "id": "myers-2006",
+      "text": "Myers, P. Z. (24 December 2006). The Courtier's Reply. Pharyngula (mirror at Freethought Blogs of the ScienceBlogs original).",
+      "url": "https://freethoughtblogs.com/pharyngula/2006/12/24/the-courtiers-reply/",
+      "supports": "The fable of a courtier faulting Dawkins for not reading treatises on the Emperor's boots and hat; the name applied to criticisms of The God Delusion, prompted by H. Allen Orr's review; the courtier's concession that the Emperor might not be fully clothed and his request that everyone pretend Dawkins has not spoken.",
+      "checked": "2026-12-03"
+    },
+    {
+      "id": "klement-2002",
+      "text": "Klement, K. C. (2002). When Is Genetic Reasoning Not Fallacious? Argumentation, 16(4), 383-400.",
+      "url": "https://people.umass.edu/klement/GeneticReasoningNotFallacious.pdf",
+      "supports": "Genetic arguments from a belief's cause or a reliable process are not fallacious; rejecting a belief by its origin needs an anti-reliable process, which is rare; texts such as Copi subsume the genetic fallacy under the ad hominem.",
+      "checked": "2026-12-03"
+    },
+    {
+      "id": "iep-fallacies",
+      "text": "Dowden, B. Fallacies. Internet Encyclopedia of Philosophy.",
+      "url": "https://iep.utm.edu/fallacy/",
+      "supports": "The genetic fallacy as discrediting or supporting a claim because of an irrelevant origin, with the fortune cookie example; the ad hominem as an irrelevant attack on the person arguing.",
+      "checked": "2026-12-03"
+    },
+    {
+      "id": "barnes-2018",
+      "text": "Barnes, R. M., Johnston, H. M., MacKenzie, N., Tobin, S. J., & Taglang, C. M. (2018). The effect of ad hominem attacks on the evaluation of claims promoted by scientists. PLOS ONE, 13(1), e0192025.",
+      "url": "https://doi.org/10.1371/journal.pone.0192025",
+      "supports": "In two experiments (439 students, 199 adults) conflict of interest, misconduct and empirical attacks lowered attitudes with moderate effects, while the education (low standards institution) and sloppy conditions did not differ from zero; the authors class conflict of interest as an attack on motives and education and sloppiness as attacks on competence.",
+      "checked": "2026-12-03"
+    },
+    {
+      "id": "kesselheim-2012",
+      "text": "Kesselheim, A. S., et al. (2012). A randomized study of how physicians interpret research funding disclosures. New England Journal of Medicine, 367(12), 1119-1127.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3538846/",
+      "supports": "Among 269 responding internists, disclosed industry funding lowered willingness to prescribe (odds ratio 0.68) and the effects were consistent across all levels of methodological rigour.",
+      "checked": "2026-12-03"
+    }
+  ],
+  "writtenAt": "2026-12-03",
+  "author": "Krishna Chagti, The Bias Atlas"
+}
