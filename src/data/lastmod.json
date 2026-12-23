@@ -2,8 +2,8 @@
   "v": 2,
   "pages": {
     "": {
-      "hash": "47bcea6be7d83f3f",
-      "date": "2026-12-02"
+      "hash": "6016cc328061115c",
+      "date": "2026-12-23"
     },
     "a-z/": {
       "hash": "6543f1f04c917d33",
@@ -2230,8 +2230,8 @@
       "date": "2026-09-23"
     },
     "compare/accentuation-effect-vs-fallacy-of-accent/": {
-      "hash": "d77ad0fec26ac2b2",
-      "date": "2026-09-23"
+      "hash": "bc644fe97dc8bfb2",
+      "date": "2026-12-23"
     },
     "compare/accentuation-effect-vs-out-group-homogeneity-effect/": {
       "hash": "30d8d9f2c7d34f68",
@@ -2266,8 +2266,8 @@
       "date": "2026-09-23"
     },
     "compare/actor-observer-asymmetry-vs-self-serving-bias/": {
-      "hash": "5095e31a1bfb42f4",
-      "date": "2026-09-23"
+      "hash": "15393b5c52172086",
+      "date": "2026-12-23"
     },
     "compare/actor-observer-asymmetry-vs-trait-ascription-bias/": {
       "hash": "62cd452bd2f121c1",
@@ -2282,8 +2282,8 @@
       "date": "2026-09-23"
     },
     "compare/ad-hominem-vs-appeal-to-ridicule/": {
-      "hash": "378db80a558aae3f",
-      "date": "2026-09-23"
+      "hash": "58061a5870a3302e",
+      "date": "2026-12-23"
     },
     "compare/ad-hominem-vs-association-fallacy/": {
       "hash": "57ceb605c02c9b7e",
@@ -2306,8 +2306,8 @@
       "date": "2026-09-23"
     },
     "compare/ad-hominem-vs-poisoning-the-well/": {
-      "hash": "c8968e5cb2c0a4a6",
-      "date": "2026-09-23"
+      "hash": "c46f58ff6f51c37d",
+      "date": "2026-12-23"
     },
     "compare/ad-hominem-vs-stanford-prison-experiment/": {
       "hash": "9e850411f9a10abd",
@@ -2342,16 +2342,16 @@
       "date": "2026-09-23"
     },
     "compare/affect-heuristic-vs-emotional-reasoning/": {
-      "hash": "295a302ee3b00b78",
-      "date": "2026-09-23"
+      "hash": "ffeda2316f95ae9c",
+      "date": "2026-12-23"
     },
     "compare/affective-forecasting-vs-blissful-ignorance-effect/": {
       "hash": "d2a6a07ced0f6425",
       "date": "2026-09-23"
     },
     "compare/affective-forecasting-vs-projection-bias/": {
-      "hash": "e2f7b8e7a71ddcfe",
-      "date": "2026-09-23"
+      "hash": "19d5746a60a873be",
+      "date": "2026-12-23"
     },
     "compare/affinity-bias-vs-false-consensus-effect/": {
       "hash": "3493710a9a6bdc8d",
@@ -2446,12 +2446,12 @@
       "date": "2026-09-23"
     },
     "compare/appeal-to-emotion-vs-appeal-to-pity/": {
-      "hash": "98242584df88f84c",
-      "date": "2026-09-23"
+      "hash": "63dd3441e1964dcb",
+      "date": "2026-12-23"
     },
     "compare/appeal-to-emotion-vs-emotional-reasoning/": {
-      "hash": "8aee40cdc66a9798",
-      "date": "2026-09-23"
+      "hash": "739e4c36e6af3913",
+      "date": "2026-12-23"
     },
     "compare/appeal-to-emotion-vs-logic-chopping/": {
       "hash": "fb339f6c962a76fd",
@@ -2518,8 +2518,8 @@
       "date": "2026-09-23"
     },
     "compare/appeal-to-probability-vs-probability-neglect/": {
-      "hash": "7072e8823fbf818f",
-      "date": "2026-09-23"
+      "hash": "5da997b94c5bc440",
+      "date": "2026-12-23"
     },
     "compare/appeal-to-probability-vs-pseudocertainty-effect/": {
       "hash": "7f0050c610f15f5b",
@@ -2590,8 +2590,8 @@
       "date": "2026-09-23"
     },
     "compare/argument-from-ignorance-vs-begging-the-question/": {
-      "hash": "31be2089c22a7a86",
-      "date": "2026-09-23"
+      "hash": "ef2d5ed13fde4c6b",
+      "date": "2026-12-23"
     },
     "compare/argument-from-ignorance-vs-invincible-ignorance-fallacy/": {
       "hash": "2f6a1fdc6f5a978c",
@@ -2698,8 +2698,8 @@
       "date": "2026-09-23"
     },
     "compare/attribute-substitution-vs-availability-heuristic/": {
-      "hash": "3f062980f96ccd72",
-      "date": "2026-09-23"
+      "hash": "09a75f19913c7122",
+      "date": "2026-12-23"
     },
     "compare/attribute-substitution-vs-representativeness-heuristic/": {
       "hash": "9fdeed176938a8a0",
@@ -2718,8 +2718,8 @@
       "date": "2026-09-23"
     },
     "compare/attribution-bias-vs-fundamental-attribution-error/": {
-      "hash": "f9bcd0bb03b0208d",
-      "date": "2026-09-23"
+      "hash": "dc6812afdbc2d934",
+      "date": "2026-12-23"
     },
     "compare/attribution-bias-vs-group-attribution-error/": {
       "hash": "0ea51542ee2d6cea",
@@ -2754,24 +2754,24 @@
       "date": "2026-09-23"
     },
     "compare/availability-cascade-vs-availability-heuristic/": {
-      "hash": "2ec474e430870a72",
-      "date": "2026-09-23"
+      "hash": "b3a0c32e957702d0",
+      "date": "2026-12-23"
     },
     "compare/availability-heuristic-vs-familiarity-heuristic/": {
       "hash": "f9df820a10325360",
       "date": "2026-09-23"
     },
     "compare/backfire-effect-vs-belief-perseverance/": {
-      "hash": "1ba31a0383c54c61",
-      "date": "2026-09-23"
+      "hash": "9a78ab2d863024d3",
+      "date": "2026-12-23"
     },
     "compare/backfire-effect-vs-boomerang-effect/": {
-      "hash": "0d29b0fc603dcea3",
-      "date": "2026-09-23"
+      "hash": "c766371d4ca4619e",
+      "date": "2026-12-23"
     },
     "compare/backfire-effect-vs-confirmation-bias/": {
-      "hash": "d0f0bf13c7518211",
-      "date": "2026-09-23"
+      "hash": "455163237a7db641",
+      "date": "2026-12-23"
     },
     "compare/backfire-effect-vs-continued-influence-effect/": {
       "hash": "be0b51f81b54a6e6",
@@ -2874,8 +2874,8 @@
       "date": "2026-09-23"
     },
     "compare/berksons-paradox-vs-selection-bias/": {
-      "hash": "16aa3338b07e1a60",
-      "date": "2026-09-23"
+      "hash": "3ebf7f93c69d31c9",
+      "date": "2026-12-23"
     },
     "compare/bias-blind-spot-vs-debiasing/": {
       "hash": "46a076941a2f16f1",
@@ -2970,8 +2970,8 @@
       "date": "2026-09-23"
     },
     "compare/certainty-effect-vs-probability-neglect/": {
-      "hash": "3ddc65a55559823b",
-      "date": "2026-09-23"
+      "hash": "eb52599f16e999ff",
+      "date": "2026-12-23"
     },
     "compare/certainty-effect-vs-pseudocertainty-effect/": {
       "hash": "e65fb844f3f825b1",
@@ -3074,32 +3074,32 @@
       "date": "2026-09-23"
     },
     "compare/compromise-effect-vs-decoy-effect/": {
-      "hash": "6504c86f2c869e88",
-      "date": "2026-09-23"
+      "hash": "55be5f0f7183b7de",
+      "date": "2026-12-23"
     },
     "compare/confabulation-vs-introspection-illusion/": {
-      "hash": "d78418d4e749e3d5",
-      "date": "2026-09-23"
+      "hash": "dfdc98e8af8c30a8",
+      "date": "2026-12-23"
     },
     "compare/confabulation-vs-rationalisation/": {
-      "hash": "65693efd79c8417a",
-      "date": "2026-09-23"
+      "hash": "2dac204833d3ab40",
+      "date": "2026-12-23"
     },
     "compare/confirmation-bias-vs-congruence-bias/": {
       "hash": "3051428561538748",
       "date": "2026-09-23"
     },
     "compare/confirmation-bias-vs-debiasing/": {
-      "hash": "984ea978407063da",
-      "date": "2026-09-23"
+      "hash": "857e481c9543b229",
+      "date": "2026-12-23"
     },
     "compare/confirmation-bias-vs-fallacy-of-the-single-cause/": {
       "hash": "0ecad0764462dbab",
       "date": "2026-09-23"
     },
     "compare/confirmation-bias-vs-frequency-illusion/": {
-      "hash": "fa62805b1e5c3fb0",
-      "date": "2026-09-23"
+      "hash": "a22aac8e2106cdfb",
+      "date": "2026-12-23"
     },
     "compare/confirmation-bias-vs-information-bias/": {
       "hash": "500f10b69fd588f3",
@@ -3174,16 +3174,16 @@
       "date": "2026-09-23"
     },
     "compare/covariation-model-vs-false-consensus-effect/": {
-      "hash": "d9c0341b9c6e4658",
-      "date": "2026-09-23"
+      "hash": "334e0801adf8dd3e",
+      "date": "2026-12-23"
     },
     "compare/cross-race-effect-vs-eyewitness-memory/": {
       "hash": "521c79cb179ee17d",
       "date": "2026-09-23"
     },
     "compare/cross-race-effect-vs-out-group-homogeneity-effect/": {
-      "hash": "b239fcb156e0b317",
-      "date": "2026-09-23"
+      "hash": "625b56a6f4547870",
+      "date": "2026-12-23"
     },
     "compare/cross-race-effect-vs-weapon-focus-effect/": {
       "hash": "c2cdd6393842d1c4",
@@ -3362,8 +3362,8 @@
       "date": "2026-09-23"
     },
     "compare/disposition-effect-vs-mental-accounting/": {
-      "hash": "fe262a96e8200a24",
-      "date": "2026-09-23"
+      "hash": "b9eee4f1acb0f8a0",
+      "date": "2026-12-23"
     },
     "compare/distinction-bias-vs-less-is-better-effect/": {
       "hash": "6aa18ead00d85077",
@@ -3374,12 +3374,12 @@
       "date": "2026-09-23"
     },
     "compare/dunning-kruger-effect-vs-illusion-of-explanatory-depth/": {
-      "hash": "284682cf2950c88f",
-      "date": "2026-09-23"
+      "hash": "055dab05cc05c185",
+      "date": "2026-12-23"
     },
     "compare/dunning-kruger-effect-vs-illusion-of-learning/": {
-      "hash": "f806e614da19736e",
-      "date": "2026-09-23"
+      "hash": "68e082c8f4b44e18",
+      "date": "2026-12-23"
     },
     "compare/dunning-kruger-effect-vs-illusory-superiority/": {
       "hash": "4b9623b023023b6d",
@@ -3394,12 +3394,12 @@
       "date": "2026-09-23"
     },
     "compare/ecological-fallacy-vs-fallacy-of-composition/": {
-      "hash": "5bdfad4ca07576c9",
-      "date": "2026-09-23"
+      "hash": "cc0df6bf0ca8125b",
+      "date": "2026-12-23"
     },
     "compare/ecological-fallacy-vs-fallacy-of-division/": {
-      "hash": "32476003534caafd",
-      "date": "2026-09-23"
+      "hash": "9a28e21182caf5d4",
+      "date": "2026-12-23"
     },
     "compare/effort-justification-vs-ikea-effect/": {
       "hash": "07450d25de736f22",
@@ -3430,8 +3430,8 @@
       "date": "2026-09-23"
     },
     "compare/egocentric-bias-vs-self-serving-bias/": {
-      "hash": "56b2eea256747b92",
-      "date": "2026-09-23"
+      "hash": "ae2c0a31cfa3f081",
+      "date": "2026-12-23"
     },
     "compare/egocentric-bias-vs-spotlight-effect/": {
       "hash": "74675fbeec1ce566",
@@ -3490,16 +3490,16 @@
       "date": "2026-09-23"
     },
     "compare/equivocation-vs-wason-verbal-illusion/": {
-      "hash": "752765c6b9c8fbe6",
-      "date": "2026-09-23"
+      "hash": "9aac84b5965825bf",
+      "date": "2026-12-23"
     },
     "compare/error-management-theory-vs-illusion-of-control/": {
       "hash": "336f2b3a61b2b423",
       "date": "2026-09-23"
     },
     "compare/escalation-of-commitment-vs-sunk-cost/": {
-      "hash": "0eb56f1a690c6f02",
-      "date": "2026-09-23"
+      "hash": "4de518d08cf762cc",
+      "date": "2026-12-23"
     },
     "compare/etymological-fallacy-vs-genetic-fallacy/": {
       "hash": "59a06a477b9c60f2",
@@ -3562,16 +3562,16 @@
       "date": "2026-09-23"
     },
     "compare/fading-affect-bias-vs-rosy-retrospection/": {
-      "hash": "ae1360c6b624cb70",
-      "date": "2026-09-23"
+      "hash": "475e409fa3a325dd",
+      "date": "2026-12-23"
     },
     "compare/failure-bias-vs-selection-bias/": {
       "hash": "c262de1c1f8ba011",
       "date": "2026-09-23"
     },
     "compare/failure-bias-vs-survivorship-bias/": {
-      "hash": "07d92ea70857e725",
-      "date": "2026-09-23"
+      "hash": "a2f598f3da0e4792",
+      "date": "2026-12-23"
     },
     "compare/fallacy-of-accent-vs-quoting-out-of-context/": {
       "hash": "4fdc8d282d5d957a",
@@ -3614,8 +3614,8 @@
       "date": "2026-09-23"
     },
     "compare/fallacy-of-four-terms-vs-fallacy-of-the-undistributed-middle/": {
-      "hash": "3d279c577c3aa755",
-      "date": "2026-09-23"
+      "hash": "a1f58d324de9a5b1",
+      "date": "2026-12-23"
     },
     "compare/fallacy-of-relative-privation-vs-false-dilemma/": {
       "hash": "95dd41c84d236254",
@@ -3690,8 +3690,8 @@
       "date": "2026-09-23"
     },
     "compare/false-memory-vs-imagination-inflation/": {
-      "hash": "1d618c7373f4525b",
-      "date": "2026-09-23"
+      "hash": "a97c188e7a4fffbd",
+      "date": "2026-12-23"
     },
     "compare/false-memory-vs-lost-in-the-mall-technique/": {
       "hash": "f00e7a32e830b73e",
@@ -3706,8 +3706,8 @@
       "date": "2026-09-23"
     },
     "compare/false-memory-vs-misinformation-effect/": {
-      "hash": "0646086d5338802e",
-      "date": "2026-09-23"
+      "hash": "95166579ec8c5beb",
+      "date": "2026-12-23"
     },
     "compare/false-memory-vs-motivated-forgetting/": {
       "hash": "a8f9b8836a3de446",
@@ -3722,8 +3722,8 @@
       "date": "2026-09-23"
     },
     "compare/familiarity-heuristic-vs-fluency-heuristic/": {
-      "hash": "49c027ea24240b6b",
-      "date": "2026-09-23"
+      "hash": "b0ee3b6435940e56",
+      "date": "2026-12-23"
     },
     "compare/familiarity-heuristic-vs-mere-exposure-effect/": {
       "hash": "b1a163062208a850",
@@ -3734,8 +3734,8 @@
       "date": "2026-09-23"
     },
     "compare/first-impression-vs-halo-effect/": {
-      "hash": "abd529cce33b73c0",
-      "date": "2026-09-23"
+      "hash": "3ed7eb16595a0973",
+      "date": "2026-12-23"
     },
     "compare/first-impression-vs-horn-effect/": {
       "hash": "0613593ae09d0c8f",
@@ -3790,8 +3790,8 @@
       "date": "2026-09-23"
     },
     "compare/framing-effect-vs-loaded-label/": {
-      "hash": "556376442d1e8144",
-      "date": "2026-09-23"
+      "hash": "3461bd28a40e87c6",
+      "date": "2026-12-23"
     },
     "compare/framing-effect-vs-persuasive-definition/": {
       "hash": "b6f5d0b6f93d0e22",
@@ -3818,8 +3818,8 @@
       "date": "2026-09-23"
     },
     "compare/fundamental-attribution-error-vs-just-world-hypothesis/": {
-      "hash": "b4911bf827f929a3",
-      "date": "2026-09-23"
+      "hash": "b7d77726d56931b5",
+      "date": "2026-12-23"
     },
     "compare/fundamental-attribution-error-vs-puritanical-bias/": {
       "hash": "8e258dae511b5819",
@@ -3842,24 +3842,24 @@
       "date": "2026-09-23"
     },
     "compare/gamblers-fallacy-vs-inverse-gamblers-fallacy/": {
-      "hash": "6de671bba1af847c",
-      "date": "2026-09-23"
+      "hash": "24252fceedd36bda",
+      "date": "2026-12-23"
     },
     "compare/gamblers-fallacy-vs-ludic-fallacy/": {
       "hash": "2eceadbe73791ae8",
       "date": "2026-09-23"
     },
     "compare/gamblers-fallacy-vs-regression-fallacy/": {
-      "hash": "fbba244125c9d779",
-      "date": "2026-09-23"
+      "hash": "6c3f832fbdf439f4",
+      "date": "2026-12-23"
     },
     "compare/gamblers-fallacy-vs-representativeness-heuristic/": {
       "hash": "06517607e872fbe6",
       "date": "2026-09-23"
     },
     "compare/generation-effect-vs-testing-effect/": {
-      "hash": "9f9f71a745b58c08",
-      "date": "2026-09-23"
+      "hash": "a80aa5fc5c231512",
+      "date": "2026-12-23"
     },
     "compare/golem-effect-vs-pygmalion-effect/": {
       "hash": "eb4a65fc19ad08d0",
@@ -3934,12 +3934,12 @@
       "date": "2026-09-23"
     },
     "compare/hindsight-bias-vs-historians-fallacy/": {
-      "hash": "39e80cb499824f9f",
-      "date": "2026-09-23"
+      "hash": "5ca0bc85c381a06b",
+      "date": "2026-12-23"
     },
     "compare/hindsight-bias-vs-historical-fallacy/": {
-      "hash": "a64996bd1962e534",
-      "date": "2026-09-23"
+      "hash": "efc80441b9d3d4f8",
+      "date": "2026-12-23"
     },
     "compare/hindsight-bias-vs-moral-luck/": {
       "hash": "966e10f10d9e9aa9",
@@ -3974,8 +3974,8 @@
       "date": "2026-09-23"
     },
     "compare/historians-fallacy-vs-historical-fallacy/": {
-      "hash": "8c76399db942697c",
-      "date": "2026-09-23"
+      "hash": "4f788a4107add533",
+      "date": "2026-12-23"
     },
     "compare/historians-fallacy-vs-psychologists-fallacy/": {
       "hash": "504f9a5f159e5edd",
@@ -4042,8 +4042,8 @@
       "date": "2026-09-23"
     },
     "compare/ignoratio-elenchi-vs-red-herring/": {
-      "hash": "2cde5d775955f95b",
-      "date": "2026-09-23"
+      "hash": "0942cb8f3bc36632",
+      "date": "2026-12-23"
     },
     "compare/ignoratio-elenchi-vs-straw-man/": {
       "hash": "11be148f14899fb0",
@@ -4066,8 +4066,8 @@
       "date": "2026-09-23"
     },
     "compare/illusion-of-learning-vs-misinterpreted-effort-hypothesis/": {
-      "hash": "7632ac3b2a2eb480",
-      "date": "2026-09-23"
+      "hash": "95548ef98710008f",
+      "date": "2026-12-23"
     },
     "compare/illusion-of-learning-vs-style-over-substance/": {
       "hash": "3b1dffc89b6116de",
@@ -4078,8 +4078,8 @@
       "date": "2026-09-23"
     },
     "compare/illusion-of-transparency-vs-spotlight-effect/": {
-      "hash": "cc79dc21292e9846",
-      "date": "2026-09-23"
+      "hash": "23f7de4e02748f15",
+      "date": "2026-12-23"
     },
     "compare/illusory-superiority-vs-overconfidence-effect/": {
       "hash": "0962d0d241c75471",
@@ -4126,8 +4126,8 @@
       "date": "2026-09-23"
     },
     "compare/implicit-association-test-vs-shooter-bias/": {
-      "hash": "4002de3719f6993f",
-      "date": "2026-09-23"
+      "hash": "384ddc02cb118c05",
+      "date": "2026-12-23"
     },
     "compare/implicit-cognition-vs-implicit-explicit-correspondence/": {
       "hash": "0edd8fed6f7c72df",
@@ -4342,8 +4342,8 @@
       "date": "2026-09-23"
     },
     "compare/motivated-forgetting-vs-recall-bias/": {
-      "hash": "4a26b0f3f05f02a1",
-      "date": "2026-09-23"
+      "hash": "1724d35755f7b060",
+      "date": "2026-12-23"
     },
     "compare/motivated-forgetting-vs-selective-amnesia/": {
       "hash": "e09ce7d2ec40d014",
@@ -4382,8 +4382,8 @@
       "date": "2026-09-23"
     },
     "compare/naive-realism-vs-objectivity-illusion/": {
-      "hash": "dd673807d5a34827",
-      "date": "2026-09-23"
+      "hash": "60c02bde7439fd33",
+      "date": "2026-12-23"
     },
     "compare/naive-realism-vs-reactive-devaluation/": {
       "hash": "6f984dd0b8a0e301",
@@ -4494,8 +4494,8 @@
       "date": "2026-09-23"
     },
     "compare/precision-bias-vs-psychological-pricing/": {
-      "hash": "fa3a8c40dfbaa47c",
-      "date": "2026-09-23"
+      "hash": "27c54f122f299d48",
+      "date": "2026-12-23"
     },
     "compare/preparedness-paradox-vs-risk-compensation/": {
       "hash": "58fc5ce15f800fdc",
@@ -4506,8 +4506,8 @@
       "date": "2026-09-23"
     },
     "compare/projection-bias-vs-psychological-projection/": {
-      "hash": "bb5f7909807cbf10",
-      "date": "2026-09-23"
+      "hash": "bc3cbb8b7c6d4222",
+      "date": "2026-12-23"
     },
     "compare/proportion-dominance-vs-scope-insensitivity/": {
       "hash": "4252de2b42c35911",
@@ -4542,8 +4542,8 @@
       "date": "2026-09-23"
     },
     "compare/pygmalion-effect-vs-self-fulfilling-prophecy/": {
-      "hash": "d2bf4531452ee49b",
-      "date": "2026-09-23"
+      "hash": "38bbe3c479b796dc",
+      "date": "2026-12-23"
     },
     "compare/question-order-effect-vs-response-scale-range-effect/": {
       "hash": "6bf629dfd3c0976a",
@@ -6982,8 +6982,8 @@
       "date": "2026-09-23"
     },
     "print/": {
-      "hash": "7b3149dd849b6b68",
-      "date": "2026-12-02"
+      "hash": "b25882fbe26ce9a0",
+      "date": "2026-12-23"
     },
     "privacy/": {
       "hash": "93093059cdda2540",
